@@ -2,7 +2,7 @@ schema_version = 2
 
 [tree]
 id = "ooi:shared_survival"
-display = { key = "tree.ooi.shared_survival", fallback = "Shared Survival & Relics" }
+display = { key = "tree.ooi.shared_survival", fallback = "Shared Survival and Relics" }
 description = { key = "tree.ooi.shared_survival.desc", fallback = "Universal health, mobility, and Curios capacity upgrades." }
 icon = { type = "item", value = "minecraft:golden_apple", fallback = "minecraft:apple", alt = "Shared Survival" }
 enabled = true
