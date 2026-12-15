@@ -1,0 +1,500 @@
+{
+  "preset": "forged_slate",
+  "tab_icons": {
+    "main": "over_stars_content:the_one_ring",
+    "skills": "over_stars_content:dungeon_token",
+    "classes": "minecraft:netherite_chestplate",
+    "abilities": "over_stars_content:protonic_catalyst"
+  },
+  "tree_tooltip": {
+    "max_width": 220,
+    "lines": [
+      "&l&c{name}",
+      "&c{state}",
+      "Cost {cost} {currency}",
+      "{description}"
+    ]
+  },
+  "skill_workbench": {
+    "background": "minecraft:textures/gui/advancements/backgrounds/end.png",
+    "max_point_balances": 3,
+    "colors": {
+      "meter_fill": "#6ee07a",
+      "point_text": "#ffd479",
+      "owned_node": "#6ee07a",
+      "available_node": "#ffd479",
+      "locked_node": "#7d7268",
+      "hovered_node": "#ffffff",
+      "selected_node": "#9b6bff",
+      "required_path": "#52505e",
+      "alternative_path": "#47d7ff",
+      "owned_path": "#6ee07a"
+    }
+  },
+  "presets": {
+    "forged_slate": {
+      "title_color": "#f7e7c6",
+      "accent_color": "#ffd479",
+      "muted_color": "#b8b4c4",
+      "meter_fill": "#6ee07a",
+      "window_frame": {
+        "texture": "progressiveskills:textures/gui/themes/forged_slate/frame_window.png",
+        "w": 96,
+        "h": 96,
+        "border": [
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "inset_frame": {
+        "texture": "progressiveskills:textures/gui/themes/forged_slate/frame_inset.png",
+        "w": 96,
+        "h": 96,
+        "border": [
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "lite_frame": {
+        "texture": "progressiveskills:textures/gui/themes/forged_slate/frame_lite.png",
+        "w": 32,
+        "h": 32,
+        "border": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "slot_available": {
+        "texture": "progressiveskills:textures/gui/themes/forged_slate/slot_available.png",
+        "w": 32,
+        "h": 32,
+        "border": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "slot_selected": {
+        "texture": "progressiveskills:textures/gui/themes/forged_slate/slot_selected.png",
+        "w": 32,
+        "h": 32,
+        "border": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "slot_unavailable": {
+        "texture": "progressiveskills:textures/gui/themes/forged_slate/slot_unavailable.png",
+        "w": 32,
+        "h": 32,
+        "border": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "button_release": {
+        "texture": "progressiveskills:textures/gui/themes/forged_slate/button_release.png",
+        "w": 64,
+        "h": 32,
+        "border": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_press": {
+        "texture": "progressiveskills:textures/gui/themes/forged_slate/button_press.png",
+        "w": 64,
+        "h": 32,
+        "border": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_lock": {
+        "texture": "progressiveskills:textures/gui/themes/forged_slate/button_lock.png",
+        "w": 64,
+        "h": 32,
+        "border": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "slider_bar": {
+        "texture": "progressiveskills:textures/gui/themes/forged_slate/slider_bar.png",
+        "w": 32,
+        "h": 32,
+        "border": [
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    },
+    "medieval_oak": {
+      "title_color": "#fff5dc",
+      "accent_color": "#ffe082",
+      "muted_color": "#cbbca0",
+      "meter_fill": "#6aa84f",
+      "window_frame": {
+        "texture": "progressiveskills:textures/gui/themes/medieval_oak/frame_window.png",
+        "w": 96,
+        "h": 96,
+        "border": [
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "inset_frame": {
+        "texture": "progressiveskills:textures/gui/themes/medieval_oak/frame_inset.png",
+        "w": 96,
+        "h": 96,
+        "border": [
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "lite_frame": {
+        "texture": "progressiveskills:textures/gui/themes/medieval_oak/frame_lite.png",
+        "w": 32,
+        "h": 32,
+        "border": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "slot_available": {
+        "texture": "progressiveskills:textures/gui/themes/medieval_oak/slot_available.png",
+        "w": 32,
+        "h": 32,
+        "border": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "slot_selected": {
+        "texture": "progressiveskills:textures/gui/themes/medieval_oak/slot_selected.png",
+        "w": 32,
+        "h": 32,
+        "border": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "slot_unavailable": {
+        "texture": "progressiveskills:textures/gui/themes/medieval_oak/slot_unavailable.png",
+        "w": 32,
+        "h": 32,
+        "border": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "button_release": {
+        "texture": "progressiveskills:textures/gui/themes/medieval_oak/button_release.png",
+        "w": 64,
+        "h": 32,
+        "border": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_press": {
+        "texture": "progressiveskills:textures/gui/themes/medieval_oak/button_press.png",
+        "w": 64,
+        "h": 32,
+        "border": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_lock": {
+        "texture": "progressiveskills:textures/gui/themes/medieval_oak/button_lock.png",
+        "w": 64,
+        "h": 32,
+        "border": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "slider_bar": {
+        "texture": "progressiveskills:textures/gui/themes/medieval_oak/slider_bar.png",
+        "w": 32,
+        "h": 32,
+        "border": [
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    },
+    "mystic_grimoire": {
+      "title_color": "#f3e5ff",
+      "accent_color": "#d8a8ff",
+      "muted_color": "#b9a6cc",
+      "meter_fill": "#9b6bff",
+      "window_frame": {
+        "texture": "progressiveskills:textures/gui/themes/mystic_grimoire/frame_window.png",
+        "w": 96,
+        "h": 96,
+        "border": [
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "inset_frame": {
+        "texture": "progressiveskills:textures/gui/themes/mystic_grimoire/frame_inset.png",
+        "w": 32,
+        "h": 96,
+        "border": [
+          8,
+          16,
+          8,
+          16
+        ]
+      },
+      "lite_frame": {
+        "texture": "progressiveskills:textures/gui/themes/mystic_grimoire/frame_lite.png",
+        "w": 32,
+        "h": 32,
+        "border": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "slot_available": {
+        "texture": "progressiveskills:textures/gui/themes/mystic_grimoire/slot_available.png",
+        "w": 32,
+        "h": 32,
+        "border": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "slot_selected": {
+        "texture": "progressiveskills:textures/gui/themes/mystic_grimoire/slot_selected.png",
+        "w": 32,
+        "h": 32,
+        "border": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "slot_unavailable": {
+        "texture": "progressiveskills:textures/gui/themes/mystic_grimoire/slot_unavailable.png",
+        "w": 32,
+        "h": 32,
+        "border": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "button_release": {
+        "texture": "progressiveskills:textures/gui/themes/mystic_grimoire/button_release.png",
+        "w": 64,
+        "h": 32,
+        "border": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_press": {
+        "texture": "progressiveskills:textures/gui/themes/mystic_grimoire/button_press.png",
+        "w": 64,
+        "h": 32,
+        "border": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_lock": {
+        "texture": "progressiveskills:textures/gui/themes/mystic_grimoire/button_lock.png",
+        "w": 64,
+        "h": 32,
+        "border": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "slider_bar": {
+        "texture": "progressiveskills:textures/gui/themes/mystic_grimoire/slider_bar.png",
+        "w": 32,
+        "h": 32,
+        "border": [
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    },
+    "indestructium_crystal": {
+      "title_color": "#dff9ff",
+      "accent_color": "#5ce1ff",
+      "muted_color": "#94c4d4",
+      "meter_fill": "#4fd8ff",
+      "window_frame": {
+        "texture": "progressiveskills:textures/gui/themes/indestructium_crystal/frame_window.png",
+        "w": 96,
+        "h": 96,
+        "border": [
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "inset_frame": {
+        "texture": "progressiveskills:textures/gui/themes/indestructium_crystal/frame_inset.png",
+        "w": 96,
+        "h": 96,
+        "border": [
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "lite_frame": {
+        "texture": "progressiveskills:textures/gui/themes/indestructium_crystal/frame_lite.png",
+        "w": 32,
+        "h": 32,
+        "border": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "slot_available": {
+        "texture": "progressiveskills:textures/gui/themes/indestructium_crystal/slot_available.png",
+        "w": 32,
+        "h": 32,
+        "border": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "slot_selected": {
+        "texture": "progressiveskills:textures/gui/themes/indestructium_crystal/slot_selected.png",
+        "w": 32,
+        "h": 32,
+        "border": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "slot_unavailable": {
+        "texture": "progressiveskills:textures/gui/themes/indestructium_crystal/slot_unavailable.png",
+        "w": 32,
+        "h": 32,
+        "border": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "button_release": {
+        "texture": "progressiveskills:textures/gui/themes/indestructium_crystal/button_release.png",
+        "w": 64,
+        "h": 32,
+        "border": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_press": {
+        "texture": "progressiveskills:textures/gui/themes/indestructium_crystal/button_press.png",
+        "w": 64,
+        "h": 32,
+        "border": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_lock": {
+        "texture": "progressiveskills:textures/gui/themes/indestructium_crystal/button_lock.png",
+        "w": 64,
+        "h": 32,
+        "border": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "slider_bar": {
+        "texture": "progressiveskills:textures/gui/themes/indestructium_crystal/slider_bar.png",
+        "w": 32,
+        "h": 32,
+        "border": [
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    }
+  }
+}

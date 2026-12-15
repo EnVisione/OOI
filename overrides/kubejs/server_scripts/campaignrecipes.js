@@ -25,4 +25,15 @@ ServerEvents.recipes(event => {
         Item.of('minecraft:magma_block', 4),
         Item.of('minecraft:ice', 4),
     ]).heated();
+
+    event.shaped('over_stars_content:village_contract_board', [
+        'PPP',
+        'SWS',
+        'I I'
+    ], {
+        P: 'minecraft:paper',
+        S: '#minecraft:planks',
+        W: 'minecraft:ink_sac',
+        I: 'minecraft:iron_ingot'
+    });
 });

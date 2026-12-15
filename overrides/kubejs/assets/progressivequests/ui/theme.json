@@ -1,0 +1,1653 @@
+{
+  "default_theme": "travel_book",
+  "themes": {
+    "travel_book": {
+      "label": "Travel Book",
+      "cover": {
+        "texture": "progressivequests:textures/gui/themes/travel/cover.png",
+        "width": 224,
+        "height": 160,
+        "slice": [
+          24,
+          24,
+          24,
+          24
+        ]
+      },
+      "page_left": {
+        "texture": "progressivequests:textures/gui/themes/travel/page_left.png",
+        "width": 104,
+        "height": 147,
+        "slice": [
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "page_right": {
+        "texture": "progressivequests:textures/gui/themes/travel/page_right.png",
+        "width": 104,
+        "height": 147,
+        "slice": [
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "banner": {
+        "texture": "progressivequests:textures/gui/themes/travel/banner.png",
+        "width": 224,
+        "height": 32,
+        "slice": [
+          24,
+          8,
+          24,
+          8
+        ]
+      },
+      "frame": {
+        "texture": "progressivequests:textures/gui/themes/travel/frame.png",
+        "width": 62,
+        "height": 14,
+        "slice": [
+          6,
+          5,
+          6,
+          5
+        ]
+      },
+      "frame_selected": {
+        "texture": "progressivequests:textures/gui/themes/travel/frame_select.png",
+        "width": 62,
+        "height": 14,
+        "slice": [
+          6,
+          5,
+          6,
+          5
+        ]
+      },
+      "popup": {
+        "texture": "progressivequests:textures/gui/themes/travel/popup.png",
+        "width": 62,
+        "height": 30,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "slot": {
+        "texture": "progressivequests:textures/gui/themes/travel/slot.png",
+        "width": 30,
+        "height": 30,
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "slot_selected": {
+        "texture": "progressivequests:textures/gui/themes/travel/slot_select.png",
+        "width": 30,
+        "height": 30,
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "bar_bg": {
+        "texture": "progressivequests:textures/gui/themes/travel/bar_bg.png",
+        "width": 62,
+        "height": 6,
+        "slice": [
+          4,
+          2,
+          4,
+          2
+        ]
+      },
+      "bar_fill": {
+        "texture": "progressivequests:textures/gui/themes/travel/bar_fill.png",
+        "width": 29,
+        "height": 6,
+        "slice": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "button_idle": {
+        "texture": "progressivequests:textures/gui/themes/ooi/btn_idle.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_hover": {
+        "texture": "progressivequests:textures/gui/themes/ooi/btn_hover.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_disabled": {
+        "texture": "progressivequests:textures/gui/themes/ooi/btn_disabled.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "textfield": {
+        "texture": "progressivequests:textures/gui/themes/paper/textfield.png",
+        "width": 64,
+        "height": 32,
+        "slice": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "scroll_bar": {
+        "texture": "progressivequests:textures/gui/themes/ooi/scroll_bar.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "scroll_handle": {
+        "texture": "progressivequests:textures/gui/themes/ooi/scroll_handle.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "colors": {
+        "ink_title": "#2A1F14",
+        "ink_body": "#3D2E20",
+        "ink_muted": "#6E5A47",
+        "ink_header": "#FFD479",
+        "ink_accent": "#C49A45",
+        "canvas_bg": "#1E1D24",
+        "canvas_grid": "#2E2D36",
+        "edge_done": "#6EE07A",
+        "edge_ready": "#FFD479",
+        "edge_locked": "#7D7268",
+        "callout_note": "#47D7FF",
+        "callout_lore": "#9B6BFF",
+        "callout_warning": "#D95B5B",
+        "callout_discovery": "#FFD479"
+      }
+    },
+    "wizard_book": {
+      "label": "Wizard Book",
+      "cover": {
+        "texture": "progressivequests:textures/gui/themes/wizard/cover.png",
+        "width": 320,
+        "height": 219,
+        "slice": [
+          26,
+          26,
+          26,
+          26
+        ]
+      },
+      "page_left": {
+        "texture": "progressivequests:textures/gui/themes/wizard/page_left.png",
+        "width": 147,
+        "height": 193,
+        "slice": [
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "page_right": {
+        "texture": "progressivequests:textures/gui/themes/wizard/page_right.png",
+        "width": 147,
+        "height": 193,
+        "slice": [
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "banner": {
+        "texture": "progressivequests:textures/gui/themes/wizard/banner.png",
+        "width": 57,
+        "height": 22,
+        "slice": [
+          10,
+          6,
+          10,
+          6
+        ]
+      },
+      "frame": {
+        "texture": "progressivequests:textures/gui/themes/wizard/frame.png",
+        "width": 30,
+        "height": 46,
+        "slice": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "frame_selected": {
+        "texture": "progressivequests:textures/gui/themes/wizard/frame_select.png",
+        "width": 60,
+        "height": 12,
+        "slice": [
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      "popup": {
+        "texture": "progressivequests:textures/gui/themes/paper/panel_inward.png",
+        "width": 96,
+        "height": 96,
+        "slice": [
+          12,
+          12,
+          12,
+          12
+        ]
+      },
+      "slot": {
+        "texture": "progressivequests:textures/gui/themes/wizard/slot.png",
+        "width": 24,
+        "height": 24,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "slot_selected": {
+        "texture": "progressivequests:textures/gui/themes/wizard/slot_select.png",
+        "width": 24,
+        "height": 24,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "bar_bg": {
+        "texture": "progressivequests:textures/gui/themes/wizard/bar_bg.png",
+        "width": 46,
+        "height": 8,
+        "slice": [
+          5,
+          2,
+          5,
+          2
+        ]
+      },
+      "bar_fill": {
+        "texture": "progressivequests:textures/gui/themes/wizard/bar_fill.png",
+        "width": 9,
+        "height": 4,
+        "slice": [
+          2,
+          1,
+          2,
+          1
+        ]
+      },
+      "button_idle": {
+        "texture": "progressivequests:textures/gui/themes/wood/btn_idle.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_hover": {
+        "texture": "progressivequests:textures/gui/themes/wood/btn_hover.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_disabled": {
+        "texture": "progressivequests:textures/gui/themes/wood/btn_disabled.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "textfield": {
+        "texture": "progressivequests:textures/gui/themes/wood/textfield.png",
+        "width": 64,
+        "height": 32,
+        "slice": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "scroll_bar": {
+        "texture": "progressivequests:textures/gui/themes/wood/scroll_bar.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "scroll_handle": {
+        "texture": "progressivequests:textures/gui/themes/wood/scroll_handle.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "colors": {
+        "ink_title": "#291836",
+        "ink_body": "#3D264C",
+        "ink_muted": "#6D547D",
+        "ink_header": "#F8E8FF",
+        "ink_accent": "#9A4EE0",
+        "canvas_bg": "#CDBEE0",
+        "canvas_grid": "#261835",
+        "edge_done": "#4FA866",
+        "edge_ready": "#C47BF0",
+        "edge_locked": "#7A698A",
+        "callout_note": "#4A6FA5",
+        "callout_lore": "#8C5898",
+        "callout_warning": "#C46B24",
+        "callout_discovery": "#C99A2E"
+      }
+    },
+    "note_book": {
+      "label": "Field Notebook",
+      "cover": {
+        "texture": "progressivequests:textures/gui/themes/notebook/cover.png",
+        "width": 302,
+        "height": 203,
+        "slice": [
+          20,
+          20,
+          20,
+          20
+        ]
+      },
+      "page_left": {
+        "texture": "progressivequests:textures/gui/themes/notebook/page_left.png",
+        "width": 151,
+        "height": 203,
+        "slice": [
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "page_right": {
+        "texture": "progressivequests:textures/gui/themes/notebook/page_right.png",
+        "width": 151,
+        "height": 202,
+        "slice": [
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "banner": {
+        "texture": "progressivequests:textures/gui/themes/notebook/banner.png",
+        "width": 98,
+        "height": 33,
+        "slice": [
+          12,
+          8,
+          12,
+          8
+        ]
+      },
+      "frame": {
+        "texture": "progressivequests:textures/gui/themes/notebook/frame.png",
+        "width": 46,
+        "height": 14,
+        "slice": [
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      "frame_selected": {
+        "texture": "progressivequests:textures/gui/themes/notebook/frame_select.png",
+        "width": 46,
+        "height": 14,
+        "slice": [
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      "popup": {
+        "texture": "progressivequests:textures/gui/themes/paper/panel.png",
+        "width": 96,
+        "height": 96,
+        "slice": [
+          12,
+          12,
+          12,
+          12
+        ]
+      },
+      "slot": {
+        "texture": "progressivequests:textures/gui/themes/notebook/slot.png",
+        "width": 28,
+        "height": 28,
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "slot_selected": {
+        "texture": "progressivequests:textures/gui/themes/notebook/slot_select.png",
+        "width": 30,
+        "height": 30,
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "bar_bg": {
+        "texture": "progressivequests:textures/gui/themes/notebook/bar_bg.png",
+        "width": 46,
+        "height": 7,
+        "slice": [
+          4,
+          2,
+          4,
+          2
+        ]
+      },
+      "bar_fill": {
+        "texture": "progressivequests:textures/gui/themes/notebook/bar_fill.png",
+        "width": 14,
+        "height": 2,
+        "slice": [
+          2,
+          0,
+          2,
+          0
+        ]
+      },
+      "button_idle": {
+        "texture": "progressivequests:textures/gui/themes/paper/btn_idle.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_hover": {
+        "texture": "progressivequests:textures/gui/themes/paper/btn_hover.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_disabled": {
+        "texture": "progressivequests:textures/gui/themes/paper/btn_disabled.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "textfield": {
+        "texture": "progressivequests:textures/gui/themes/paper/textfield.png",
+        "width": 64,
+        "height": 32,
+        "slice": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "scroll_bar": {
+        "texture": "progressivequests:textures/gui/themes/paper/scroll_bar.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "scroll_handle": {
+        "texture": "progressivequests:textures/gui/themes/paper/scroll_handle.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "colors": {
+        "ink_title": "#23211E",
+        "ink_body": "#36322C",
+        "ink_muted": "#686157",
+        "ink_header": "#FFFDF7",
+        "ink_accent": "#B36A22",
+        "canvas_bg": "#E4DCCB",
+        "canvas_grid": "#2B2620",
+        "edge_done": "#4FA866",
+        "edge_ready": "#CC882C",
+        "edge_locked": "#7A7368",
+        "callout_note": "#4A6FA5",
+        "callout_lore": "#8C5898",
+        "callout_warning": "#C46B24",
+        "callout_discovery": "#C99A2E"
+      }
+    },
+    "tablet_book": {
+      "label": "Stone Tablet",
+      "cover": {
+        "texture": "progressivequests:textures/gui/themes/tablet/cover.png",
+        "width": 320,
+        "height": 224,
+        "slice": [
+          24,
+          24,
+          24,
+          24
+        ]
+      },
+      "page_left": {
+        "texture": "progressivequests:textures/gui/themes/tablet/frame.png",
+        "width": 78,
+        "height": 30,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "page_right": {
+        "texture": "progressivequests:textures/gui/themes/tablet/frame.png",
+        "width": 78,
+        "height": 30,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "banner": {
+        "texture": "progressivequests:textures/gui/themes/tablet/banner.png",
+        "width": 94,
+        "height": 26,
+        "slice": [
+          10,
+          6,
+          10,
+          6
+        ]
+      },
+      "frame": {
+        "texture": "progressivequests:textures/gui/themes/tablet/frame.png",
+        "width": 78,
+        "height": 30,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "frame_selected": {
+        "texture": "progressivequests:textures/gui/themes/tablet/frame_select.png",
+        "width": 14,
+        "height": 11,
+        "slice": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "popup": {
+        "texture": "progressivequests:textures/gui/themes/tablet/frame.png",
+        "width": 78,
+        "height": 30,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "slot": {
+        "texture": "progressivequests:textures/gui/themes/tablet/slot.png",
+        "width": 26,
+        "height": 26,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "slot_selected": {
+        "texture": "progressivequests:textures/gui/themes/tablet/slot_select.png",
+        "width": 26,
+        "height": 26,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "bar_bg": {
+        "texture": "progressivequests:textures/gui/themes/tablet/bar_bg.png",
+        "width": 30,
+        "height": 6,
+        "slice": [
+          4,
+          2,
+          4,
+          2
+        ]
+      },
+      "bar_fill": {
+        "texture": "progressivequests:textures/gui/themes/tablet/bar_fill.png",
+        "width": 16,
+        "height": 2,
+        "slice": [
+          2,
+          0,
+          2,
+          0
+        ]
+      },
+      "button_idle": {
+        "texture": "progressivequests:textures/gui/themes/wood/btn_idle.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_hover": {
+        "texture": "progressivequests:textures/gui/themes/wood/btn_hover.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_disabled": {
+        "texture": "progressivequests:textures/gui/themes/wood/btn_disabled.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "textfield": {
+        "texture": "progressivequests:textures/gui/themes/wood/textfield.png",
+        "width": 64,
+        "height": 32,
+        "slice": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "scroll_bar": {
+        "texture": "progressivequests:textures/gui/themes/wood/scroll_bar.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "scroll_handle": {
+        "texture": "progressivequests:textures/gui/themes/wood/scroll_handle.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "colors": {
+        "ink_title": "#EFE6D0",
+        "ink_body": "#D9CEB8",
+        "ink_muted": "#9E9480",
+        "ink_header": "#FFF6DC",
+        "ink_accent": "#E3A73B",
+        "canvas_bg": "#3A3733",
+        "canvas_grid": "#1E1C1A",
+        "edge_done": "#5AC77A",
+        "edge_ready": "#E8B044",
+        "edge_locked": "#7A746C",
+        "callout_note": "#6A9AE0",
+        "callout_lore": "#B97AE0",
+        "callout_warning": "#E88B44",
+        "callout_discovery": "#EFC44C"
+      }
+    },
+    "holo_book": {
+      "label": "Holo Codex",
+      "cover": {
+        "texture": "progressivequests:textures/gui/themes/holo/cover.png",
+        "width": 320,
+        "height": 224,
+        "slice": [
+          24,
+          24,
+          24,
+          24
+        ]
+      },
+      "page_left": {
+        "texture": "progressivequests:textures/gui/themes/holo/page_left.png",
+        "width": 224,
+        "height": 160,
+        "slice": [
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "page_right": {
+        "texture": "progressivequests:textures/gui/themes/holo/page_right.png",
+        "width": 224,
+        "height": 160,
+        "slice": [
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "banner": {
+        "texture": "progressivequests:textures/gui/themes/holo/banner.png",
+        "width": 92,
+        "height": 28,
+        "slice": [
+          10,
+          6,
+          10,
+          6
+        ]
+      },
+      "frame": {
+        "texture": "progressivequests:textures/gui/themes/holo/frame.png",
+        "width": 92,
+        "height": 18,
+        "slice": [
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      "frame_selected": {
+        "texture": "progressivequests:textures/gui/themes/holo/frame_select.png",
+        "width": 92,
+        "height": 18,
+        "slice": [
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      "popup": {
+        "texture": "progressivequests:textures/gui/themes/holo/page_left.png",
+        "width": 224,
+        "height": 160,
+        "slice": [
+          12,
+          12,
+          12,
+          12
+        ]
+      },
+      "slot": {
+        "texture": "progressivequests:textures/gui/themes/holo/slot.png",
+        "width": 28,
+        "height": 28,
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "slot_selected": {
+        "texture": "progressivequests:textures/gui/themes/holo/slot_select.png",
+        "width": 28,
+        "height": 28,
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "bar_bg": {
+        "texture": "progressivequests:textures/gui/themes/holo/bar_bg.png",
+        "width": 44,
+        "height": 6,
+        "slice": [
+          4,
+          2,
+          4,
+          2
+        ]
+      },
+      "bar_fill": {
+        "texture": "progressivequests:textures/gui/themes/holo/bar_fill.png",
+        "width": 14,
+        "height": 2,
+        "slice": [
+          2,
+          0,
+          2,
+          0
+        ]
+      },
+      "button_idle": {
+        "texture": "progressivequests:textures/gui/themes/holo/button.png",
+        "width": 28,
+        "height": 18,
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "button_hover": {
+        "texture": "progressivequests:textures/gui/themes/holo/frame_select.png",
+        "width": 92,
+        "height": 18,
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "button_disabled": {
+        "texture": "progressivequests:textures/gui/themes/holo/button.png",
+        "width": 28,
+        "height": 18,
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "textfield": {
+        "texture": "progressivequests:textures/gui/themes/holo/frame.png",
+        "width": 92,
+        "height": 18,
+        "slice": [
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      "scroll_bar": {
+        "texture": "progressivequests:textures/gui/themes/wood/scroll_bar.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "scroll_handle": {
+        "texture": "progressivequests:textures/gui/themes/wood/scroll_handle.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "colors": {
+        "ink_title": "#D8F6FF",
+        "ink_body": "#A8DCEB",
+        "ink_muted": "#68A4B8",
+        "ink_header": "#E8FBFF",
+        "ink_accent": "#4EE2EC",
+        "canvas_bg": "#122430",
+        "canvas_grid": "#0B1620",
+        "edge_done": "#4FE29A",
+        "edge_ready": "#4EE2EC",
+        "edge_locked": "#3E6274",
+        "callout_note": "#4EB2EC",
+        "callout_lore": "#B27AE8",
+        "callout_warning": "#EC964E",
+        "callout_discovery": "#66F0C8"
+      }
+    },
+    "paper": {
+      "label": "Parchment Paper",
+      "cover": {
+        "texture": "progressivequests:textures/gui/themes/paper/panel.png",
+        "width": 96,
+        "height": 96,
+        "slice": [
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "page_left": {
+        "texture": "progressivequests:textures/gui/themes/paper/panel_inward.png",
+        "width": 96,
+        "height": 96,
+        "slice": [
+          12,
+          12,
+          12,
+          12
+        ]
+      },
+      "page_right": {
+        "texture": "progressivequests:textures/gui/themes/paper/panel_inward.png",
+        "width": 96,
+        "height": 96,
+        "slice": [
+          12,
+          12,
+          12,
+          12
+        ]
+      },
+      "banner": {
+        "texture": "progressivequests:textures/gui/themes/paper/banner.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          12,
+          8,
+          12,
+          8
+        ]
+      },
+      "frame": {
+        "texture": "progressivequests:textures/gui/themes/paper/panel_inward.png",
+        "width": 96,
+        "height": 96,
+        "slice": [
+          10,
+          10,
+          10,
+          10
+        ]
+      },
+      "frame_selected": {
+        "texture": "progressivequests:textures/gui/themes/paper/slot_selected.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "popup": {
+        "texture": "progressivequests:textures/gui/themes/paper/panel.png",
+        "width": 96,
+        "height": 96,
+        "slice": [
+          12,
+          12,
+          12,
+          12
+        ]
+      },
+      "slot": {
+        "texture": "progressivequests:textures/gui/themes/paper/slot.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "slot_selected": {
+        "texture": "progressivequests:textures/gui/themes/paper/slot_selected.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "bar_bg": {
+        "texture": "progressivequests:textures/gui/themes/paper/bar_bg.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "bar_fill": {
+        "texture": "progressivequests:textures/gui/themes/paper/bar_fill.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "button_idle": {
+        "texture": "progressivequests:textures/gui/themes/paper/btn_idle.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_hover": {
+        "texture": "progressivequests:textures/gui/themes/paper/btn_hover.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_disabled": {
+        "texture": "progressivequests:textures/gui/themes/paper/btn_disabled.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "textfield": {
+        "texture": "progressivequests:textures/gui/themes/paper/textfield.png",
+        "width": 64,
+        "height": 32,
+        "slice": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "scroll_bar": {
+        "texture": "progressivequests:textures/gui/themes/paper/scroll_bar.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "scroll_handle": {
+        "texture": "progressivequests:textures/gui/themes/paper/scroll_handle.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "colors": {
+        "ink_title": "#2A1F14",
+        "ink_body": "#3D2E20",
+        "ink_muted": "#6E5A47",
+        "ink_header": "#FFF6DC",
+        "ink_accent": "#B87A1E",
+        "canvas_bg": "#DED0B4",
+        "canvas_grid": "#2A2016",
+        "edge_done": "#4FA866",
+        "edge_ready": "#D69E36",
+        "edge_locked": "#7A6A58",
+        "callout_note": "#4A6FA5",
+        "callout_lore": "#8C5898",
+        "callout_warning": "#C46B24",
+        "callout_discovery": "#C99A2E"
+      }
+    },
+    "wood": {
+      "label": "Oak & Brass",
+      "cover": {
+        "texture": "progressivequests:textures/gui/themes/wood/panel.png",
+        "width": 96,
+        "height": 96,
+        "slice": [
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "page_left": {
+        "texture": "progressivequests:textures/gui/themes/paper/panel_inward.png",
+        "width": 96,
+        "height": 96,
+        "slice": [
+          12,
+          12,
+          12,
+          12
+        ]
+      },
+      "page_right": {
+        "texture": "progressivequests:textures/gui/themes/paper/panel_inward.png",
+        "width": 96,
+        "height": 96,
+        "slice": [
+          12,
+          12,
+          12,
+          12
+        ]
+      },
+      "banner": {
+        "texture": "progressivequests:textures/gui/themes/wood/banner.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          12,
+          8,
+          12,
+          8
+        ]
+      },
+      "frame": {
+        "texture": "progressivequests:textures/gui/themes/wood/panel_inward.png",
+        "width": 96,
+        "height": 96,
+        "slice": [
+          10,
+          10,
+          10,
+          10
+        ]
+      },
+      "frame_selected": {
+        "texture": "progressivequests:textures/gui/themes/wood/slot_selected.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "popup": {
+        "texture": "progressivequests:textures/gui/themes/wood/panel.png",
+        "width": 96,
+        "height": 96,
+        "slice": [
+          12,
+          12,
+          12,
+          12
+        ]
+      },
+      "slot": {
+        "texture": "progressivequests:textures/gui/themes/wood/slot.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "slot_selected": {
+        "texture": "progressivequests:textures/gui/themes/wood/slot_selected.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "bar_bg": {
+        "texture": "progressivequests:textures/gui/themes/wood/bar_bg.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "bar_fill": {
+        "texture": "progressivequests:textures/gui/themes/wood/bar_fill.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "button_idle": {
+        "texture": "progressivequests:textures/gui/themes/wood/btn_idle.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_hover": {
+        "texture": "progressivequests:textures/gui/themes/wood/btn_hover.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_disabled": {
+        "texture": "progressivequests:textures/gui/themes/wood/btn_disabled.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "textfield": {
+        "texture": "progressivequests:textures/gui/themes/wood/textfield.png",
+        "width": 64,
+        "height": 32,
+        "slice": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "scroll_bar": {
+        "texture": "progressivequests:textures/gui/themes/wood/scroll_bar.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "scroll_handle": {
+        "texture": "progressivequests:textures/gui/themes/wood/scroll_handle.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "colors": {
+        "ink_title": "#F5E9D0",
+        "ink_body": "#E0CEAE",
+        "ink_muted": "#A89270",
+        "ink_header": "#FFF6DC",
+        "ink_accent": "#E6A832",
+        "canvas_bg": "#473524",
+        "canvas_grid": "#241910",
+        "edge_done": "#58C478",
+        "edge_ready": "#E6B43E",
+        "edge_locked": "#786652",
+        "callout_note": "#6A9AE0",
+        "callout_lore": "#B97AE0",
+        "callout_warning": "#E88B44",
+        "callout_discovery": "#EFC44C"
+      }
+    },
+    "ooi_iron_book": {
+      "label": "Indestructium Tome",
+      "cover": {
+        "texture": "progressivequests:textures/gui/themes/travel/cover.png",
+        "width": 224,
+        "height": 160,
+        "slice": [
+          24,
+          24,
+          24,
+          24
+        ]
+      },
+      "page_left": {
+        "texture": "progressivequests:textures/gui/themes/travel/page_left.png",
+        "width": 104,
+        "height": 147,
+        "slice": [
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "page_right": {
+        "texture": "progressivequests:textures/gui/themes/travel/page_right.png",
+        "width": 104,
+        "height": 147,
+        "slice": [
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "banner": {
+        "texture": "progressivequests:textures/gui/themes/travel/banner.png",
+        "width": 224,
+        "height": 32,
+        "slice": [
+          24,
+          8,
+          24,
+          8
+        ]
+      },
+      "frame": {
+        "texture": "progressivequests:textures/gui/themes/travel/frame.png",
+        "width": 62,
+        "height": 14,
+        "slice": [
+          6,
+          5,
+          6,
+          5
+        ]
+      },
+      "frame_selected": {
+        "texture": "progressivequests:textures/gui/themes/travel/frame_select.png",
+        "width": 62,
+        "height": 14,
+        "slice": [
+          6,
+          5,
+          6,
+          5
+        ]
+      },
+      "popup": {
+        "texture": "progressivequests:textures/gui/themes/travel/popup.png",
+        "width": 62,
+        "height": 30,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "slot": {
+        "texture": "progressivequests:textures/gui/themes/travel/slot.png",
+        "width": 30,
+        "height": 30,
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "slot_selected": {
+        "texture": "progressivequests:textures/gui/themes/travel/slot_select.png",
+        "width": 30,
+        "height": 30,
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "bar_bg": {
+        "texture": "progressivequests:textures/gui/themes/travel/bar_bg.png",
+        "width": 62,
+        "height": 6,
+        "slice": [
+          4,
+          2,
+          4,
+          2
+        ]
+      },
+      "bar_fill": {
+        "texture": "progressivequests:textures/gui/themes/travel/bar_fill.png",
+        "width": 29,
+        "height": 6,
+        "slice": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "button_idle": {
+        "texture": "progressivequests:textures/gui/themes/ooi/btn_idle.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_hover": {
+        "texture": "progressivequests:textures/gui/themes/ooi/btn_hover.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "button_disabled": {
+        "texture": "progressivequests:textures/gui/themes/ooi/btn_disabled.png",
+        "width": 96,
+        "height": 32,
+        "slice": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "textfield": {
+        "texture": "progressivequests:textures/gui/themes/paper/textfield.png",
+        "width": 64,
+        "height": 32,
+        "slice": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "scroll_bar": {
+        "texture": "progressivequests:textures/gui/themes/ooi/scroll_bar.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "scroll_handle": {
+        "texture": "progressivequests:textures/gui/themes/ooi/scroll_handle.png",
+        "width": 32,
+        "height": 32,
+        "slice": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "colors": {
+        "ink_title": "#2A1F14",
+        "ink_body": "#3D2E20",
+        "ink_muted": "#6E5A47",
+        "ink_header": "#FFD479",
+        "ink_accent": "#C49A45",
+        "canvas_bg": "#1E1D24",
+        "canvas_grid": "#2E2D36",
+        "edge_done": "#6EE07A",
+        "edge_ready": "#FFD479",
+        "edge_locked": "#7D7268",
+        "callout_note": "#47D7FF",
+        "callout_lore": "#9B6BFF",
+        "callout_warning": "#D95B5B",
+        "callout_discovery": "#FFD479"
+      }
+    }
+  }
+}

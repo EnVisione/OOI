@@ -20,3 +20,11 @@ Five mods remain pinned in [`tools/update_mods.py`](../../tools/update_mods.py) 
 | Sodium | `0.8.13+mc1.21.1` | Sodium `0.8.14+` marks `veil <= 4.3.2/4.5.2` incompatible, conflicting with `sable 2.0.6` (bundles `veil 4.3.2`). |
 | Reese's Sodium Options | `2.2.6` | Newest release targeting Sodium `0.8.13` (`2.2.7+` requires Sodium `0.8.14`/`0.8.15`). |
 | Create Better FPS | `1.1.5` | `1.1.6` requires Sodium `>= 0.8.14-beta.1`. |
+
+
+## Unified Pixel-Art UI & Narrative Codex
+
+- **Investigation Codex (`What We Currently Know`):** Added directly inside `ProgressiveQuests` (`progressivequests:default/ooi/investigation_codex`) with 10 lore-noun entries and stage-gated `RichDocument` contradiction rewrites across Act II -> Act III.
+- **Unified Resource-Pack Skin (`overrides/kubejs/assets/`):** Skins `ProgressiveQuests` (`theme.json`), `ProgressiveSkills` (`progression.json`), and `ProgressiveStages` (`theme.json`) under the shared OOI weathered-iron, brass, parchment, and Indestructium palette (documented in `docs/dev/ui_style_guide.md`).
+- **Over Stars Content UIs:** Upgraded `NitroJournalScreen`, `LoreScrollScreen`, `VillageContractBoardScreen` (`over_stars_content:village_contract_board`), and `BossArenaHudOverlay` with Crusenho pixel-art sprites and `Anxel.ttf`.
+- **Menus & Splash (`OOI-206`, `OOI-207`, `OOI-227`):** FancyMenu `3.11.2` `ooi_indestructium` theme with global 9-slice iron/brass widgets and Drippy Loading Screen `3.2.1` OOI splash & progress bar.
