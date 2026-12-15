@@ -2,6 +2,7 @@
 #FTB Teams availability does not migrate progress or change membership authority.
 [adapters]
 	ftbteams = true
+	emi = true
 	jei = true
 	roughlyenoughitems = true
 	ftbfiltersystem = true
@@ -12,3 +13,5 @@
 	ftbranks = true
 	luckperms = true
 	sg_economy = true
+	progressiveskills = true
+	quest_token_api = true

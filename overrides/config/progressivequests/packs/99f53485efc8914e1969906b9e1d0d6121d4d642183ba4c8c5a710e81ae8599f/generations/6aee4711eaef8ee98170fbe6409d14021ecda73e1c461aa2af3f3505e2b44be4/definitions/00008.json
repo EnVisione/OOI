@@ -1,0 +1,3857 @@
+{
+  "objects": [
+    {
+      "id": "progressivequests:default/ftb/0fee26328f7bda86",
+      "parent": "progressivequests:default/ftb/6a562a8726bfa4ae",
+      "properties": {
+        "auto": true,
+        "count": "11",
+        "item": "over_stars_content:dungeon_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mining_trip.snbt",
+        "line": 0,
+        "pointer": "/quests/1/rewards/3"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2815f876073f9a6e",
+      "parent": "progressivequests:default/ftb/6a562a8726bfa4ae",
+      "properties": {
+        "auto": true,
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/4df81229a5970250"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mining_trip.snbt",
+        "line": 0,
+        "pointer": "/quests/1/rewards/4"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/195be379dcdf7156",
+      "parent": "progressivequests:default/ftb/6a562a8726bfa4ae",
+      "properties": {
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/195be379dcdf7156/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mining_trip.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/0"
+      },
+      "type": "progressivequests:task/manual"
+    },
+    {
+      "children": [
+        "progressivequests:default/ftb/58e35ea9f25b07e7",
+        "progressivequests:default/ftb/66f779910df3216e"
+      ],
+      "id": "progressivequests:default/ftb/3e95f118b09d4176",
+      "parent": "progressivequests:default/ftb/1f4a8b9c0d2e3f41",
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/chapter/3e95f118b09d4176/title"
+        }
+      },
+      "settings": {
+        "consume_items": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/projectile_weaponary.snbt",
+        "line": 0,
+        "pointer": ""
+      },
+      "type": "progressivequests:chapter"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/66f779910df3216e"
+      ],
+      "id": "progressivequests:default/ftb/58e35ea9f25b07e7",
+      "parent": "progressivequests:default/ftb/3e95f118b09d4176",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/58e35ea9f25b07e7/quest_desc"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/58e35ea9f25b07e7/title"
+        },
+        "x": 14,
+        "y": 28
+      },
+      "rewards": [
+        "progressivequests:default/ftb/0ae060fbc2cbdf7a",
+        "progressivequests:default/ftb/1dcbcce4ad4f2067",
+        "progressivequests:default/ftb/5707479fb501d18a"
+      ],
+      "settings": {
+        "hide_details_until_startable": {
+          "value": true
+        },
+        "hide_until_deps_visible": {
+          "value": true
+        },
+        "repeatable": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/projectile_weaponary.snbt",
+        "line": 0,
+        "pointer": "/quests/0"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1e893784efddb3a6"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/0ae060fbc2cbdf7a",
+      "parent": "progressivequests:default/ftb/58e35ea9f25b07e7",
+      "properties": {
+        "action": "revoke",
+        "auto": true,
+        "provider": "progressivestages:stages",
+        "source_id": "progressivequests:ftb_import",
+        "stage": "progressivestages:fletcher2"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/projectile_weaponary.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/0"
+      },
+      "type": "progressivequests:reward/stage"
+    },
+    {
+      "id": "progressivequests:default/ftb/1dcbcce4ad4f2067",
+      "parent": "progressivequests:default/ftb/58e35ea9f25b07e7",
+      "properties": {
+        "auto": true,
+        "count": "5",
+        "item": "over_stars_content:dungeon_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/projectile_weaponary.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/3"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/5707479fb501d18a",
+      "parent": "progressivequests:default/ftb/58e35ea9f25b07e7",
+      "properties": {
+        "auto": true,
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/4df81229a5970250"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/projectile_weaponary.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/4"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/1e893784efddb3a6",
+      "parent": "progressivequests:default/ftb/58e35ea9f25b07e7",
+      "properties": {
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/1e893784efddb3a6/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/projectile_weaponary.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/0"
+      },
+      "type": "progressivequests:task/manual"
+    },
+    {
+      "id": "progressivequests:default/ftb/66f779910df3216e",
+      "parent": "progressivequests:default/ftb/3e95f118b09d4176",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/66f779910df3216e/quest_desc"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/66f779910df3216e/title"
+        },
+        "x": -14,
+        "y": 28
+      },
+      "settings": {
+        "hide_details_until_startable": {
+          "value": true
+        },
+        "hide_until_deps_visible": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/projectile_weaponary.snbt",
+        "line": 0,
+        "pointer": "/quests/1"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2a70cce3b04fcd22",
+        "progressivequests:default/ftb/1536a0c0214cd32b",
+        "progressivequests:default/ftb/0cd26acf25f1a092",
+        "progressivequests:default/ftb/11445397a1b42e0d",
+        "progressivequests:default/ftb/3524312173da6384"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2a70cce3b04fcd22",
+      "parent": "progressivequests:default/ftb/66f779910df3216e",
+      "properties": {
+        "count": "20",
+        "item": "minecraft:arrow"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/projectile_weaponary.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/1536a0c0214cd32b",
+      "parent": "progressivequests:default/ftb/66f779910df3216e",
+      "properties": {
+        "count": "45",
+        "item": "minecraft:stick"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/projectile_weaponary.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/0cd26acf25f1a092",
+      "parent": "progressivequests:default/ftb/66f779910df3216e",
+      "properties": {
+        "count": "10",
+        "item": "minecraft:flint"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/projectile_weaponary.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/2"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/11445397a1b42e0d",
+      "parent": "progressivequests:default/ftb/66f779910df3216e",
+      "properties": {
+        "count": "10",
+        "item": "minecraft:string"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/projectile_weaponary.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/3"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/3524312173da6384",
+      "parent": "progressivequests:default/ftb/66f779910df3216e",
+      "properties": {
+        "count": "10",
+        "item": "minecraft:oak_planks"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/projectile_weaponary.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/4"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "children": [
+        "progressivequests:default/ftb/308b31113a2a8126",
+        "progressivequests:default/ftb/43f2f65f6b55ad7b"
+      ],
+      "id": "progressivequests:default/ftb/2c0ebe0ee0868981",
+      "parent": "progressivequests:default/ftb/1f4a8b9c0d2e3f41",
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/chapter/2c0ebe0ee0868981/title"
+        }
+      },
+      "settings": {
+        "consume_items": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/quick_mine.snbt",
+        "line": 0,
+        "pointer": ""
+      },
+      "type": "progressivequests:chapter"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/43f2f65f6b55ad7b"
+      ],
+      "id": "progressivequests:default/ftb/308b31113a2a8126",
+      "parent": "progressivequests:default/ftb/2c0ebe0ee0868981",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/308b31113a2a8126/quest_desc"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/308b31113a2a8126/title"
+        },
+        "x": 28,
+        "y": 0
+      },
+      "rewards": [
+        "progressivequests:default/ftb/4e3a1d21abaa7cb6",
+        "progressivequests:default/ftb/1c77aff718079519",
+        "progressivequests:default/ftb/5bbfcf8467eaceac"
+      ],
+      "settings": {
+        "hide_details_until_startable": {
+          "value": true
+        },
+        "hide_until_deps_visible": {
+          "value": true
+        },
+        "repeatable": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/quick_mine.snbt",
+        "line": 0,
+        "pointer": "/quests/0"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/190666b6ed858ef1"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4e3a1d21abaa7cb6",
+      "parent": "progressivequests:default/ftb/308b31113a2a8126",
+      "properties": {
+        "action": "revoke",
+        "auto": true,
+        "provider": "progressivestages:stages",
+        "source_id": "progressivequests:ftb_import",
+        "stage": "progressivestages:miner1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/quick_mine.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/0"
+      },
+      "type": "progressivequests:reward/stage"
+    },
+    {
+      "id": "progressivequests:default/ftb/1c77aff718079519",
+      "parent": "progressivequests:default/ftb/308b31113a2a8126",
+      "properties": {
+        "auto": true,
+        "count": "3",
+        "item": "over_stars_content:dungeon_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/quick_mine.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/3"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/5bbfcf8467eaceac",
+      "parent": "progressivequests:default/ftb/308b31113a2a8126",
+      "properties": {
+        "auto": true,
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/4df81229a5970250"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/quick_mine.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/4"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/190666b6ed858ef1",
+      "parent": "progressivequests:default/ftb/308b31113a2a8126",
+      "properties": {
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/190666b6ed858ef1/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/quick_mine.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/0"
+      },
+      "type": "progressivequests:task/manual"
+    },
+    {
+      "id": "progressivequests:default/ftb/43f2f65f6b55ad7b",
+      "parent": "progressivequests:default/ftb/2c0ebe0ee0868981",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/43f2f65f6b55ad7b/quest_desc"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/43f2f65f6b55ad7b/title"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "settings": {
+        "hide_details_until_startable": {
+          "value": true
+        },
+        "hide_until_deps_visible": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/quick_mine.snbt",
+        "line": 0,
+        "pointer": "/quests/1"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/247d099fcd56681c",
+        "progressivequests:default/ftb/23577dea94a2261d",
+        "progressivequests:default/ftb/633df581c7d9cb0a",
+        "progressivequests:default/ftb/13dbd3bee3b5cc41"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/247d099fcd56681c",
+      "parent": "progressivequests:default/ftb/43f2f65f6b55ad7b",
+      "properties": {
+        "count": "5",
+        "item": "minecraft:raw_iron"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/quick_mine.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/23577dea94a2261d",
+      "parent": "progressivequests:default/ftb/43f2f65f6b55ad7b",
+      "properties": {
+        "count": "15",
+        "item": "minecraft:raw_copper"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/quick_mine.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/633df581c7d9cb0a",
+      "parent": "progressivequests:default/ftb/43f2f65f6b55ad7b",
+      "properties": {
+        "count": "3",
+        "item": "minecraft:raw_gold"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/quick_mine.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/2"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/13dbd3bee3b5cc41",
+      "parent": "progressivequests:default/ftb/43f2f65f6b55ad7b",
+      "properties": {
+        "count": "20",
+        "item": "minecraft:cobblestone"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/quick_mine.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/3"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "children": [
+        "progressivequests:default/ftb/0344b7019d2a3cf4",
+        "progressivequests:default/ftb/0c1bd50996508dde"
+      ],
+      "id": "progressivequests:default/ftb/23d76bcc250c4b2a",
+      "parent": "progressivequests:default/ftb/1f4a8b9c0d2e3f41",
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/chapter/23d76bcc250c4b2a/title"
+        }
+      },
+      "settings": {
+        "consume_items": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/tools_restock.snbt",
+        "line": 0,
+        "pointer": ""
+      },
+      "type": "progressivequests:chapter"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/0c1bd50996508dde"
+      ],
+      "id": "progressivequests:default/ftb/0344b7019d2a3cf4",
+      "parent": "progressivequests:default/ftb/23d76bcc250c4b2a",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/0344b7019d2a3cf4/quest_desc"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/0344b7019d2a3cf4/title"
+        },
+        "x": 28,
+        "y": 42
+      },
+      "rewards": [
+        "progressivequests:default/ftb/5fdcfcc33749187f",
+        "progressivequests:default/ftb/194ca314625a80ed",
+        "progressivequests:default/ftb/4c85e1be713acb32"
+      ],
+      "settings": {
+        "hide_details_until_startable": {
+          "value": true
+        },
+        "hide_until_deps_visible": {
+          "value": true
+        },
+        "repeatable": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/tools_restock.snbt",
+        "line": 0,
+        "pointer": "/quests/0"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/16968f7e48905603"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/5fdcfcc33749187f",
+      "parent": "progressivequests:default/ftb/0344b7019d2a3cf4",
+      "properties": {
+        "action": "revoke",
+        "auto": true,
+        "provider": "progressivestages:stages",
+        "source_id": "progressivequests:ftb_import",
+        "stage": "progressivestages:toolsmith1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/tools_restock.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/0"
+      },
+      "type": "progressivequests:reward/stage"
+    },
+    {
+      "id": "progressivequests:default/ftb/194ca314625a80ed",
+      "parent": "progressivequests:default/ftb/0344b7019d2a3cf4",
+      "properties": {
+        "auto": true,
+        "count": "5",
+        "item": "over_stars_content:dungeon_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/tools_restock.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/3"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/4c85e1be713acb32",
+      "parent": "progressivequests:default/ftb/0344b7019d2a3cf4",
+      "properties": {
+        "auto": true,
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/4df81229a5970250"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/tools_restock.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/4"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/16968f7e48905603",
+      "parent": "progressivequests:default/ftb/0344b7019d2a3cf4",
+      "properties": {
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/16968f7e48905603/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/tools_restock.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/0"
+      },
+      "type": "progressivequests:task/manual"
+    },
+    {
+      "id": "progressivequests:default/ftb/0c1bd50996508dde",
+      "parent": "progressivequests:default/ftb/23d76bcc250c4b2a",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/0c1bd50996508dde/quest_desc"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/0c1bd50996508dde/title"
+        },
+        "x": 0,
+        "y": 42
+      },
+      "settings": {
+        "hide_details_until_startable": {
+          "value": true
+        },
+        "hide_until_deps_visible": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/tools_restock.snbt",
+        "line": 0,
+        "pointer": "/quests/1"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1e50bc8447f31c7a",
+        "progressivequests:default/ftb/55588c1a7334e0d0",
+        "progressivequests:default/ftb/24fd541f62505cac",
+        "progressivequests:default/ftb/2faf3f030a4d1261"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1e50bc8447f31c7a",
+      "parent": "progressivequests:default/ftb/0c1bd50996508dde",
+      "properties": {
+        "count": "20",
+        "item": "minecraft:oak_planks"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/tools_restock.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/55588c1a7334e0d0",
+      "parent": "progressivequests:default/ftb/0c1bd50996508dde",
+      "properties": {
+        "count": "50",
+        "item": "minecraft:stick"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/tools_restock.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/24fd541f62505cac",
+      "parent": "progressivequests:default/ftb/0c1bd50996508dde",
+      "properties": {
+        "count": "15",
+        "item": "minecraft:iron_ingot"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/tools_restock.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/2"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2faf3f030a4d1261",
+      "parent": "progressivequests:default/ftb/0c1bd50996508dde",
+      "properties": {
+        "count": "10",
+        "item": "minecraft:stone"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/tools_restock.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/3"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "children": [
+        "progressivequests:default/ftb/7a8d174878096063",
+        "progressivequests:default/ftb/33b2da94f06936ca"
+      ],
+      "id": "progressivequests:default/ftb/47c2f9146c25d7e4",
+      "parent": "progressivequests:default/ftb/1f4a8b9c0d2e3f41",
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/chapter/47c2f9146c25d7e4/title"
+        }
+      },
+      "settings": {
+        "consume_items": {
+          "value": true
+        },
+        "hide_details_until_startable": {
+          "value": true
+        },
+        "hide_until_deps_visible": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/vegetable_harvest.snbt",
+        "line": 0,
+        "pointer": ""
+      },
+      "type": "progressivequests:chapter"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/33b2da94f06936ca"
+      ],
+      "id": "progressivequests:default/ftb/7a8d174878096063",
+      "parent": "progressivequests:default/ftb/47c2f9146c25d7e4",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/7a8d174878096063/quest_desc"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/7a8d174878096063/title"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "rewards": [
+        "progressivequests:default/ftb/37391d3d78e381ba",
+        "progressivequests:default/ftb/57b65be733426383",
+        "progressivequests:default/ftb/0e657af8934d3bed"
+      ],
+      "settings": {
+        "repeatable": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/vegetable_harvest.snbt",
+        "line": 0,
+        "pointer": "/quests/0"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0a18688110cb7865"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/37391d3d78e381ba",
+      "parent": "progressivequests:default/ftb/7a8d174878096063",
+      "properties": {
+        "action": "revoke",
+        "auto": true,
+        "provider": "progressivestages:stages",
+        "source_id": "progressivequests:ftb_import",
+        "stage": "progressivestages:farmer2"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/vegetable_harvest.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/0"
+      },
+      "type": "progressivequests:reward/stage"
+    },
+    {
+      "id": "progressivequests:default/ftb/57b65be733426383",
+      "parent": "progressivequests:default/ftb/7a8d174878096063",
+      "properties": {
+        "auto": true,
+        "count": "5",
+        "item": "over_stars_content:dungeon_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/vegetable_harvest.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/3"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/0e657af8934d3bed",
+      "parent": "progressivequests:default/ftb/7a8d174878096063",
+      "properties": {
+        "auto": true,
+        "table_id": "progressivequests:default/ftb/4df81229a5970250"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/vegetable_harvest.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/4"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/0a18688110cb7865",
+      "parent": "progressivequests:default/ftb/7a8d174878096063",
+      "properties": {
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/0a18688110cb7865/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/vegetable_harvest.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/0"
+      },
+      "type": "progressivequests:task/manual"
+    },
+    {
+      "id": "progressivequests:default/ftb/33b2da94f06936ca",
+      "parent": "progressivequests:default/ftb/47c2f9146c25d7e4",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/33b2da94f06936ca/quest_desc"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/33b2da94f06936ca/title"
+        },
+        "x": -28,
+        "y": 0
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/vegetable_harvest.snbt",
+        "line": 0,
+        "pointer": "/quests/1"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/08185550261cfcd2",
+        "progressivequests:default/ftb/46c999707090c24d",
+        "progressivequests:default/ftb/550af800789836f6"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/08185550261cfcd2",
+      "parent": "progressivequests:default/ftb/33b2da94f06936ca",
+      "properties": {
+        "count": "60",
+        "item": "minecraft:carrot"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/vegetable_harvest.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/46c999707090c24d",
+      "parent": "progressivequests:default/ftb/33b2da94f06936ca",
+      "properties": {
+        "count": "40",
+        "item": "minecraft:beetroot"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/vegetable_harvest.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/550af800789836f6",
+      "parent": "progressivequests:default/ftb/33b2da94f06936ca",
+      "properties": {
+        "count": "50",
+        "item": "minecraft:potato"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/vegetable_harvest.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/2"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "children": [
+        "progressivequests:default/ftb/1f1e7f30e98ba32e",
+        "progressivequests:default/ftb/51ef1518f37375c6"
+      ],
+      "id": "progressivequests:default/ftb/1411396f4ff835d7",
+      "parent": "progressivequests:default/ftb/1f4a8b9c0d2e3f41",
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/chapter/1411396f4ff835d7/title"
+        }
+      },
+      "settings": {
+        "hide_details_until_startable": {
+          "value": true
+        },
+        "hide_until_deps_visible": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/villager_quest.snbt",
+        "line": 0,
+        "pointer": ""
+      },
+      "type": "progressivequests:chapter"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/51ef1518f37375c6"
+      ],
+      "id": "progressivequests:default/ftb/1f1e7f30e98ba32e",
+      "parent": "progressivequests:default/ftb/1411396f4ff835d7",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/1f1e7f30e98ba32e/quest_desc"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/1f1e7f30e98ba32e/title"
+        },
+        "x": -56,
+        "y": -14
+      },
+      "rewards": [
+        "progressivequests:default/ftb/464ff3c64e88a4c7",
+        "progressivequests:default/ftb/027abcededcce9d7",
+        "progressivequests:default/ftb/25854b533a6665c9"
+      ],
+      "settings": {
+        "repeatable": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/villager_quest.snbt",
+        "line": 0,
+        "pointer": "/quests/0"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4992a572abd7ec3c"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/464ff3c64e88a4c7",
+      "parent": "progressivequests:default/ftb/1f1e7f30e98ba32e",
+      "properties": {
+        "action": "revoke",
+        "auto": true,
+        "provider": "progressivestages:stages",
+        "source_id": "progressivequests:ftb_import",
+        "stage": "progressivestages:farmer1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/villager_quest.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/0"
+      },
+      "type": "progressivequests:reward/stage"
+    },
+    {
+      "id": "progressivequests:default/ftb/027abcededcce9d7",
+      "parent": "progressivequests:default/ftb/1f1e7f30e98ba32e",
+      "properties": {
+        "auto": true,
+        "count": "3",
+        "item": "over_stars_content:dungeon_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/villager_quest.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/3"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/25854b533a6665c9",
+      "parent": "progressivequests:default/ftb/1f1e7f30e98ba32e",
+      "properties": {
+        "auto": true,
+        "table_id": "progressivequests:default/ftb/4df81229a5970250"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/villager_quest.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/4"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/4992a572abd7ec3c",
+      "parent": "progressivequests:default/ftb/1f1e7f30e98ba32e",
+      "properties": {
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/4992a572abd7ec3c/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/villager_quest.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/0"
+      },
+      "type": "progressivequests:task/manual"
+    },
+    {
+      "id": "progressivequests:default/ftb/51ef1518f37375c6",
+      "parent": "progressivequests:default/ftb/1411396f4ff835d7",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/51ef1518f37375c6/quest_desc"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/51ef1518f37375c6/title"
+        },
+        "x": -84,
+        "y": -14
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/villager_quest.snbt",
+        "line": 0,
+        "pointer": "/quests/1"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/21f1580aa8cb405f",
+        "progressivequests:default/ftb/65ff04f41c833be5"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/21f1580aa8cb405f",
+      "parent": "progressivequests:default/ftb/51ef1518f37375c6",
+      "properties": {
+        "count": "100",
+        "item": "minecraft:wheat"
+      },
+      "settings": {
+        "consume_items": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/villager_quest.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/65ff04f41c833be5",
+      "parent": "progressivequests:default/ftb/51ef1518f37375c6",
+      "properties": {
+        "count": "120",
+        "item": "minecraft:wheat_seeds"
+      },
+      "settings": {
+        "consume_items": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/villager_quest.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "children": [
+        "progressivequests:default/ftb/51b6ed7869f8f80d",
+        "progressivequests:default/ftb/7eada462b32668dd",
+        "progressivequests:default/ftb/3cf39dbcadf0cccb",
+        "progressivequests:default/ftb/2d664c2184e2cd0b",
+        "progressivequests:default/ftb/2b6ab37e6f3d8c1a",
+        "progressivequests:default/ftb/2b17d03731256d52",
+        "progressivequests:default/ftb/40249ac4f89ded67",
+        "progressivequests:default/ftb/0cf84969b01d9c67",
+        "progressivequests:default/ftb/41bf6f0ff6a53def",
+        "progressivequests:default/ftb/271d3d5f0b3e4220",
+        "progressivequests:default/ftb/503d94ccd7858bb6",
+        "progressivequests:default/ftb/1172aa4e8a272b68",
+        "progressivequests:default/ftb/42518930d8ec98a8",
+        "progressivequests:default/ftb/03d0e9f88ded3cc8",
+        "progressivequests:default/ftb/6d46aa4f5f34536b",
+        "progressivequests:default/ftb/540ac4da5893a833",
+        "progressivequests:default/ftb/7c824548616ce9f8",
+        "progressivequests:default/ftb/6a304819f7b8ecad",
+        "progressivequests:default/ftb/066fd856280e1e7e",
+        "progressivequests:default/ftb/741e63371d72b71c",
+        "progressivequests:default/ftb/7f9eaff5f50cc69c",
+        "progressivequests:default/ftb/20b003ed256d4ba7",
+        "progressivequests:default/ftb/09d0e20b7c9bd830",
+        "progressivequests:default/ftb/17e14c39ab177128",
+        "progressivequests:default/ftb/602ef7318a166019",
+        "progressivequests:default/ftb/1b577691c4f86f42",
+        "progressivequests:default/ftb/5a297b7adc733169",
+        "progressivequests:default/ftb/79abe954c2109999",
+        "progressivequests:default/ftb/6c832963bc5e2f24",
+        "progressivequests:default/ftb/541023dcd2e54f1f",
+        "progressivequests:default/ftb/42f152c2cda3f8a3",
+        "progressivequests:default/ftb/76be9dff4ddd686e",
+        "progressivequests:default/ftb/0e9fc13557cc43b3",
+        "progressivequests:default/ftb/72fd2f9405c2f0fa",
+        "progressivequests:default/ftb/2b499567c4cd48ed",
+        "progressivequests:default/ftb/74db141c2eacb2d2",
+        "progressivequests:default/ftb/2f31358f0d7094f9",
+        "progressivequests:default/ftb/35e74b88f9efd5b2",
+        "progressivequests:default/ftb/7e942ab10812231e",
+        "progressivequests:default/ftb/7ce7bdce773a3a19",
+        "progressivequests:default/ftb/42222bb1eebbe158",
+        "progressivequests:default/ftb/42ed03f1aada1d03"
+      ],
+      "id": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "parent": "progressivequests:default/ftb/0852356ba522c1eb",
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/chapter/61faa6598dd00ad6/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": ""
+      },
+      "type": "progressivequests:chapter"
+    },
+    {
+      "id": "progressivequests:default/ftb/51b6ed7869f8f80d",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": -84,
+        "y": 0
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/0"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/09f2533184ff837f",
+        "progressivequests:default/ftb/3d0e62acd442b972"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/09f2533184ff837f",
+      "parent": "progressivequests:default/ftb/51b6ed7869f8f80d",
+      "properties": {
+        "count": "1",
+        "item": "simplyswords:iron_warglaive"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/3d0e62acd442b972",
+      "parent": "progressivequests:default/ftb/51b6ed7869f8f80d",
+      "properties": {
+        "count": "1",
+        "item": "simplyswords:iron_greataxe"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/7eada462b32668dd",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": -28,
+        "y": -28
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/1"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1da310357921cea5"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1da310357921cea5",
+      "parent": "progressivequests:default/ftb/7eada462b32668dd",
+      "properties": {
+        "count": "1",
+        "item": "minecraft:diamond_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/3cf39dbcadf0cccb",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": -28,
+        "y": 0
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/2"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/5b86fa6d8b64ea19"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/5b86fa6d8b64ea19",
+      "parent": "progressivequests:default/ftb/3cf39dbcadf0cccb",
+      "properties": {
+        "count": "1",
+        "item": "minecraft:diamond_chestplate"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/2/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2d664c2184e2cd0b",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": -28,
+        "y": 28
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/3"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1f3a13b4e36c4b8e"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1f3a13b4e36c4b8e",
+      "parent": "progressivequests:default/ftb/2d664c2184e2cd0b",
+      "properties": {
+        "count": "1",
+        "item": "minecraft:diamond_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/3/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2b6ab37e6f3d8c1a",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": -28,
+        "y": 56
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/4"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/388bb2f9aa694c86"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/388bb2f9aa694c86",
+      "parent": "progressivequests:default/ftb/2b6ab37e6f3d8c1a",
+      "properties": {
+        "count": "1",
+        "item": "minecraft:diamond_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/4/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2b17d03731256d52",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 14,
+        "y": -28
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/5"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/280d02494f0b914e"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/280d02494f0b914e",
+      "parent": "progressivequests:default/ftb/2b17d03731256d52",
+      "properties": {
+        "count": "1",
+        "item": "minecraft:netherite_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/5/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/40249ac4f89ded67",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 14,
+        "y": 0
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/6"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/75ffb14257da1587"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/75ffb14257da1587",
+      "parent": "progressivequests:default/ftb/40249ac4f89ded67",
+      "properties": {
+        "count": "1",
+        "item": "minecraft:netherite_chestplate"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/6/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/0cf84969b01d9c67",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 14,
+        "y": 56
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/7"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/6af03a9ff784e310"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/6af03a9ff784e310",
+      "parent": "progressivequests:default/ftb/0cf84969b01d9c67",
+      "properties": {
+        "count": "1",
+        "item": "minecraft:netherite_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/7/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/41bf6f0ff6a53def",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 14,
+        "y": 28
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/8"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4bfe2d5049145e88"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4bfe2d5049145e88",
+      "parent": "progressivequests:default/ftb/41bf6f0ff6a53def",
+      "properties": {
+        "count": "1",
+        "item": "minecraft:netherite_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/8/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/271d3d5f0b3e4220",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 56,
+        "y": 14
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/9"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3112823500210366"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3112823500210366",
+      "parent": "progressivequests:default/ftb/271d3d5f0b3e4220",
+      "properties": {
+        "count": "1",
+        "item": "knightlib:great_chalice"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/9/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/503d94ccd7858bb6",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 98,
+        "y": 14
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/10"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/5ee3c94068990912"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/5ee3c94068990912",
+      "parent": "progressivequests:default/ftb/503d94ccd7858bb6",
+      "properties": {
+        "count": "1",
+        "item": "knightlib:filled_grail"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/10/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/1172aa4e8a272b68",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 70,
+        "y": -28
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/11"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/45273d7ae2debc5b",
+        "progressivequests:default/ftb/0f35cfedc375a496"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/45273d7ae2debc5b",
+      "parent": "progressivequests:default/ftb/1172aa4e8a272b68",
+      "properties": {
+        "count": "1",
+        "item": "knightlib:small_essence"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/11/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/0f35cfedc375a496",
+      "parent": "progressivequests:default/ftb/1172aa4e8a272b68",
+      "properties": {
+        "count": "1",
+        "item": "knightlib:great_essence"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/11/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/42518930d8ec98a8",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": -28,
+        "y": 98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/12"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3948f2570f9d0857",
+        "progressivequests:default/ftb/1114b4237605ee4b",
+        "progressivequests:default/ftb/2b07be49a5a3683b"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3948f2570f9d0857",
+      "parent": "progressivequests:default/ftb/42518930d8ec98a8",
+      "properties": {
+        "count": "1",
+        "filters": [
+          {
+            "properties": {
+              "displayItems": [],
+              "filter": "ftbfiltersystem:item_tag(simplyswords:diamond_gear)"
+            },
+            "type": "ftbfiltersystem:smart_filter"
+          }
+        ],
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/3948f2570f9d0857/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/12/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/1114b4237605ee4b",
+      "parent": "progressivequests:default/ftb/42518930d8ec98a8",
+      "properties": {
+        "count": "1",
+        "item": "minecraft:diamond_sword"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/12/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2b07be49a5a3683b",
+      "parent": "progressivequests:default/ftb/42518930d8ec98a8",
+      "properties": {
+        "count": "1",
+        "item": "minecraft:diamond_axe"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/12/tasks/2"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/03d0e9f88ded3cc8",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 14,
+        "y": 98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/13"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1a4c0f1d467f501b",
+        "progressivequests:default/ftb/23b17b0138ea6747",
+        "progressivequests:default/ftb/48056076175d9777"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1a4c0f1d467f501b",
+      "parent": "progressivequests:default/ftb/03d0e9f88ded3cc8",
+      "properties": {
+        "count": "1",
+        "filters": [
+          {
+            "properties": {
+              "displayItems": [],
+              "filter": "ftbfiltersystem:item_tag(simplyswords:netherite_gear)"
+            },
+            "type": "ftbfiltersystem:smart_filter"
+          }
+        ],
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/1a4c0f1d467f501b/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/13/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/23b17b0138ea6747",
+      "parent": "progressivequests:default/ftb/03d0e9f88ded3cc8",
+      "properties": {
+        "count": "1",
+        "item": "minecraft:netherite_sword"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/13/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/48056076175d9777",
+      "parent": "progressivequests:default/ftb/03d0e9f88ded3cc8",
+      "properties": {
+        "count": "1",
+        "item": "minecraft:netherite_axe"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/13/tasks/2"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/6d46aa4f5f34536b",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "subtitle": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/6d46aa4f5f34536b/quest_subtitle"
+        },
+        "x": 140,
+        "y": 14
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/14"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/21a48a6589a74f8c"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/21a48a6589a74f8c",
+      "parent": "progressivequests:default/ftb/6d46aa4f5f34536b",
+      "properties": {
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/21a48a6589a74f8c/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/14/tasks/0"
+      },
+      "type": "progressivequests:task/manual"
+    },
+    {
+      "id": "progressivequests:default/ftb/540ac4da5893a833",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 112,
+        "y": 84
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/15"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3e0af627a47eb894"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3e0af627a47eb894",
+      "parent": "progressivequests:default/ftb/540ac4da5893a833",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/15/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "epicfight:skillbook",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/7c824548616ce9f8",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 154,
+        "y": -126
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/16"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0ba6b19d0ccad5d0"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/0ba6b19d0ccad5d0",
+      "parent": "progressivequests:default/ftb/7c824548616ce9f8",
+      "properties": {
+        "count": "1",
+        "item": "armageddon_mod:elvenite_armor_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/16/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/6a304819f7b8ecad",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 154,
+        "y": -98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/17"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/25a95a8695e9af53"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/25a95a8695e9af53",
+      "parent": "progressivequests:default/ftb/6a304819f7b8ecad",
+      "properties": {
+        "count": "1",
+        "item": "armageddon_mod:elvenite_armor_chestplate"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/17/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/066fd856280e1e7e",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 154,
+        "y": -70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/18"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/55f293d376b4dbf8"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/55f293d376b4dbf8",
+      "parent": "progressivequests:default/ftb/066fd856280e1e7e",
+      "properties": {
+        "count": "1",
+        "item": "armageddon_mod:elvenite_armor_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/18/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/741e63371d72b71c",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 154,
+        "y": -42
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/19"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/7e2c89b5328e1cb7"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/7e2c89b5328e1cb7",
+      "parent": "progressivequests:default/ftb/741e63371d72b71c",
+      "properties": {
+        "count": "1",
+        "item": "armageddon_mod:elvenite_armor_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/19/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/7f9eaff5f50cc69c",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 196,
+        "y": -126
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/20"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/19ea14117f49d939"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/19ea14117f49d939",
+      "parent": "progressivequests:default/ftb/7f9eaff5f50cc69c",
+      "properties": {
+        "count": "1",
+        "item": "armageddon_mod:voiderite_armor_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/20/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/20b003ed256d4ba7",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 196,
+        "y": -98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/21"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/769a1b1bc36c51ad"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/769a1b1bc36c51ad",
+      "parent": "progressivequests:default/ftb/20b003ed256d4ba7",
+      "properties": {
+        "count": "1",
+        "item": "armageddon_mod:voiderite_armor_chestplate"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/21/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/09d0e20b7c9bd830",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 196,
+        "y": -70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/22"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/453a22434a2799dc"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/453a22434a2799dc",
+      "parent": "progressivequests:default/ftb/09d0e20b7c9bd830",
+      "properties": {
+        "count": "1",
+        "item": "armageddon_mod:voiderite_armor_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/22/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/17e14c39ab177128",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 196,
+        "y": -42
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/23"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/63ec1d4b6ad5b17b"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/63ec1d4b6ad5b17b",
+      "parent": "progressivequests:default/ftb/17e14c39ab177128",
+      "properties": {
+        "count": "1",
+        "item": "armageddon_mod:voiderite_armor_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/23/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/602ef7318a166019",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 238,
+        "y": -126
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/24"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3931f3b8b18b4dbf"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3931f3b8b18b4dbf",
+      "parent": "progressivequests:default/ftb/602ef7318a166019",
+      "properties": {
+        "count": "1",
+        "item": "armageddon_mod:calamitous_armor_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/24/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/1b577691c4f86f42",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 238,
+        "y": -98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/25"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/162ca98c84ead7c9"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/162ca98c84ead7c9",
+      "parent": "progressivequests:default/ftb/1b577691c4f86f42",
+      "properties": {
+        "count": "1",
+        "item": "armageddon_mod:calamitous_armor_chestplate"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/25/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/5a297b7adc733169",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 238,
+        "y": -70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/26"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2b98cba6697ae6d5"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2b98cba6697ae6d5",
+      "parent": "progressivequests:default/ftb/5a297b7adc733169",
+      "properties": {
+        "count": "1",
+        "item": "armageddon_mod:calamitous_armor_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/26/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/79abe954c2109999",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 238,
+        "y": -42
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/27"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4baeeb161bc00eb3"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4baeeb161bc00eb3",
+      "parent": "progressivequests:default/ftb/79abe954c2109999",
+      "properties": {
+        "count": "1",
+        "item": "armageddon_mod:calamitous_armor_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/27/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/6c832963bc5e2f24",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 280,
+        "y": -126
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/28"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1bbbac5b9db4385e"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1bbbac5b9db4385e",
+      "parent": "progressivequests:default/ftb/6c832963bc5e2f24",
+      "properties": {
+        "count": "1",
+        "item": "armageddon_mod:bloody_armor_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/28/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/541023dcd2e54f1f",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 280,
+        "y": -98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/29"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/70757053c8175204"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/70757053c8175204",
+      "parent": "progressivequests:default/ftb/541023dcd2e54f1f",
+      "properties": {
+        "count": "1",
+        "item": "armageddon_mod:bloody_armor_chestplate"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/29/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/42f152c2cda3f8a3",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 280,
+        "y": -70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/30"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/270e7bd2251f3e41"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/270e7bd2251f3e41",
+      "parent": "progressivequests:default/ftb/42f152c2cda3f8a3",
+      "properties": {
+        "count": "1",
+        "item": "armageddon_mod:bloody_armor_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/30/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/76be9dff4ddd686e",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 280,
+        "y": -42
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/31"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3577d6d51eaecbda"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3577d6d51eaecbda",
+      "parent": "progressivequests:default/ftb/76be9dff4ddd686e",
+      "properties": {
+        "count": "1",
+        "item": "armageddon_mod:bloody_armor_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/31/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/0e9fc13557cc43b3",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 322,
+        "y": -126
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/32"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/68dde2db7bc69ba4"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/68dde2db7bc69ba4",
+      "parent": "progressivequests:default/ftb/0e9fc13557cc43b3",
+      "properties": {
+        "count": "1",
+        "item": "armageddon_mod:helionite_armor_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/32/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/72fd2f9405c2f0fa",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 322,
+        "y": -98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/33"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/44afabd81f1bc4b4"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/44afabd81f1bc4b4",
+      "parent": "progressivequests:default/ftb/72fd2f9405c2f0fa",
+      "properties": {
+        "count": "1",
+        "item": "armageddon_mod:helionite_armor_chestplate"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/33/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2b499567c4cd48ed",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 322,
+        "y": -70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/34"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1dff51b40ed36547"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1dff51b40ed36547",
+      "parent": "progressivequests:default/ftb/2b499567c4cd48ed",
+      "properties": {
+        "count": "1",
+        "item": "armageddon_mod:helionite_armor_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/34/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/74db141c2eacb2d2",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 322,
+        "y": -42
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/35"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/22d6db8ad0c3760f"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/22d6db8ad0c3760f",
+      "parent": "progressivequests:default/ftb/74db141c2eacb2d2",
+      "properties": {
+        "count": "1",
+        "item": "armageddon_mod:helionite_armor_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/35/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2f31358f0d7094f9",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 154,
+        "y": -168
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/36"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/457e3d3d8ea93f4e"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/457e3d3d8ea93f4e",
+      "parent": "progressivequests:default/ftb/2f31358f0d7094f9",
+      "properties": {
+        "count": "1",
+        "filters": [
+          {
+            "properties": {
+              "displayItems": [],
+              "filter": "ftbfiltersystem:item_tag(forge:elvenite_tools)"
+            },
+            "type": "ftbfiltersystem:smart_filter"
+          }
+        ],
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/457e3d3d8ea93f4e/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/36/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/35e74b88f9efd5b2",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 196,
+        "y": -168
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/37"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/123bce018861358e"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/123bce018861358e",
+      "parent": "progressivequests:default/ftb/35e74b88f9efd5b2",
+      "properties": {
+        "count": "1",
+        "filters": [
+          {
+            "properties": {
+              "displayItems": [],
+              "filter": "ftbfiltersystem:item_tag(forge:voiderite_tools)"
+            },
+            "type": "ftbfiltersystem:smart_filter"
+          }
+        ],
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/123bce018861358e/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/37/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/7e942ab10812231e",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 280,
+        "y": -168
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/38"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/25418b9968dea6b8"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/25418b9968dea6b8",
+      "parent": "progressivequests:default/ftb/7e942ab10812231e",
+      "properties": {
+        "count": "1",
+        "filters": [
+          {
+            "properties": {
+              "displayItems": [],
+              "filter": "ftbfiltersystem:item_tag(forge:bloody_tools)"
+            },
+            "type": "ftbfiltersystem:smart_filter"
+          }
+        ],
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/25418b9968dea6b8/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/38/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/7ce7bdce773a3a19",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 322,
+        "y": -168
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/39"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/7c83899ad64b516d"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/7c83899ad64b516d",
+      "parent": "progressivequests:default/ftb/7ce7bdce773a3a19",
+      "properties": {
+        "count": "1",
+        "filters": [
+          {
+            "properties": {
+              "displayItems": [],
+              "filter": "ftbfiltersystem:item_tag(forge:helionite_tools)"
+            },
+            "type": "ftbfiltersystem:smart_filter"
+          }
+        ],
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/7c83899ad64b516d/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/39/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/42222bb1eebbe158",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": 84,
+        "y": 56
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/40"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/6fbfeac5f30251fd"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/6fbfeac5f30251fd",
+      "parent": "progressivequests:default/ftb/42222bb1eebbe158",
+      "properties": {
+        "count": "1",
+        "filters": [
+          {
+            "properties": {
+              "displayItems": [],
+              "filter": "ftbfiltersystem:item_tag(simplyswords:runic_weapons)"
+            },
+            "type": "ftbfiltersystem:smart_filter"
+          }
+        ],
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/6fbfeac5f30251fd/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/40/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/42ed03f1aada1d03",
+      "parent": "progressivequests:default/ftb/61faa6598dd00ad6",
+      "properties": {
+        "x": -28,
+        "y": -70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/41"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/30b92a8302f34988"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/30b92a8302f34988",
+      "parent": "progressivequests:default/ftb/42ed03f1aada1d03",
+      "properties": {
+        "count": "1",
+        "item": "minecraft:shield"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_knight.snbt",
+        "line": 0,
+        "pointer": "/quests/41/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "children": [
+        "progressivequests:default/ftb/7e0a20757b9f98c3",
+        "progressivequests:default/ftb/57df2d127220cdc6",
+        "progressivequests:default/ftb/221ec5dcd5d6f6a7",
+        "progressivequests:default/ftb/7e84fba63134ff3c",
+        "progressivequests:default/ftb/662f89225f3c4afd",
+        "progressivequests:default/ftb/42c3bb895536b0cc",
+        "progressivequests:default/ftb/426958b0ec6c505b",
+        "progressivequests:default/ftb/6bb8f5074c2e967b",
+        "progressivequests:default/ftb/4dc82d4c1c3bba22",
+        "progressivequests:default/ftb/7549bfef252e81c2",
+        "progressivequests:default/ftb/3d4742eface6c43c",
+        "progressivequests:default/ftb/5b43ef8fd3703b56",
+        "progressivequests:default/ftb/2a37c456670d38a0",
+        "progressivequests:default/ftb/6d790b1557417c2e",
+        "progressivequests:default/ftb/3e8e998dc4e65b2d",
+        "progressivequests:default/ftb/452fb3866087fe0a",
+        "progressivequests:default/ftb/7d550c099eb6409d",
+        "progressivequests:default/ftb/721fc43ec3e97e23",
+        "progressivequests:default/ftb/072234d0c8e1d17e",
+        "progressivequests:default/ftb/7c1e51ee0fea5e8c",
+        "progressivequests:default/ftb/65fef0e77ffffede",
+        "progressivequests:default/ftb/0d1af9b500c7b798",
+        "progressivequests:default/ftb/13ce514e8257ab65",
+        "progressivequests:default/ftb/155b8e4ff2548caf",
+        "progressivequests:default/ftb/2077490e84a96604",
+        "progressivequests:default/ftb/6852e334df55e23f",
+        "progressivequests:default/ftb/4e1edab245c53c8f",
+        "progressivequests:default/ftb/49977573bd33789d",
+        "progressivequests:default/ftb/49988cd9d788c009",
+        "progressivequests:default/ftb/6b139180c6733216",
+        "progressivequests:default/ftb/47e016a42c9ab051",
+        "progressivequests:default/ftb/599ee68d08eb499c",
+        "progressivequests:default/ftb/17ef7778766501d2",
+        "progressivequests:default/ftb/5a1d6fd1fc8ff69e",
+        "progressivequests:default/ftb/1caaa51858835244",
+        "progressivequests:default/ftb/1dd7f4b494b7b461",
+        "progressivequests:default/ftb/2f08fad691a71037",
+        "progressivequests:default/ftb/6720f74830914a4e",
+        "progressivequests:default/ftb/43f25a33d1fc8457",
+        "progressivequests:default/ftb/56082f6d07bdb91f",
+        "progressivequests:default/ftb/7c6ef4f5ccceed1d",
+        "progressivequests:default/ftb/7f1ceb19d707b590",
+        "progressivequests:default/ftb/03e6b4e01c7d7007",
+        "progressivequests:default/ftb/2a0ad8ecc44809ae",
+        "progressivequests:default/ftb/2cefb59958ec164e",
+        "progressivequests:default/ftb/1eccb5c165cd4e70",
+        "progressivequests:default/ftb/4f212c7b2592900f",
+        "progressivequests:default/ftb/1e5fb15bc8716f27",
+        "progressivequests:default/ftb/52288835eb26c44b",
+        "progressivequests:default/ftb/00efbf6e3a9e5838",
+        "progressivequests:default/ftb/61c676fb937c967a",
+        "progressivequests:default/ftb/76443b28ebb09ae9",
+        "progressivequests:default/ftb/013f515bd5bf96ed",
+        "progressivequests:default/ftb/470a111d928d1433",
+        "progressivequests:default/ftb/7db0b7a0aeb7a6b9",
+        "progressivequests:default/ftb/241e1cd1e3351cea",
+        "progressivequests:default/ftb/11def911ec1506dd",
+        "progressivequests:default/ftb/47a49186072d50ec",
+        "progressivequests:default/ftb/32c496fa11851ec4",
+        "progressivequests:default/ftb/5f9db5b6f94664a6",
+        "progressivequests:default/ftb/42a112d0319594a2",
+        "progressivequests:default/ftb/3af971628d64d571",
+        "progressivequests:default/ftb/5193fd7653a1a580",
+        "progressivequests:default/ftb/2b137bad8839c8aa",
+        "progressivequests:default/ftb/5e7f02507e94ebfe",
+        "progressivequests:default/ftb/6a2d3de5ae51e1fa",
+        "progressivequests:default/ftb/7a4c293b6c1bbb89",
+        "progressivequests:default/ftb/3cbaf7b27e9ca7c1",
+        "progressivequests:default/ftb/71668b8b1ced33f8",
+        "progressivequests:default/ftb/45b9c173c092b8fc",
+        "progressivequests:default/ftb/7c92303198df3e3b",
+        "progressivequests:default/ftb/59fd88eee1358b71",
+        "progressivequests:default/ftb/74ed9d45f06ba12b",
+        "progressivequests:default/ftb/07a86de1913049dd",
+        "progressivequests:default/ftb/17d790002839e851",
+        "progressivequests:default/ftb/559a2ea82aacf30b",
+        "progressivequests:default/ftb/2926bc55aa257a19",
+        "progressivequests:default/ftb/5072645a865a8fd3",
+        "progressivequests:default/ftb/2e3001f47acb113f",
+        "progressivequests:default/ftb/4c929e4f5507e898",
+        "progressivequests:default/ftb/5e6e22e8a2a20177",
+        "progressivequests:default/ftb/30f86d967ecf6ac9",
+        "progressivequests:default/ftb/5366177e9b43d70d",
+        "progressivequests:default/ftb/4c029f84a935c19e",
+        "progressivequests:default/ftb/2630a9f6dd8f202b",
+        "progressivequests:default/ftb/5855feafff333345",
+        "progressivequests:default/ftb/24c8c2f67ad17c8d",
+        "progressivequests:default/ftb/6597b2c3782e771c",
+        "progressivequests:default/ftb/3b0be4fc0b2479a5",
+        "progressivequests:default/ftb/1d98072d1b6a0e68",
+        "progressivequests:default/ftb/6ac2397ff8c515f8",
+        "progressivequests:default/ftb/59abb3c3f0854abb",
+        "progressivequests:default/ftb/3a3378362acaaf82",
+        "progressivequests:default/ftb/3cfd63ec53ad3e42",
+        "progressivequests:default/ftb/1f0669fd6e4bfbe3",
+        "progressivequests:default/ftb/520e8a22928594d4",
+        "progressivequests:default/ftb/117153203081d6a6",
+        "progressivequests:default/ftb/2c5544a6d5c55b1f",
+        "progressivequests:default/ftb/33238764d33b87bb",
+        "progressivequests:default/ftb/485fbeeb12f49561",
+        "progressivequests:default/ftb/492b1fd07749d050",
+        "progressivequests:default/ftb/1f771f97e68996e4",
+        "progressivequests:default/ftb/7cc6718e6388bbbd",
+        "progressivequests:default/ftb/16602854f8c44e9a",
+        "progressivequests:default/ftb/0db3e29c9985d4f0",
+        "progressivequests:default/ftb/4a51bad2d3ed19e3",
+        "progressivequests:default/ftb/7c1a7958b2252ce1",
+        "progressivequests:default/ftb/0efccd28a56efbda",
+        "progressivequests:default/ftb/77fc418a98f03bf5",
+        "progressivequests:default/ftb/02adfaee261186e0",
+        "progressivequests:default/ftb/65319fa078cefc33",
+        "progressivequests:default/ftb/7567bfe79b3bbd5d",
+        "progressivequests:default/ftb/4b0123e344c9bc50",
+        "progressivequests:default/ftb/29c864e142afb714",
+        "progressivequests:default/ftb/561156071e7976d4",
+        "progressivequests:default/ftb/180430b5fd4dc813",
+        "progressivequests:default/ftb/4281179bdd85b8ac",
+        "progressivequests:default/ftb/3435ae919078003c",
+        "progressivequests:default/ftb/55f28ffde46c8380",
+        "progressivequests:default/ftb/005c8ddd453a4323",
+        "progressivequests:default/ftb/436ce472a51b36ec",
+        "progressivequests:default/ftb/37ac6cb46e569a56",
+        "progressivequests:default/ftb/7ffaef1a489511a1",
+        "progressivequests:default/ftb/14dc987cd30a3b60",
+        "progressivequests:default/ftb/0163679d2e1b5863",
+        "progressivequests:default/ftb/62aaf019e35bb45e",
+        "progressivequests:default/ftb/2a6a3a61408c46c2",
+        "progressivequests:default/ftb/680069d3624511fe",
+        "progressivequests:default/ftb/619f7b6c8380992c",
+        "progressivequests:default/ftb/7e995fd405a53691",
+        "progressivequests:default/ftb/05056ab62cd20cd7",
+        "progressivequests:default/ftb/1de94df3878c6dda",
+        "progressivequests:default/ftb/2325282d984df0b9",
+        "progressivequests:default/ftb/6d1436cd35c06d93",
+        "progressivequests:default/ftb/70c571487306886e",
+        "progressivequests:default/ftb/0f58c1901847f528",
+        "progressivequests:default/ftb/35f0f5ed5297ad27",
+        "progressivequests:default/ftb/3136e119fe21819e"
+      ],
+      "id": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ftb/0852356ba522c1eb",
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/chapter/01ee4fcaa255cc9c/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": ""
+      },
+      "type": "progressivequests:chapter"
+    },
+    {
+      "id": "progressivequests:default/ftb/7e0a20757b9f98c3",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": -14,
+        "y": 14
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/0"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/20c68d617087f71e",
+        "progressivequests:default/ftb/1d45753726003d8d"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/20c68d617087f71e",
+      "parent": "progressivequests:default/ftb/7e0a20757b9f98c3",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:copper_spell_book",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/1d45753726003d8d",
+      "parent": "progressivequests:default/ftb/7e0a20757b9f98c3",
+      "properties": {
+        "count": "1",
+        "item": "irons_restrictions:common_upgrade"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/7e0a20757b9f98c3"
+      ],
+      "id": "progressivequests:default/ftb/57df2d127220cdc6",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 28,
+        "y": 14
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/1"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/773d41f26b2b1516"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/773d41f26b2b1516",
+      "parent": "progressivequests:default/ftb/57df2d127220cdc6",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:inscription_table"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/221ec5dcd5d6f6a7",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 126,
+        "y": -154
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/2"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/536e8d38c2258100",
+        "progressivequests:default/ftb/17d25d6d0fd0b017"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/536e8d38c2258100",
+      "parent": "progressivequests:default/ftb/221ec5dcd5d6f6a7",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:wizard_hat"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/2/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/17d25d6d0fd0b017",
+      "parent": "progressivequests:default/ftb/221ec5dcd5d6f6a7",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:wizard_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/2/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/7e84fba63134ff3c",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 126,
+        "y": -126
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/3"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/737a85b145a803ef"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/737a85b145a803ef",
+      "parent": "progressivequests:default/ftb/7e84fba63134ff3c",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/3/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:wizard_chestplate",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/662f89225f3c4afd",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 126,
+        "y": -98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/4"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/5bbdd593626d1592"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/5bbdd593626d1592",
+      "parent": "progressivequests:default/ftb/662f89225f3c4afd",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:wizard_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/4/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/42c3bb895536b0cc",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 126,
+        "y": -70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/5"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/493817b491c0d581"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/493817b491c0d581",
+      "parent": "progressivequests:default/ftb/42c3bb895536b0cc",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:wizard_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/5/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/426958b0ec6c505b",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 0,
+        "y": 112
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/6"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/61364959b9ab4399"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/61364959b9ab4399",
+      "parent": "progressivequests:default/ftb/426958b0ec6c505b",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:scroll_forge"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/6/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/6bb8f5074c2e967b",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 70,
+        "y": 98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/7"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/77cd1ccfb77ffab6"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/77cd1ccfb77ffab6",
+      "parent": "progressivequests:default/ftb/6bb8f5074c2e967b",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:arcane_anvil"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/7/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/4dc82d4c1c3bba22",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 98,
+        "y": 98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/8"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/38893fb2caa03ea4"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/38893fb2caa03ea4",
+      "parent": "progressivequests:default/ftb/4dc82d4c1c3bba22",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:alchemist_cauldron"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/8/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/7549bfef252e81c2",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 350,
+        "y": 112
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/9"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/5ec9e3e6a9dd5c4a"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/5ec9e3e6a9dd5c4a",
+      "parent": "progressivequests:default/ftb/7549bfef252e81c2",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:eldritch_manuscript"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/9/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/3d4742eface6c43c",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 392,
+        "y": -196
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/10"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2d7c6e00885de9bd"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2d7c6e00885de9bd",
+      "parent": "progressivequests:default/ftb/3d4742eface6c43c",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/10/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_restrictions:manuscript",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/5b43ef8fd3703b56",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 574,
+        "y": 28
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/11"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/7d8cc21e32923953"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/7d8cc21e32923953",
+      "parent": "progressivequests:default/ftb/5b43ef8fd3703b56",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/11/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_restrictions:manuscript",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/2a37c456670d38a0",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 434,
+        "y": -56
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/12"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/61a47e557300b5bf"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/61a47e557300b5bf",
+      "parent": "progressivequests:default/ftb/2a37c456670d38a0",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/12/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_restrictions:manuscript",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/6d790b1557417c2e",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 714,
+        "y": -182
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/13"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/492022d164db08a4"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/492022d164db08a4",
+      "parent": "progressivequests:default/ftb/6d790b1557417c2e",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/13/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_restrictions:manuscript",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/3e8e998dc4e65b2d",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 560,
+        "y": -196
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/14"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/41324586d4b8adfc"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/41324586d4b8adfc",
+      "parent": "progressivequests:default/ftb/3e8e998dc4e65b2d",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/14/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_restrictions:manuscript",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/452fb3866087fe0a",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 784,
+        "y": 0
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/15"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/77fe0d9b1de5963b"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/77fe0d9b1de5963b",
+      "parent": "progressivequests:default/ftb/452fb3866087fe0a",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/15/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_restrictions:manuscript",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/7d550c099eb6409d",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 644,
+        "y": 98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/16"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2ab02db870e7391c"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2ab02db870e7391c",
+      "parent": "progressivequests:default/ftb/7d550c099eb6409d",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/16/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_restrictions:manuscript",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/721fc43ec3e97e23",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 462,
+        "y": 126
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/17"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/247bbb8b2d748f05"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/247bbb8b2d748f05",
+      "parent": "progressivequests:default/ftb/721fc43ec3e97e23",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/17/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_restrictions:manuscript",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/072234d0c8e1d17e",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 182,
+        "y": 98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/18"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/42dcea99647e4817"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/42dcea99647e4817",
+      "parent": "progressivequests:default/ftb/072234d0c8e1d17e",
+      "properties": {
+        "count": "1",
+        "item": "irons_restrictions:uncommon_upgrade"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/18/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/7c1e51ee0fea5e8c",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 210,
+        "y": 98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/19"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/765d6f7daa49bb82"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/765d6f7daa49bb82",
+      "parent": "progressivequests:default/ftb/7c1e51ee0fea5e8c",
+      "properties": {
+        "count": "1",
+        "item": "irons_restrictions:rare_upgrade"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/19/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/65fef0e77ffffede",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 238,
+        "y": 98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/20"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/740e8cf9a95ea09e"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/740e8cf9a95ea09e",
+      "parent": "progressivequests:default/ftb/65fef0e77ffffede",
+      "properties": {
+        "count": "1",
+        "item": "irons_restrictions:epic_upgrade"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/20/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/0d1af9b500c7b798",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 266,
+        "y": 98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/21"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2d6166b641aad304"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2d6166b641aad304",
+      "parent": "progressivequests:default/ftb/0d1af9b500c7b798",
+      "properties": {
+        "count": "1",
+        "item": "irons_restrictions:legendary_upgrade"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/21/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/13ce514e8257ab65",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 182,
+        "y": 126
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/22"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/565bb41f5b278e1e"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/565bb41f5b278e1e",
+      "parent": "progressivequests:default/ftb/13ce514e8257ab65",
+      "properties": {
+        "count": "1",
+        "item": "minecraft:diamond"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/22/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/57df2d127220cdc6"
+      ],
+      "id": "progressivequests:default/ftb/155b8e4ff2548caf",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 84,
+        "y": 14
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/23"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/085198e084cf5f7a"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/085198e084cf5f7a",
+      "parent": "progressivequests:default/ftb/155b8e4ff2548caf",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/23/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:gold_spell_book",
+        "count": "1"
+      }
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/155b8e4ff2548caf"
+      ],
+      "id": "progressivequests:default/ftb/2077490e84a96604",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 126,
+        "y": 14
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/24"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1911baf28daf6465"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1911baf28daf6465",
+      "parent": "progressivequests:default/ftb/2077490e84a96604",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/24/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:diamond_spell_book",
+        "count": "1"
+      }
+    }
+  ],
+  "packId": "progressivequests:default",
+  "schemaVersion": 1
+}

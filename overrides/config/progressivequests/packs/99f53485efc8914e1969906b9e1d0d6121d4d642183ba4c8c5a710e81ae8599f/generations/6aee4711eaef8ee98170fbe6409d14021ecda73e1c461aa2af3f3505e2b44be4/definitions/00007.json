@@ -1,0 +1,3910 @@
+{
+  "objects": [
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/0faf08d030ca78fe",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": 70,
+        "y": 420
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/123"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3e12286081894d98"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3e12286081894d98",
+      "parent": "progressivequests:default/ftb/0faf08d030ca78fe",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_shield_flash"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/123/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/4be05e75c9bc2d2d",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": 70,
+        "y": 448
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/124"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4b0a67bbd981bf49"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4b0a67bbd981bf49",
+      "parent": "progressivequests:default/ftb/4be05e75c9bc2d2d",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_shield_shock"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/124/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/48f4eef0502cbe56",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": -70,
+        "y": 476
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/125"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/7b92bd1fe8d58e61"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/7b92bd1fe8d58e61",
+      "parent": "progressivequests:default/ftb/48f4eef0502cbe56",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_shield_magnet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/125/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/7e619a0f9bd10c65",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": -42,
+        "y": 476
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/126"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1af35a9c8104fd6b"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1af35a9c8104fd6b",
+      "parent": "progressivequests:default/ftb/7e619a0f9bd10c65",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_chemthrower_multitank"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/126/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/166ea59f897ccee7",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": -14,
+        "y": 476
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/127"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/42d7932d1b5139d8"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/42d7932d1b5139d8",
+      "parent": "progressivequests:default/ftb/166ea59f897ccee7",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_buzzsaw_spareblades"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/127/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/2c0f4d22044a6d18",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": 14,
+        "y": 476
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/128"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/44aa7a6b86db48aa"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/44aa7a6b86db48aa",
+      "parent": "progressivequests:default/ftb/2c0f4d22044a6d18",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_powerpack_antenna"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/128/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/46e98de777772e5f",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": 42,
+        "y": 476
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/129"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/16b276c7a3907b9d"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/16b276c7a3907b9d",
+      "parent": "progressivequests:default/ftb/46e98de777772e5f",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_powerpack_induction"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/129/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/5d7c47f7d56e06a8",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": 70,
+        "y": 476
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/130"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3e2faf1fd362f426"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3e2faf1fd362f426",
+      "parent": "progressivequests:default/ftb/5d7c47f7d56e06a8",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_powerpack_tesla"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/130/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/2f252b1176aefe2e",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": -70,
+        "y": 504
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/131"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/7304155345ba7605"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/7304155345ba7605",
+      "parent": "progressivequests:default/ftb/2f252b1176aefe2e",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_skyhook_slope"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/131/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/69d919fae706ee20",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": -42,
+        "y": 504
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/132"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/44b3a2ca6c1e5d30"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/44b3a2ca6c1e5d30",
+      "parent": "progressivequests:default/ftb/69d919fae706ee20",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_powerpack_magnet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/132/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/6d93937446a4789c",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": -14,
+        "y": 504
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/133"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1347545801118f54"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1347545801118f54",
+      "parent": "progressivequests:default/ftb/6d93937446a4789c",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_skyhook_insulation"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/133/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/112b33d5cc7b3135",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": 14,
+        "y": 504
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/134"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/56070edf0a1339c5"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/56070edf0a1339c5",
+      "parent": "progressivequests:default/ftb/112b33d5cc7b3135",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_skyhook_mace"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/134/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/37f22b730e3a5779",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": 70,
+        "y": 504
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/135"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4f8a19ff22c4fe4d"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4f8a19ff22c4fe4d",
+      "parent": "progressivequests:default/ftb/37f22b730e3a5779",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:speedloader"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/135/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "children": [
+        "progressivequests:default/ftb/27578a728eef561f",
+        "progressivequests:default/ftb/15a4c26278b92e2f",
+        "progressivequests:default/ftb/0fdb1fedd8184325",
+        "progressivequests:default/ftb/484b7a8f98701e58",
+        "progressivequests:default/ftb/0a2c4f6a7924c865",
+        "progressivequests:default/ftb/79614fb6cf84994f",
+        "progressivequests:default/ftb/52009b98ea86af17",
+        "progressivequests:default/ftb/1984e2cc8b63dfa7",
+        "progressivequests:default/ftb/561ada08985b412b",
+        "progressivequests:default/ftb/3bb6f44990b77c53",
+        "progressivequests:default/ftb/5ddf08c16c572dc2",
+        "progressivequests:default/ftb/2914a1cc2d801f9e",
+        "progressivequests:default/ftb/4be59a7405f4e192",
+        "progressivequests:default/ftb/6a8071c1fa174407",
+        "progressivequests:default/ftb/350ce460d9db1afd",
+        "progressivequests:default/ftb/68c1fc81e7a1da1e",
+        "progressivequests:default/ftb/368d440174d4a1f0",
+        "progressivequests:default/ftb/1ec73b3ccb4688f6",
+        "progressivequests:default/ftb/7c76a368404908a9",
+        "progressivequests:default/ftb/301e5fdebc632cfc",
+        "progressivequests:default/ftb/7922c626e6fcc703",
+        "progressivequests:default/ftb/6f8f5063e27e6826",
+        "progressivequests:default/ftb/0d3ec3c9bf5afbed",
+        "progressivequests:default/ftb/517e17e7781e8093",
+        "progressivequests:default/ftb/67741582b465fc47",
+        "progressivequests:default/ftb/1b222adf91dcc233",
+        "progressivequests:default/ftb/4dafff6babf507c8",
+        "progressivequests:default/ftb/4432ee1c690bd5b5",
+        "progressivequests:default/ftb/31424d4230e878e7",
+        "progressivequests:default/ftb/27958aa1e9a584ee",
+        "progressivequests:default/ftb/236fa7ec0896cb93",
+        "progressivequests:default/ftb/270d65e48339e285",
+        "progressivequests:default/ftb/3569f30f2f1a5842",
+        "progressivequests:default/ftb/3ed168c418f0d64b",
+        "progressivequests:default/ftb/3c05892e5b40f78c",
+        "progressivequests:default/ftb/10ee554e530957e8",
+        "progressivequests:default/ftb/20cbaff8817ea5b9",
+        "progressivequests:default/ftb/09c8091ef57daae2",
+        "progressivequests:default/ftb/27a8d99c5f2832e7",
+        "progressivequests:default/ftb/3320dc442f1441b9",
+        "progressivequests:default/ftb/65316510d1efb262",
+        "progressivequests:default/ftb/5ac09e5f7aaee365",
+        "progressivequests:default/ftb/19bb056853020b9a",
+        "progressivequests:default/ftb/2e7ca83175ab5ce1"
+      ],
+      "id": "progressivequests:default/ftb/651cce2990c46a52",
+      "parent": "progressivequests:default/ftb/0852356ba522c1eb",
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/chapter/651cce2990c46a52/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": ""
+      },
+      "type": "progressivequests:chapter"
+    },
+    {
+      "id": "progressivequests:default/ftb/27578a728eef561f",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/27578a728eef561f/quest_desc"
+        },
+        "shape": "hexagon",
+        "size": 48,
+        "subtitle": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/27578a728eef561f/quest_subtitle"
+        },
+        "x": -28,
+        "y": 14
+      },
+      "rewards": [
+        "progressivequests:default/ftb/7e8c07c0f780f679"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/0"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4f88aee484c56447"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/7e8c07c0f780f679",
+      "parent": "progressivequests:default/ftb/27578a728eef561f",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/4f88aee484c56447",
+      "parent": "progressivequests:default/ftb/27578a728eef561f",
+      "properties": {
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/4f88aee484c56447/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/0"
+      },
+      "type": "progressivequests:task/manual"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/0fdb1fedd8184325"
+      ],
+      "id": "progressivequests:default/ftb/15a4c26278b92e2f",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": -28,
+        "y": 112
+      },
+      "rewards": [
+        "progressivequests:default/ooi/15a4c26278b92e2f_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/1"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/346503f784f3fea2"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/346503f784f3fea2",
+      "parent": "progressivequests:default/ftb/15a4c26278b92e2f",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:wayward_compass"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/27578a728eef561f"
+      ],
+      "id": "progressivequests:default/ftb/0fdb1fedd8184325",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "shape": "rounded",
+        "x": -28,
+        "y": 70
+      },
+      "rewards": [
+        "progressivequests:default/ooi/0fdb1fedd8184325_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/2"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/30b38c1ced8f77ef"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/30b38c1ced8f77ef",
+      "parent": "progressivequests:default/ftb/0fdb1fedd8184325",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:arcane_essence"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/2/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/15a4c26278b92e2f"
+      ],
+      "id": "progressivequests:default/ftb/484b7a8f98701e58",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": -28,
+        "y": 154
+      },
+      "rewards": [
+        "progressivequests:default/ooi/484b7a8f98701e58_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/3"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3060310422d022b2"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3060310422d022b2",
+      "parent": "progressivequests:default/ftb/484b7a8f98701e58",
+      "properties": {
+        "structure": "irons_spellbooks:catacombs"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/3/tasks/0"
+      },
+      "type": "progressivequests:task/structure"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/484b7a8f98701e58"
+      ],
+      "id": "progressivequests:default/ftb/0a2c4f6a7924c865",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "shape": "rectangle",
+        "size": 36,
+        "x": -28,
+        "y": 210
+      },
+      "rewards": [
+        "progressivequests:default/ftb/5f2325cdc27aeb3c",
+        "progressivequests:default/ftb/358f0b76527bb05e",
+        "progressivequests:default/ooi/0a2c4f6a7924c865_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/4"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/540ddbde885557fe",
+        "progressivequests:default/ftb/5deb18752c0a221e"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/5f2325cdc27aeb3c",
+      "parent": "progressivequests:default/ftb/0a2c4f6a7924c865",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/062ac579e0ea6c16"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/4/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/358f0b76527bb05e",
+      "parent": "progressivequests:default/ftb/0a2c4f6a7924c865",
+      "properties": {
+        "xp": "100"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/4/rewards/1"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/540ddbde885557fe",
+      "parent": "progressivequests:default/ftb/0a2c4f6a7924c865",
+      "properties": {
+        "count": "1",
+        "entity": "irons_spellbooks:dead_king"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/4/tasks/0"
+      },
+      "type": "progressivequests:task/kill"
+    },
+    {
+      "id": "progressivequests:default/ftb/5deb18752c0a221e",
+      "parent": "progressivequests:default/ftb/0a2c4f6a7924c865",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:blood_staff"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/4/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/27578a728eef561f"
+      ],
+      "id": "progressivequests:default/ftb/79614fb6cf84994f",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "shape": "rectangle",
+        "x": 28,
+        "y": 14
+      },
+      "rewards": [
+        "progressivequests:default/ooi/79614fb6cf84994f_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/5"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3e8993d0deea5636"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3e8993d0deea5636",
+      "parent": "progressivequests:default/ftb/79614fb6cf84994f",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:inscription_table"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/5/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/79614fb6cf84994f"
+      ],
+      "id": "progressivequests:default/ftb/52009b98ea86af17",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "shape": "hexagon",
+        "x": 84,
+        "y": 14
+      },
+      "rewards": [
+        "progressivequests:default/ooi/52009b98ea86af17_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/6"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/5ac586db7de3bc00"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/5ac586db7de3bc00",
+      "parent": "progressivequests:default/ftb/52009b98ea86af17",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:scroll_forge"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/6/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/52009b98ea86af17"
+      ],
+      "id": "progressivequests:default/ftb/1984e2cc8b63dfa7",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "shape": "hexagon",
+        "x": 140,
+        "y": 14
+      },
+      "rewards": [
+        "progressivequests:default/ooi/1984e2cc8b63dfa7_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/7"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1b4f575b3113bb3c"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1b4f575b3113bb3c",
+      "parent": "progressivequests:default/ftb/1984e2cc8b63dfa7",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:arcane_anvil"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/7/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/561ada08985b412b",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": 70,
+        "y": 112
+      },
+      "rewards": [
+        "progressivequests:default/ooi/561ada08985b412b_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/8"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/428b0fb9613dd049"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/428b0fb9613dd049",
+      "parent": "progressivequests:default/ftb/561ada08985b412b",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:common_ink"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/8/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/561ada08985b412b"
+      ],
+      "id": "progressivequests:default/ftb/3bb6f44990b77c53",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": 98,
+        "y": 112
+      },
+      "rewards": [
+        "progressivequests:default/ooi/3bb6f44990b77c53_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/9"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2440b7ef373b2b7b"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2440b7ef373b2b7b",
+      "parent": "progressivequests:default/ftb/3bb6f44990b77c53",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:uncommon_ink"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/9/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/3bb6f44990b77c53"
+      ],
+      "id": "progressivequests:default/ftb/5ddf08c16c572dc2",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": 70,
+        "y": 140
+      },
+      "rewards": [
+        "progressivequests:default/ooi/5ddf08c16c572dc2_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/10"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/10645f31905810c3"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/10645f31905810c3",
+      "parent": "progressivequests:default/ftb/5ddf08c16c572dc2",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:rare_ink"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/10/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/5ddf08c16c572dc2"
+      ],
+      "id": "progressivequests:default/ftb/2914a1cc2d801f9e",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": 98,
+        "y": 140
+      },
+      "rewards": [
+        "progressivequests:default/ooi/2914a1cc2d801f9e_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/11"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/25178ab33b84c874"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/25178ab33b84c874",
+      "parent": "progressivequests:default/ftb/2914a1cc2d801f9e",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:epic_ink"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/11/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/2914a1cc2d801f9e"
+      ],
+      "id": "progressivequests:default/ftb/4be59a7405f4e192",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": 84,
+        "y": 168
+      },
+      "rewards": [
+        "progressivequests:default/ooi/4be59a7405f4e192_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/12"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/7a7f7de3c7c848d3"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/7a7f7de3c7c848d3",
+      "parent": "progressivequests:default/ftb/4be59a7405f4e192",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:legendary_ink"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/12/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/6a8071c1fa174407",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "shape": "rounded",
+        "x": -182,
+        "y": 0
+      },
+      "rewards": [
+        "progressivequests:default/ftb/21017ea780774a1f",
+        "progressivequests:default/ooi/6a8071c1fa174407_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/13"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/20e1b596012793a0"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/21017ea780774a1f",
+      "parent": "progressivequests:default/ftb/6a8071c1fa174407",
+      "properties": {
+        "xp": "50"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/13/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/20e1b596012793a0",
+      "parent": "progressivequests:default/ftb/6a8071c1fa174407",
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/13/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:diamond_spell_book",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/350ce460d9db1afd",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "shape": "rounded",
+        "x": -140,
+        "y": 14
+      },
+      "rewards": [
+        "progressivequests:default/ftb/43eaea16c6d9b73c",
+        "progressivequests:default/ooi/350ce460d9db1afd_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/14"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/49fb63e02e6bc0e7"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/43eaea16c6d9b73c",
+      "parent": "progressivequests:default/ftb/350ce460d9db1afd",
+      "properties": {
+        "xp": "50"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/14/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/49fb63e02e6bc0e7",
+      "parent": "progressivequests:default/ftb/350ce460d9db1afd",
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/14/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:gold_spell_book",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/68c1fc81e7a1da1e",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "shape": "rounded",
+        "x": -224,
+        "y": 14
+      },
+      "rewards": [
+        "progressivequests:default/ftb/53b9e64fc37dd175",
+        "progressivequests:default/ooi/68c1fc81e7a1da1e_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/15"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/467833508c8dbb45"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/53b9e64fc37dd175",
+      "parent": "progressivequests:default/ftb/68c1fc81e7a1da1e",
+      "properties": {
+        "xp": "50"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/15/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/467833508c8dbb45",
+      "parent": "progressivequests:default/ftb/68c1fc81e7a1da1e",
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/15/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:evoker_spell_book",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/368d440174d4a1f0",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "shape": "rounded",
+        "x": -182,
+        "y": 42
+      },
+      "rewards": [
+        "progressivequests:default/ftb/5f1d919d1c86dd58",
+        "progressivequests:default/ooi/368d440174d4a1f0_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/16"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0287198c24812405"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/5f1d919d1c86dd58",
+      "parent": "progressivequests:default/ftb/368d440174d4a1f0",
+      "properties": {
+        "xp": "50"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/16/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/0287198c24812405",
+      "parent": "progressivequests:default/ftb/368d440174d4a1f0",
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/16/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:necronomicon_spell_book",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/1ec73b3ccb4688f6",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "shape": "rounded",
+        "x": -182,
+        "y": 84
+      },
+      "rewards": [
+        "progressivequests:default/ftb/1d1727b63f2c3cd0",
+        "progressivequests:default/ooi/1ec73b3ccb4688f6_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/17"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/785176a4d5371074"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1d1727b63f2c3cd0",
+      "parent": "progressivequests:default/ftb/1ec73b3ccb4688f6",
+      "properties": {
+        "xp": "50"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/17/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/785176a4d5371074",
+      "parent": "progressivequests:default/ftb/1ec73b3ccb4688f6",
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/17/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:rotten_spell_book",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/7c76a368404908a9",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "shape": "rounded",
+        "x": -140,
+        "y": 70
+      },
+      "rewards": [
+        "progressivequests:default/ftb/1868fb8ccd56c514",
+        "progressivequests:default/ooi/7c76a368404908a9_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/18"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/5f6aa3a6be395d16"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1868fb8ccd56c514",
+      "parent": "progressivequests:default/ftb/7c76a368404908a9",
+      "properties": {
+        "xp": "50"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/18/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/5f6aa3a6be395d16",
+      "parent": "progressivequests:default/ftb/7c76a368404908a9",
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/18/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:dragonskin_spell_book",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/301e5fdebc632cfc",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "shape": "rounded",
+        "x": -224,
+        "y": 70
+      },
+      "rewards": [
+        "progressivequests:default/ftb/24bda644b4613dde",
+        "progressivequests:default/ooi/301e5fdebc632cfc_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/19"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/58925e1c7fcc9c0a"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/24bda644b4613dde",
+      "parent": "progressivequests:default/ftb/301e5fdebc632cfc",
+      "properties": {
+        "xp": "50"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/19/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/58925e1c7fcc9c0a",
+      "parent": "progressivequests:default/ftb/301e5fdebc632cfc",
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/19/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:druidic_spell_book",
+        "count": "1"
+      }
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/27578a728eef561f"
+      ],
+      "id": "progressivequests:default/ftb/7922c626e6fcc703",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "shape": "rectangle",
+        "x": -28,
+        "y": -42
+      },
+      "rewards": [
+        "progressivequests:default/ooi/7922c626e6fcc703_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/20"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1326ddc0139ddccc"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1326ddc0139ddccc",
+      "parent": "progressivequests:default/ftb/7922c626e6fcc703",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:upgrade_orb"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/20/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/7922c626e6fcc703"
+      ],
+      "id": "progressivequests:default/ftb/6f8f5063e27e6826",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": -56,
+        "y": -84
+      },
+      "rewards": [
+        "progressivequests:default/ftb/7d1581695ff6b417",
+        "progressivequests:default/ooi/6f8f5063e27e6826_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/21"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/357ca09694f24f8f"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/7d1581695ff6b417",
+      "parent": "progressivequests:default/ftb/6f8f5063e27e6826",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/21/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/357ca09694f24f8f",
+      "parent": "progressivequests:default/ftb/6f8f5063e27e6826",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:fire_upgrade_orb"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/21/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/7922c626e6fcc703"
+      ],
+      "id": "progressivequests:default/ftb/0d3ec3c9bf5afbed",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": -42,
+        "y": -126
+      },
+      "rewards": [
+        "progressivequests:default/ftb/236c658e97bbeaf8",
+        "progressivequests:default/ooi/0d3ec3c9bf5afbed_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/22"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/150946beebb26ebb"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/236c658e97bbeaf8",
+      "parent": "progressivequests:default/ftb/0d3ec3c9bf5afbed",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/22/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/150946beebb26ebb",
+      "parent": "progressivequests:default/ftb/0d3ec3c9bf5afbed",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:ice_upgrade_orb"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/22/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/7922c626e6fcc703"
+      ],
+      "id": "progressivequests:default/ftb/517e17e7781e8093",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": 42,
+        "y": -84
+      },
+      "rewards": [
+        "progressivequests:default/ftb/2a81924bc72f9e70",
+        "progressivequests:default/ooi/517e17e7781e8093_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/23"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/37901fba7dae3fde"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2a81924bc72f9e70",
+      "parent": "progressivequests:default/ftb/517e17e7781e8093",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/23/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/37901fba7dae3fde",
+      "parent": "progressivequests:default/ftb/517e17e7781e8093",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:lightning_upgrade_orb"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/23/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/7922c626e6fcc703"
+      ],
+      "id": "progressivequests:default/ftb/67741582b465fc47",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": -98,
+        "y": -84
+      },
+      "rewards": [
+        "progressivequests:default/ftb/2d6f4ec7b365265c",
+        "progressivequests:default/ooi/67741582b465fc47_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/24"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/25b2bbdff0187710"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2d6f4ec7b365265c",
+      "parent": "progressivequests:default/ftb/67741582b465fc47",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/24/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/25b2bbdff0187710",
+      "parent": "progressivequests:default/ftb/67741582b465fc47",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:holy_upgrade_orb"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/24/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/7922c626e6fcc703"
+      ],
+      "id": "progressivequests:default/ftb/1b222adf91dcc233",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": -14,
+        "y": -126
+      },
+      "rewards": [
+        "progressivequests:default/ftb/26f0e40e51fded3c",
+        "progressivequests:default/ooi/1b222adf91dcc233_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/25"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0f17673c60a689d3"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/26f0e40e51fded3c",
+      "parent": "progressivequests:default/ftb/1b222adf91dcc233",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/25/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/0f17673c60a689d3",
+      "parent": "progressivequests:default/ftb/1b222adf91dcc233",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:ender_upgrade_orb"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/25/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/7922c626e6fcc703"
+      ],
+      "id": "progressivequests:default/ftb/4dafff6babf507c8",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": -70,
+        "y": -112
+      },
+      "rewards": [
+        "progressivequests:default/ftb/7a182a5c22c95c0a",
+        "progressivequests:default/ooi/4dafff6babf507c8_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/26"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/33cb0ee359464ffe"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/7a182a5c22c95c0a",
+      "parent": "progressivequests:default/ftb/4dafff6babf507c8",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/26/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/33cb0ee359464ffe",
+      "parent": "progressivequests:default/ftb/4dafff6babf507c8",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:blood_upgrade_orb"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/26/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/7922c626e6fcc703"
+      ],
+      "id": "progressivequests:default/ftb/4432ee1c690bd5b5",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": 14,
+        "y": -112
+      },
+      "rewards": [
+        "progressivequests:default/ftb/2c30505645f4f0dc",
+        "progressivequests:default/ooi/4432ee1c690bd5b5_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/27"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/19f6049293baf89c"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2c30505645f4f0dc",
+      "parent": "progressivequests:default/ftb/4432ee1c690bd5b5",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/27/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/19f6049293baf89c",
+      "parent": "progressivequests:default/ftb/4432ee1c690bd5b5",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:evocation_upgrade_orb"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/27/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/7922c626e6fcc703"
+      ],
+      "id": "progressivequests:default/ftb/31424d4230e878e7",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": -28,
+        "y": -98
+      },
+      "rewards": [
+        "progressivequests:default/ftb/41316c63ed4e7177",
+        "progressivequests:default/ooi/31424d4230e878e7_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/28"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/06b80ca9cc005f54"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/41316c63ed4e7177",
+      "parent": "progressivequests:default/ftb/31424d4230e878e7",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/28/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/06b80ca9cc005f54",
+      "parent": "progressivequests:default/ftb/31424d4230e878e7",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:nature_upgrade_orb"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/28/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/7922c626e6fcc703"
+      ],
+      "id": "progressivequests:default/ftb/27958aa1e9a584ee",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": 0,
+        "y": -84
+      },
+      "rewards": [
+        "progressivequests:default/ftb/6e15df86f553a290",
+        "progressivequests:default/ooi/27958aa1e9a584ee_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/29"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1bc55f9b06edd12c"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/6e15df86f553a290",
+      "parent": "progressivequests:default/ftb/27958aa1e9a584ee",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/29/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/1bc55f9b06edd12c",
+      "parent": "progressivequests:default/ftb/27958aa1e9a584ee",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:mana_upgrade_orb"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/29/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/7922c626e6fcc703"
+      ],
+      "id": "progressivequests:default/ftb/236fa7ec0896cb93",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": -84,
+        "y": -56
+      },
+      "rewards": [
+        "progressivequests:default/ftb/6f6ee25fb8d2b8ab",
+        "progressivequests:default/ooi/236fa7ec0896cb93_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/30"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1b17cd86e72f442b"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/6f6ee25fb8d2b8ab",
+      "parent": "progressivequests:default/ftb/236fa7ec0896cb93",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/30/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/1b17cd86e72f442b",
+      "parent": "progressivequests:default/ftb/236fa7ec0896cb93",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:cooldown_upgrade_orb"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/30/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/7922c626e6fcc703"
+      ],
+      "id": "progressivequests:default/ftb/270d65e48339e285",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": 42,
+        "y": -56
+      },
+      "rewards": [
+        "progressivequests:default/ftb/220d51a91009682a",
+        "progressivequests:default/ooi/270d65e48339e285_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/31"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1f3080ce796f44e0"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/220d51a91009682a",
+      "parent": "progressivequests:default/ftb/270d65e48339e285",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/31/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/1f3080ce796f44e0",
+      "parent": "progressivequests:default/ftb/270d65e48339e285",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:protection_upgrade_orb"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/31/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/0a2c4f6a7924c865"
+      ],
+      "id": "progressivequests:default/ftb/3569f30f2f1a5842",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": -126,
+        "y": 210
+      },
+      "rewards": [
+        "progressivequests:default/ooi/3569f30f2f1a5842_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/32"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0f794408d6899d3b"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/0f794408d6899d3b",
+      "parent": "progressivequests:default/ftb/3569f30f2f1a5842",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:blank_rune"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/32/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/3569f30f2f1a5842"
+      ],
+      "id": "progressivequests:default/ftb/3ed168c418f0d64b",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": -112,
+        "y": 280
+      },
+      "rewards": [
+        "progressivequests:default/ftb/340a67d5d962c804",
+        "progressivequests:default/ooi/3ed168c418f0d64b_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/33"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0296ffab1e7c98f3"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/340a67d5d962c804",
+      "parent": "progressivequests:default/ftb/3ed168c418f0d64b",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/33/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/0296ffab1e7c98f3",
+      "parent": "progressivequests:default/ftb/3ed168c418f0d64b",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:fire_rune"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/33/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/3569f30f2f1a5842"
+      ],
+      "id": "progressivequests:default/ftb/3c05892e5b40f78c",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": -168,
+        "y": 266
+      },
+      "rewards": [
+        "progressivequests:default/ftb/19e06721d32561f1",
+        "progressivequests:default/ooi/3c05892e5b40f78c_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/34"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/5f2528cc37807f19"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/19e06721d32561f1",
+      "parent": "progressivequests:default/ftb/3c05892e5b40f78c",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/34/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/5f2528cc37807f19",
+      "parent": "progressivequests:default/ftb/3c05892e5b40f78c",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:ice_rune"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/34/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/3569f30f2f1a5842"
+      ],
+      "id": "progressivequests:default/ftb/10ee554e530957e8",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": -196,
+        "y": 182
+      },
+      "rewards": [
+        "progressivequests:default/ftb/5cca12c4d4b6ef4f",
+        "progressivequests:default/ooi/10ee554e530957e8_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/35"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3c22c23ffac0732d"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/5cca12c4d4b6ef4f",
+      "parent": "progressivequests:default/ftb/10ee554e530957e8",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/35/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/3c22c23ffac0732d",
+      "parent": "progressivequests:default/ftb/10ee554e530957e8",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:lightning_rune"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/35/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/3569f30f2f1a5842"
+      ],
+      "id": "progressivequests:default/ftb/20cbaff8817ea5b9",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": -196,
+        "y": 210
+      },
+      "rewards": [
+        "progressivequests:default/ftb/4e8e0bba6697c7b2",
+        "progressivequests:default/ooi/20cbaff8817ea5b9_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/36"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0ae87f0039ec50d1"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4e8e0bba6697c7b2",
+      "parent": "progressivequests:default/ftb/20cbaff8817ea5b9",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/36/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/0ae87f0039ec50d1",
+      "parent": "progressivequests:default/ftb/20cbaff8817ea5b9",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:ender_rune"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/36/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/3569f30f2f1a5842"
+      ],
+      "id": "progressivequests:default/ftb/09c8091ef57daae2",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": -140,
+        "y": 140
+      },
+      "rewards": [
+        "progressivequests:default/ftb/0fc01f09658f4355",
+        "progressivequests:default/ooi/09c8091ef57daae2_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/37"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2692848e10157ca2"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/0fc01f09658f4355",
+      "parent": "progressivequests:default/ftb/09c8091ef57daae2",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/37/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/2692848e10157ca2",
+      "parent": "progressivequests:default/ftb/09c8091ef57daae2",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:holy_rune"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/37/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/3569f30f2f1a5842"
+      ],
+      "id": "progressivequests:default/ftb/27a8d99c5f2832e7",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": -168,
+        "y": 154
+      },
+      "rewards": [
+        "progressivequests:default/ftb/2e25adfe93d38ad3",
+        "progressivequests:default/ooi/27a8d99c5f2832e7_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/38"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/6fdbfa868178871d"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2e25adfe93d38ad3",
+      "parent": "progressivequests:default/ftb/27a8d99c5f2832e7",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/38/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/6fdbfa868178871d",
+      "parent": "progressivequests:default/ftb/27a8d99c5f2832e7",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:blood_rune"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/38/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/3569f30f2f1a5842"
+      ],
+      "id": "progressivequests:default/ftb/3320dc442f1441b9",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": -112,
+        "y": 140
+      },
+      "rewards": [
+        "progressivequests:default/ftb/58ef390c9e8120ba",
+        "progressivequests:default/ooi/3320dc442f1441b9_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/39"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/77173f6ba7c6935c"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/58ef390c9e8120ba",
+      "parent": "progressivequests:default/ftb/3320dc442f1441b9",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/39/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/77173f6ba7c6935c",
+      "parent": "progressivequests:default/ftb/3320dc442f1441b9",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:evocation_rune"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/39/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/3569f30f2f1a5842"
+      ],
+      "id": "progressivequests:default/ftb/65316510d1efb262",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": -196,
+        "y": 238
+      },
+      "rewards": [
+        "progressivequests:default/ftb/625bf14f6d2dc71f",
+        "progressivequests:default/ooi/65316510d1efb262_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/40"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1b669e0f00201c99"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/625bf14f6d2dc71f",
+      "parent": "progressivequests:default/ftb/65316510d1efb262",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/40/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/1b669e0f00201c99",
+      "parent": "progressivequests:default/ftb/65316510d1efb262",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:arcane_rune"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/40/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/3569f30f2f1a5842"
+      ],
+      "id": "progressivequests:default/ftb/5ac09e5f7aaee365",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": -140,
+        "y": 280
+      },
+      "rewards": [
+        "progressivequests:default/ftb/64d775b5fe2151a5",
+        "progressivequests:default/ooi/5ac09e5f7aaee365_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/41"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3e13f4ad10374aba"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/64d775b5fe2151a5",
+      "parent": "progressivequests:default/ftb/5ac09e5f7aaee365",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/41/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/3e13f4ad10374aba",
+      "parent": "progressivequests:default/ftb/5ac09e5f7aaee365",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:cooldown_rune"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/41/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/3569f30f2f1a5842"
+      ],
+      "id": "progressivequests:default/ftb/19bb056853020b9a",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": -84,
+        "y": 266
+      },
+      "rewards": [
+        "progressivequests:default/ftb/4e0a20a587de0250",
+        "progressivequests:default/ooi/19bb056853020b9a_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/42"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1348d1e9cf030a79"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4e0a20a587de0250",
+      "parent": "progressivequests:default/ftb/19bb056853020b9a",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/42/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/1348d1e9cf030a79",
+      "parent": "progressivequests:default/ftb/19bb056853020b9a",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:protection_rune"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/42/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/3569f30f2f1a5842"
+      ],
+      "id": "progressivequests:default/ftb/2e7ca83175ab5ce1",
+      "parent": "progressivequests:default/ftb/651cce2990c46a52",
+      "properties": {
+        "x": -84,
+        "y": 154
+      },
+      "rewards": [
+        "progressivequests:default/ftb/5db40a9d43925a77",
+        "progressivequests:default/ooi/2e7ca83175ab5ce1_mage_xp"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/43"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/306d96c5955e7fc7"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/5db40a9d43925a77",
+      "parent": "progressivequests:default/ftb/2e7ca83175ab5ce1",
+      "properties": {
+        "xp": "20"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/43/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/306d96c5955e7fc7",
+      "parent": "progressivequests:default/ftb/2e7ca83175ab5ce1",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:nature_rune"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/irons_spells_n_spellbooks.snbt",
+        "line": 0,
+        "pointer": "/quests/43/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "children": [
+        "progressivequests:default/ftb/13777439c77bfd93",
+        "progressivequests:default/ftb/039460c8aef168dc"
+      ],
+      "id": "progressivequests:default/ftb/281e596057aa0efb",
+      "parent": "progressivequests:default/ftb/1f4a8b9c0d2e3f41",
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/chapter/281e596057aa0efb/title"
+        }
+      },
+      "settings": {
+        "consume_items": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/library_restock.snbt",
+        "line": 0,
+        "pointer": ""
+      },
+      "type": "progressivequests:chapter"
+    },
+    {
+      "id": "progressivequests:default/ftb/13777439c77bfd93",
+      "parent": "progressivequests:default/ftb/281e596057aa0efb",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/13777439c77bfd93/quest_desc"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/13777439c77bfd93/title"
+        },
+        "x": 14,
+        "y": 42
+      },
+      "settings": {
+        "hide_details_until_startable": {
+          "value": true
+        },
+        "hide_until_deps_visible": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/library_restock.snbt",
+        "line": 0,
+        "pointer": "/quests/0"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0d318e36aabd344d",
+        "progressivequests:default/ftb/5c257627912b90a3",
+        "progressivequests:default/ftb/2b628f808dc1a753"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/0d318e36aabd344d",
+      "parent": "progressivequests:default/ftb/13777439c77bfd93",
+      "properties": {
+        "count": "15",
+        "item": "minecraft:book"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/library_restock.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/5c257627912b90a3",
+      "parent": "progressivequests:default/ftb/13777439c77bfd93",
+      "properties": {
+        "count": "20",
+        "item": "minecraft:paper"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/library_restock.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2b628f808dc1a753",
+      "parent": "progressivequests:default/ftb/13777439c77bfd93",
+      "properties": {
+        "count": "5",
+        "filters": [
+          {
+            "properties": {
+              "displayItems": [],
+              "filter": "ftbfiltersystem:item_tag(c:bookshelves)"
+            },
+            "type": "ftbfiltersystem:smart_filter"
+          }
+        ],
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/2b628f808dc1a753/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/library_restock.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/2"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/13777439c77bfd93"
+      ],
+      "id": "progressivequests:default/ftb/039460c8aef168dc",
+      "parent": "progressivequests:default/ftb/281e596057aa0efb",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/039460c8aef168dc/quest_desc"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/039460c8aef168dc/title"
+        },
+        "x": 42,
+        "y": 42
+      },
+      "rewards": [
+        "progressivequests:default/ftb/132a8bf325c027b6",
+        "progressivequests:default/ftb/2602eedb75502c70",
+        "progressivequests:default/ftb/546153bc94ed1af3"
+      ],
+      "settings": {
+        "hide_details_until_startable": {
+          "value": true
+        },
+        "hide_until_deps_visible": {
+          "value": true
+        },
+        "repeatable": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/library_restock.snbt",
+        "line": 0,
+        "pointer": "/quests/1"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/5f6e80ae2c216449"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/132a8bf325c027b6",
+      "parent": "progressivequests:default/ftb/039460c8aef168dc",
+      "properties": {
+        "action": "revoke",
+        "auto": true,
+        "provider": "progressivestages:stages",
+        "source_id": "progressivequests:ftb_import",
+        "stage": "progressivestages:librarian1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/library_restock.snbt",
+        "line": 0,
+        "pointer": "/quests/1/rewards/0"
+      },
+      "type": "progressivequests:reward/stage"
+    },
+    {
+      "id": "progressivequests:default/ftb/2602eedb75502c70",
+      "parent": "progressivequests:default/ftb/039460c8aef168dc",
+      "properties": {
+        "auto": true,
+        "count": "2",
+        "item": "over_stars_content:dungeon_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/library_restock.snbt",
+        "line": 0,
+        "pointer": "/quests/1/rewards/3"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/546153bc94ed1af3",
+      "parent": "progressivequests:default/ftb/039460c8aef168dc",
+      "properties": {
+        "auto": true,
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/4df81229a5970250"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/library_restock.snbt",
+        "line": 0,
+        "pointer": "/quests/1/rewards/4"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/5f6e80ae2c216449",
+      "parent": "progressivequests:default/ftb/039460c8aef168dc",
+      "properties": {
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/5f6e80ae2c216449/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/library_restock.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/0"
+      },
+      "type": "progressivequests:task/manual"
+    },
+    {
+      "children": [
+        "progressivequests:default/ftb/27f0facfc7856f79",
+        "progressivequests:default/ftb/3c97f1ff90f088eb"
+      ],
+      "id": "progressivequests:default/ftb/0b6cd96e09425e8d",
+      "parent": "progressivequests:default/ftb/1f4a8b9c0d2e3f41",
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/chapter/0b6cd96e09425e8d/title"
+        }
+      },
+      "settings": {
+        "consume_items": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mason_hoard.snbt",
+        "line": 0,
+        "pointer": ""
+      },
+      "type": "progressivequests:chapter"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/3c97f1ff90f088eb"
+      ],
+      "id": "progressivequests:default/ftb/27f0facfc7856f79",
+      "parent": "progressivequests:default/ftb/0b6cd96e09425e8d",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/27f0facfc7856f79/quest_desc"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/27f0facfc7856f79/title"
+        },
+        "x": 14,
+        "y": 14
+      },
+      "rewards": [
+        "progressivequests:default/ftb/3d54d9bae2e2ee46",
+        "progressivequests:default/ftb/4c1701f3d1f0dfe8",
+        "progressivequests:default/ftb/7c9c7a58ffe4a0d6"
+      ],
+      "settings": {
+        "hide_details_until_startable": {
+          "value": true
+        },
+        "hide_until_deps_visible": {
+          "value": true
+        },
+        "repeatable": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mason_hoard.snbt",
+        "line": 0,
+        "pointer": "/quests/0"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/6d3fc2d21f39b427"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3d54d9bae2e2ee46",
+      "parent": "progressivequests:default/ftb/27f0facfc7856f79",
+      "properties": {
+        "action": "revoke",
+        "auto": true,
+        "provider": "progressivestages:stages",
+        "source_id": "progressivequests:ftb_import",
+        "stage": "progressivestages:mason2"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mason_hoard.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/0"
+      },
+      "type": "progressivequests:reward/stage"
+    },
+    {
+      "id": "progressivequests:default/ftb/4c1701f3d1f0dfe8",
+      "parent": "progressivequests:default/ftb/27f0facfc7856f79",
+      "properties": {
+        "auto": true,
+        "count": "3",
+        "item": "over_stars_content:dungeon_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mason_hoard.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/3"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/7c9c7a58ffe4a0d6",
+      "parent": "progressivequests:default/ftb/27f0facfc7856f79",
+      "properties": {
+        "auto": true,
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/4df81229a5970250"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mason_hoard.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/4"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/6d3fc2d21f39b427",
+      "parent": "progressivequests:default/ftb/27f0facfc7856f79",
+      "properties": {
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/6d3fc2d21f39b427/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mason_hoard.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/0"
+      },
+      "type": "progressivequests:task/manual"
+    },
+    {
+      "id": "progressivequests:default/ftb/3c97f1ff90f088eb",
+      "parent": "progressivequests:default/ftb/0b6cd96e09425e8d",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/3c97f1ff90f088eb/quest_desc"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/3c97f1ff90f088eb/title"
+        },
+        "x": -14,
+        "y": 14
+      },
+      "settings": {
+        "hide_details_until_startable": {
+          "value": true
+        },
+        "hide_until_deps_visible": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mason_hoard.snbt",
+        "line": 0,
+        "pointer": "/quests/1"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/12b929cf0b99ab73",
+        "progressivequests:default/ftb/1dba0715bf0ed2dd",
+        "progressivequests:default/ftb/497c54e2a61d7c37",
+        "progressivequests:default/ftb/424adc07a7d04c57"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/12b929cf0b99ab73",
+      "parent": "progressivequests:default/ftb/3c97f1ff90f088eb",
+      "properties": {
+        "count": "20",
+        "item": "minecraft:cobblestone"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mason_hoard.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/1dba0715bf0ed2dd",
+      "parent": "progressivequests:default/ftb/3c97f1ff90f088eb",
+      "properties": {
+        "count": "30",
+        "item": "minecraft:stone"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mason_hoard.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/497c54e2a61d7c37",
+      "parent": "progressivequests:default/ftb/3c97f1ff90f088eb",
+      "properties": {
+        "count": "15",
+        "item": "minecraft:sandstone"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mason_hoard.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/2"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/424adc07a7d04c57",
+      "parent": "progressivequests:default/ftb/3c97f1ff90f088eb",
+      "properties": {
+        "count": "5",
+        "item": "minecraft:blackstone"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mason_hoard.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/3"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "children": [
+        "progressivequests:default/ftb/141c42d89593490f",
+        "progressivequests:default/ftb/55a4f5ae7731218e"
+      ],
+      "id": "progressivequests:default/ftb/4f17293073ffb85c",
+      "parent": "progressivequests:default/ftb/1f4a8b9c0d2e3f41",
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/chapter/4f17293073ffb85c/title"
+        }
+      },
+      "settings": {
+        "consume_items": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/masons_equipment.snbt",
+        "line": 0,
+        "pointer": ""
+      },
+      "type": "progressivequests:chapter"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/55a4f5ae7731218e"
+      ],
+      "id": "progressivequests:default/ftb/141c42d89593490f",
+      "parent": "progressivequests:default/ftb/4f17293073ffb85c",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/141c42d89593490f/quest_desc"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/141c42d89593490f/title"
+        },
+        "x": 14,
+        "y": 42
+      },
+      "rewards": [
+        "progressivequests:default/ftb/1f0e6d203d760be6",
+        "progressivequests:default/ftb/5889915d13c679fc",
+        "progressivequests:default/ftb/2f024abb7921edae"
+      ],
+      "settings": {
+        "hide_details_until_startable": {
+          "value": true
+        },
+        "hide_until_deps_visible": {
+          "value": true
+        },
+        "repeatable": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/masons_equipment.snbt",
+        "line": 0,
+        "pointer": "/quests/0"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/7e0f2c73ecefd632"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1f0e6d203d760be6",
+      "parent": "progressivequests:default/ftb/141c42d89593490f",
+      "properties": {
+        "action": "revoke",
+        "auto": true,
+        "provider": "progressivestages:stages",
+        "source_id": "progressivequests:ftb_import",
+        "stage": "progressivestages:mason1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/masons_equipment.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/0"
+      },
+      "type": "progressivequests:reward/stage"
+    },
+    {
+      "id": "progressivequests:default/ftb/5889915d13c679fc",
+      "parent": "progressivequests:default/ftb/141c42d89593490f",
+      "properties": {
+        "auto": true,
+        "count": "3",
+        "item": "over_stars_content:dungeon_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/masons_equipment.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/3"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2f024abb7921edae",
+      "parent": "progressivequests:default/ftb/141c42d89593490f",
+      "properties": {
+        "auto": true,
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/4df81229a5970250"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/masons_equipment.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/4"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/7e0f2c73ecefd632",
+      "parent": "progressivequests:default/ftb/141c42d89593490f",
+      "properties": {
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/7e0f2c73ecefd632/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/masons_equipment.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/0"
+      },
+      "type": "progressivequests:task/manual"
+    },
+    {
+      "id": "progressivequests:default/ftb/55a4f5ae7731218e",
+      "parent": "progressivequests:default/ftb/4f17293073ffb85c",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/55a4f5ae7731218e/quest_desc"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/55a4f5ae7731218e/title"
+        },
+        "x": -14,
+        "y": 42
+      },
+      "settings": {
+        "hide_details_until_startable": {
+          "value": true
+        },
+        "hide_until_deps_visible": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/masons_equipment.snbt",
+        "line": 0,
+        "pointer": "/quests/1"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1b2bdff6c9b111bd",
+        "progressivequests:default/ftb/4f614453b5df6a92"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1b2bdff6c9b111bd",
+      "parent": "progressivequests:default/ftb/55a4f5ae7731218e",
+      "properties": {
+        "count": "6",
+        "item": "minecraft:stonecutter"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/masons_equipment.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/4f614453b5df6a92",
+      "parent": "progressivequests:default/ftb/55a4f5ae7731218e",
+      "properties": {
+        "count": "20",
+        "item": "minecraft:stone"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/masons_equipment.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "children": [
+        "progressivequests:default/ftb/40f398f894132c25",
+        "progressivequests:default/ftb/7306f97b0d2cc093"
+      ],
+      "id": "progressivequests:default/ftb/199a43a3aac25840",
+      "parent": "progressivequests:default/ftb/1f4a8b9c0d2e3f41",
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/chapter/199a43a3aac25840/title"
+        }
+      },
+      "settings": {
+        "consume_items": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/massive_harvest.snbt",
+        "line": 0,
+        "pointer": ""
+      },
+      "type": "progressivequests:chapter"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/7306f97b0d2cc093"
+      ],
+      "id": "progressivequests:default/ftb/40f398f894132c25",
+      "parent": "progressivequests:default/ftb/199a43a3aac25840",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/40f398f894132c25/quest_desc"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/40f398f894132c25/title"
+        },
+        "x": 14,
+        "y": 14
+      },
+      "rewards": [
+        "progressivequests:default/ftb/54c5f9315fb5dfbe",
+        "progressivequests:default/ftb/0a62a124686e360a",
+        "progressivequests:default/ftb/672451cf334dcf7b"
+      ],
+      "settings": {
+        "hide_details_until_startable": {
+          "value": true
+        },
+        "hide_until_deps_visible": {
+          "value": true
+        },
+        "repeatable": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/massive_harvest.snbt",
+        "line": 0,
+        "pointer": "/quests/0"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0db984158f53dc09"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/54c5f9315fb5dfbe",
+      "parent": "progressivequests:default/ftb/40f398f894132c25",
+      "properties": {
+        "action": "revoke",
+        "auto": true,
+        "provider": "progressivestages:stages",
+        "source_id": "progressivequests:ftb_import",
+        "stage": "progressivestages:farmer4"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/massive_harvest.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/0"
+      },
+      "type": "progressivequests:reward/stage"
+    },
+    {
+      "id": "progressivequests:default/ftb/0a62a124686e360a",
+      "parent": "progressivequests:default/ftb/40f398f894132c25",
+      "properties": {
+        "auto": true,
+        "count": "9",
+        "item": "over_stars_content:dungeon_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/massive_harvest.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/3"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/672451cf334dcf7b",
+      "parent": "progressivequests:default/ftb/40f398f894132c25",
+      "properties": {
+        "auto": true,
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/4df81229a5970250"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/massive_harvest.snbt",
+        "line": 0,
+        "pointer": "/quests/0/rewards/4"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/0db984158f53dc09",
+      "parent": "progressivequests:default/ftb/40f398f894132c25",
+      "properties": {
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/0db984158f53dc09/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/massive_harvest.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/0"
+      },
+      "type": "progressivequests:task/manual"
+    },
+    {
+      "id": "progressivequests:default/ftb/7306f97b0d2cc093",
+      "parent": "progressivequests:default/ftb/199a43a3aac25840",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/7306f97b0d2cc093/quest_desc"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/7306f97b0d2cc093/title"
+        },
+        "x": -14,
+        "y": 14
+      },
+      "settings": {
+        "hide_details_until_startable": {
+          "value": true
+        },
+        "hide_until_deps_visible": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/massive_harvest.snbt",
+        "line": 0,
+        "pointer": "/quests/1"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/58cea98d4bf50fd7",
+        "progressivequests:default/ftb/53ce3b74aa9b11c4",
+        "progressivequests:default/ftb/117057956429baed",
+        "progressivequests:default/ftb/1985a9b75d23960b",
+        "progressivequests:default/ftb/717baae68c69c306"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/58cea98d4bf50fd7",
+      "parent": "progressivequests:default/ftb/7306f97b0d2cc093",
+      "properties": {
+        "count": "120",
+        "item": "minecraft:wheat"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/massive_harvest.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/53ce3b74aa9b11c4",
+      "parent": "progressivequests:default/ftb/7306f97b0d2cc093",
+      "properties": {
+        "count": "120",
+        "item": "minecraft:wheat_seeds"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/massive_harvest.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/117057956429baed",
+      "parent": "progressivequests:default/ftb/7306f97b0d2cc093",
+      "properties": {
+        "count": "100",
+        "item": "minecraft:carrot"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/massive_harvest.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/2"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/1985a9b75d23960b",
+      "parent": "progressivequests:default/ftb/7306f97b0d2cc093",
+      "properties": {
+        "count": "80",
+        "item": "minecraft:potato"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/massive_harvest.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/3"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/717baae68c69c306",
+      "parent": "progressivequests:default/ftb/7306f97b0d2cc093",
+      "properties": {
+        "count": "40",
+        "item": "minecraft:beetroot"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/massive_harvest.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/4"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "children": [
+        "progressivequests:default/ftb/4d6e1e13d4b95687",
+        "progressivequests:default/ftb/6a562a8726bfa4ae"
+      ],
+      "id": "progressivequests:default/ftb/68f61a9c89b20670",
+      "parent": "progressivequests:default/ftb/1f4a8b9c0d2e3f41",
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/chapter/68f61a9c89b20670/title"
+        }
+      },
+      "settings": {
+        "consume_items": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mining_trip.snbt",
+        "line": 0,
+        "pointer": ""
+      },
+      "type": "progressivequests:chapter"
+    },
+    {
+      "id": "progressivequests:default/ftb/4d6e1e13d4b95687",
+      "parent": "progressivequests:default/ftb/68f61a9c89b20670",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/4d6e1e13d4b95687/quest_desc"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/4d6e1e13d4b95687/title"
+        },
+        "x": 14,
+        "y": 14
+      },
+      "settings": {
+        "hide_details_until_startable": {
+          "value": true
+        },
+        "hide_until_deps_visible": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mining_trip.snbt",
+        "line": 0,
+        "pointer": "/quests/0"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4077f70056f3af1a",
+        "progressivequests:default/ftb/4334ebec9ca85792",
+        "progressivequests:default/ftb/311ee33fca74dddc",
+        "progressivequests:default/ftb/33b27339aed0dc05",
+        "progressivequests:default/ftb/4572cbf8803c022b",
+        "progressivequests:default/ftb/187dd7d6ea5d2614"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4077f70056f3af1a",
+      "parent": "progressivequests:default/ftb/4d6e1e13d4b95687",
+      "properties": {
+        "count": "10",
+        "item": "minecraft:raw_iron"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mining_trip.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/4334ebec9ca85792",
+      "parent": "progressivequests:default/ftb/4d6e1e13d4b95687",
+      "properties": {
+        "count": "15",
+        "item": "minecraft:raw_copper"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mining_trip.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/311ee33fca74dddc",
+      "parent": "progressivequests:default/ftb/4d6e1e13d4b95687",
+      "properties": {
+        "count": "10",
+        "item": "minecraft:redstone"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mining_trip.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/2"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/33b27339aed0dc05",
+      "parent": "progressivequests:default/ftb/4d6e1e13d4b95687",
+      "properties": {
+        "count": "10",
+        "item": "minecraft:raw_gold"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mining_trip.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/3"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/4572cbf8803c022b",
+      "parent": "progressivequests:default/ftb/4d6e1e13d4b95687",
+      "properties": {
+        "count": "20",
+        "item": "minecraft:cobblestone"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mining_trip.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/4"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/187dd7d6ea5d2614",
+      "parent": "progressivequests:default/ftb/4d6e1e13d4b95687",
+      "properties": {
+        "count": "10",
+        "item": "minecraft:lapis_lazuli"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mining_trip.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/5"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/4d6e1e13d4b95687"
+      ],
+      "id": "progressivequests:default/ftb/6a562a8726bfa4ae",
+      "parent": "progressivequests:default/ftb/68f61a9c89b20670",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/6a562a8726bfa4ae/quest_desc"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/6a562a8726bfa4ae/title"
+        },
+        "x": 42,
+        "y": 14
+      },
+      "rewards": [
+        "progressivequests:default/ftb/28ae4f43538f5e82",
+        "progressivequests:default/ftb/0fee26328f7bda86",
+        "progressivequests:default/ftb/2815f876073f9a6e"
+      ],
+      "settings": {
+        "hide_details_until_startable": {
+          "value": true
+        },
+        "hide_until_deps_visible": {
+          "value": true
+        },
+        "repeatable": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mining_trip.snbt",
+        "line": 0,
+        "pointer": "/quests/1"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/195be379dcdf7156"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/28ae4f43538f5e82",
+      "parent": "progressivequests:default/ftb/6a562a8726bfa4ae",
+      "properties": {
+        "action": "revoke",
+        "auto": true,
+        "provider": "progressivestages:stages",
+        "source_id": "progressivequests:ftb_import",
+        "stage": "progressivestages:miner2"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/mining_trip.snbt",
+        "line": 0,
+        "pointer": "/quests/1/rewards/0"
+      },
+      "type": "progressivequests:reward/stage"
+    }
+  ],
+  "packId": "progressivequests:default",
+  "schemaVersion": 1
+}

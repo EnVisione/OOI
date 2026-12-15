@@ -1,0 +1,3664 @@
+{
+  "objects": [
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/15597aaf06693a27"
+      ],
+      "id": "progressivequests:default/ftb/3bc30c1d69911c15",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "diamond",
+        "x": 168,
+        "y": 126
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/52"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/42c22a5a4eb0c62e",
+        "progressivequests:default/ftb/560aabde726f9c34"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/42c22a5a4eb0c62e",
+      "parent": "progressivequests:default/ftb/3bc30c1d69911c15",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:conveyor_basic"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/52/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/560aabde726f9c34",
+      "parent": "progressivequests:default/ftb/3bc30c1d69911c15",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:conveyor_basic"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/52/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/15597aaf06693a27"
+      ],
+      "id": "progressivequests:default/ftb/656602c7201ce3de",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "diamond",
+        "x": 196,
+        "y": 140
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/53"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2040d31454d75419"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2040d31454d75419",
+      "parent": "progressivequests:default/ftb/656602c7201ce3de",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:conveyor_redstone"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/53/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/15597aaf06693a27"
+      ],
+      "id": "progressivequests:default/ftb/34040f0460eb500f",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "diamond",
+        "x": 210,
+        "y": 168
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/54"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/60215a1338efc01d",
+        "progressivequests:default/ftb/7ed2f7f75b0c92ca"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/60215a1338efc01d",
+      "parent": "progressivequests:default/ftb/34040f0460eb500f",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:conveyor_dropper"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/54/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/7ed2f7f75b0c92ca",
+      "parent": "progressivequests:default/ftb/34040f0460eb500f",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:conveyor_dropper"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/54/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/15597aaf06693a27"
+      ],
+      "id": "progressivequests:default/ftb/3771c706ff55339c",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "diamond",
+        "x": 196,
+        "y": 196
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/55"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2f86257c902a6cfd",
+        "progressivequests:default/ftb/00f38ba011591173"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2f86257c902a6cfd",
+      "parent": "progressivequests:default/ftb/3771c706ff55339c",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:conveyor_vertical"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/55/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/00f38ba011591173",
+      "parent": "progressivequests:default/ftb/3771c706ff55339c",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:conveyor_vertical"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/55/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/15597aaf06693a27"
+      ],
+      "id": "progressivequests:default/ftb/46ed514b7cae2007",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "diamond",
+        "x": 168,
+        "y": 210
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/56"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/421f5293e25489f5",
+        "progressivequests:default/ftb/5374e0758c52e961"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/421f5293e25489f5",
+      "parent": "progressivequests:default/ftb/46ed514b7cae2007",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:conveyor_splitter"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/56/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/5374e0758c52e961",
+      "parent": "progressivequests:default/ftb/46ed514b7cae2007",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:conveyor_splitter"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/56/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/15597aaf06693a27"
+      ],
+      "id": "progressivequests:default/ftb/69bbbc8f0c067718",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "diamond",
+        "x": 182,
+        "y": 168
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/57"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/6a9215e146f13943",
+        "progressivequests:default/ftb/33b15c84304a5f5d"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/6a9215e146f13943",
+      "parent": "progressivequests:default/ftb/69bbbc8f0c067718",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:conveyor_extract"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/57/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/33b15c84304a5f5d",
+      "parent": "progressivequests:default/ftb/69bbbc8f0c067718",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:conveyor_extract"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/57/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/1ba9560ca9e4c822"
+      ],
+      "id": "progressivequests:default/ftb/7e1d34322efd5765",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "hexagon",
+        "x": 126,
+        "y": 84
+      },
+      "rewards": [
+        "progressivequests:default/ftb/5195dfbb043cb58a",
+        "progressivequests:default/ftb/2002dc1efcd051a5"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/58"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/17007c6d6fae4bde",
+        "progressivequests:default/ftb/70106beab1907770",
+        "progressivequests:default/ftb/1e42a81ec6de74f5",
+        "progressivequests:default/ftb/2ade8163e0e51a30",
+        "progressivequests:default/ftb/1381d84097e2ef6e"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/5195dfbb043cb58a",
+      "parent": "progressivequests:default/ftb/7e1d34322efd5765",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/74f0ebf4ea0225b1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/58/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/2002dc1efcd051a5",
+      "parent": "progressivequests:default/ftb/7e1d34322efd5765",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:engineering_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/58/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/17007c6d6fae4bde",
+      "parent": "progressivequests:default/ftb/7e1d34322efd5765",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:connector_hv"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/58/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/70106beab1907770",
+      "parent": "progressivequests:default/ftb/7e1d34322efd5765",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:connector_hv_relay"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/58/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/1e42a81ec6de74f5",
+      "parent": "progressivequests:default/ftb/7e1d34322efd5765",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:wirecoil_steel"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/58/tasks/2"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2ade8163e0e51a30",
+      "parent": "progressivequests:default/ftb/7e1d34322efd5765",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:capacitor_hv"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/58/tasks/3"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/1381d84097e2ef6e",
+      "parent": "progressivequests:default/ftb/7e1d34322efd5765",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:transformer_hv"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/58/tasks/4"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/56fc918640bfefa8"
+      ],
+      "id": "progressivequests:default/ftb/2c6810931ae7bc34",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "hexagon",
+        "x": -84,
+        "y": 154
+      },
+      "rewards": [
+        "progressivequests:default/ftb/3b774bf891787e2a",
+        "progressivequests:default/ftb/62ffc15aa91da9ae"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/59"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/38b453e1c4599c48"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3b774bf891787e2a",
+      "parent": "progressivequests:default/ftb/2c6810931ae7bc34",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/74f0ebf4ea0225b1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/59/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/62ffc15aa91da9ae",
+      "parent": "progressivequests:default/ftb/2c6810931ae7bc34",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:engineering_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/59/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/38b453e1c4599c48",
+      "parent": "progressivequests:default/ftb/2c6810931ae7bc34",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:drill"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/59/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/56fc918640bfefa8"
+      ],
+      "id": "progressivequests:default/ftb/16c1e75afcac7aee",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "hexagon",
+        "x": -112,
+        "y": 168
+      },
+      "rewards": [
+        "progressivequests:default/ftb/32d389298fcaa97e",
+        "progressivequests:default/ftb/41f8975e429b6234"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/60"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/6c33ae3adcf54914"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/32d389298fcaa97e",
+      "parent": "progressivequests:default/ftb/16c1e75afcac7aee",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/74f0ebf4ea0225b1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/60/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/41f8975e429b6234",
+      "parent": "progressivequests:default/ftb/16c1e75afcac7aee",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:engineering_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/60/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/6c33ae3adcf54914",
+      "parent": "progressivequests:default/ftb/16c1e75afcac7aee",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:chemthrower"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/60/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/56fc918640bfefa8"
+      ],
+      "id": "progressivequests:default/ftb/359526616de69337",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "hexagon",
+        "x": -126,
+        "y": 196
+      },
+      "rewards": [
+        "progressivequests:default/ftb/399ce33ff8126bb3",
+        "progressivequests:default/ftb/1beddfd181234925"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/61"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/5f0349d642fd8e30"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/399ce33ff8126bb3",
+      "parent": "progressivequests:default/ftb/359526616de69337",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/74f0ebf4ea0225b1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/61/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/1beddfd181234925",
+      "parent": "progressivequests:default/ftb/359526616de69337",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:engineering_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/61/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/5f0349d642fd8e30",
+      "parent": "progressivequests:default/ftb/359526616de69337",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:railgun"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/61/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/56fc918640bfefa8"
+      ],
+      "id": "progressivequests:default/ftb/2c23db4317cafd75",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "hexagon",
+        "x": -126,
+        "y": 252
+      },
+      "rewards": [
+        "progressivequests:default/ftb/6d29fa7516a99c12",
+        "progressivequests:default/ftb/3bd932dfc5aaf9e4"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/62"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/7d14f2dbddd5bbcc"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/6d29fa7516a99c12",
+      "parent": "progressivequests:default/ftb/2c23db4317cafd75",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/74f0ebf4ea0225b1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/62/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/3bd932dfc5aaf9e4",
+      "parent": "progressivequests:default/ftb/2c23db4317cafd75",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:engineering_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/62/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/7d14f2dbddd5bbcc",
+      "parent": "progressivequests:default/ftb/2c23db4317cafd75",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:revolver"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/62/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/56fc918640bfefa8"
+      ],
+      "id": "progressivequests:default/ftb/3189499dc26c3d5b",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "hexagon",
+        "x": -56,
+        "y": 154
+      },
+      "rewards": [
+        "progressivequests:default/ftb/1c6fb752811f6a9e",
+        "progressivequests:default/ftb/3e5198d2aa7de3df"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/63"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4b57c92fc01d1cb9"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1c6fb752811f6a9e",
+      "parent": "progressivequests:default/ftb/3189499dc26c3d5b",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/74f0ebf4ea0225b1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/63/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/3e5198d2aa7de3df",
+      "parent": "progressivequests:default/ftb/3189499dc26c3d5b",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:engineering_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/63/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/4b57c92fc01d1cb9",
+      "parent": "progressivequests:default/ftb/3189499dc26c3d5b",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:shield"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/63/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/56fc918640bfefa8"
+      ],
+      "id": "progressivequests:default/ftb/20de76b59bd37321",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "hexagon",
+        "x": -112,
+        "y": 280
+      },
+      "rewards": [
+        "progressivequests:default/ftb/35e76e7781727f73",
+        "progressivequests:default/ftb/59aca84eef9ccadf"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/64"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/04076365e1905b41"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/35e76e7781727f73",
+      "parent": "progressivequests:default/ftb/20de76b59bd37321",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/74f0ebf4ea0225b1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/64/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/59aca84eef9ccadf",
+      "parent": "progressivequests:default/ftb/20de76b59bd37321",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:engineering_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/64/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/04076365e1905b41",
+      "parent": "progressivequests:default/ftb/20de76b59bd37321",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:tesla_coil"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/64/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/56fc918640bfefa8"
+      ],
+      "id": "progressivequests:default/ftb/40572d3b1fce37e4",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "hexagon",
+        "x": -84,
+        "y": 294
+      },
+      "rewards": [
+        "progressivequests:default/ftb/17dfaf37eb5c3ac8",
+        "progressivequests:default/ftb/48b12df05889caad"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/65"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/5efd44018c091e40"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/17dfaf37eb5c3ac8",
+      "parent": "progressivequests:default/ftb/40572d3b1fce37e4",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/74f0ebf4ea0225b1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/65/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/48b12df05889caad",
+      "parent": "progressivequests:default/ftb/40572d3b1fce37e4",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:engineering_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/65/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/5efd44018c091e40",
+      "parent": "progressivequests:default/ftb/40572d3b1fce37e4",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:turret_chem"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/65/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/56fc918640bfefa8"
+      ],
+      "id": "progressivequests:default/ftb/48fa04ee30fb3a6c",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "hexagon",
+        "x": -56,
+        "y": 294
+      },
+      "rewards": [
+        "progressivequests:default/ftb/1a43cb3d8055b4d1",
+        "progressivequests:default/ftb/655bc1c11e9b58e8"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/66"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/011dfc301849a4e4"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1a43cb3d8055b4d1",
+      "parent": "progressivequests:default/ftb/48fa04ee30fb3a6c",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/74f0ebf4ea0225b1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/66/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/655bc1c11e9b58e8",
+      "parent": "progressivequests:default/ftb/48fa04ee30fb3a6c",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:engineering_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/66/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/011dfc301849a4e4",
+      "parent": "progressivequests:default/ftb/48fa04ee30fb3a6c",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:turret_gun"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/66/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/1ba9560ca9e4c822"
+      ],
+      "id": "progressivequests:default/ftb/62e360b2a0020060",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "hexagon",
+        "x": 56,
+        "y": 224
+      },
+      "rewards": [
+        "progressivequests:default/ftb/498c4347fce05d9d",
+        "progressivequests:default/ftb/689eb14b76b42c7b"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/67"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3252dfc73f340357",
+        "progressivequests:default/ftb/3b7fd0ebe18305ba",
+        "progressivequests:default/ftb/431bcc2fbdfc6007",
+        "progressivequests:default/ftb/22d551a840916eaf",
+        "progressivequests:default/ftb/04fa6044e8c64bb5"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/498c4347fce05d9d",
+      "parent": "progressivequests:default/ftb/62e360b2a0020060",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/74f0ebf4ea0225b1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/67/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/689eb14b76b42c7b",
+      "parent": "progressivequests:default/ftb/62e360b2a0020060",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:engineering_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/67/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/3252dfc73f340357",
+      "parent": "progressivequests:default/ftb/62e360b2a0020060",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:wirecoil_steel"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/67/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/3b7fd0ebe18305ba",
+      "parent": "progressivequests:default/ftb/62e360b2a0020060",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:capacitor_hv"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/67/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/431bcc2fbdfc6007",
+      "parent": "progressivequests:default/ftb/62e360b2a0020060",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:transformer_hv"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/67/tasks/2"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/22d551a840916eaf",
+      "parent": "progressivequests:default/ftb/62e360b2a0020060",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:connector_hv"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/67/tasks/3"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/04fa6044e8c64bb5",
+      "parent": "progressivequests:default/ftb/62e360b2a0020060",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:connector_hv_relay"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/67/tasks/4"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/62e360b2a0020060"
+      ],
+      "id": "progressivequests:default/ftb/0e2aa0e4bf8cc79a",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "diamond",
+        "x": 56,
+        "y": 266
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/68"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/267e2aa198628933"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/267e2aa198628933",
+      "parent": "progressivequests:default/ftb/0e2aa0e4bf8cc79a",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:armor_faraday_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/68/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/62e360b2a0020060"
+      ],
+      "id": "progressivequests:default/ftb/6497fd0ee47a083c",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "diamond",
+        "x": 42,
+        "y": 280
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/69"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/468d1618e5dcf64c"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/468d1618e5dcf64c",
+      "parent": "progressivequests:default/ftb/6497fd0ee47a083c",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:armor_faraday_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/69/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/62e360b2a0020060"
+      ],
+      "id": "progressivequests:default/ftb/43a596c73b655cac",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "diamond",
+        "x": 70,
+        "y": 280
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/70"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/132fe93373ee8df4"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/132fe93373ee8df4",
+      "parent": "progressivequests:default/ftb/43a596c73b655cac",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:armor_faraday_chestplate"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/70/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/62e360b2a0020060"
+      ],
+      "id": "progressivequests:default/ftb/4114312e5e3e7dd6",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "diamond",
+        "x": 56,
+        "y": 294
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/71"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/32e18c5066c98152"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/32e18c5066c98152",
+      "parent": "progressivequests:default/ftb/4114312e5e3e7dd6",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:armor_faraday_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/71/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/56fc918640bfefa8"
+      ],
+      "id": "progressivequests:default/ftb/1f9b6829a03861f6",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "hexagon",
+        "x": -126,
+        "y": 224
+      },
+      "rewards": [
+        "progressivequests:default/ftb/0b3a8081c937edbf",
+        "progressivequests:default/ftb/4a349899cb1de367"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/72"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0a24fdd8b3508be7"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/0b3a8081c937edbf",
+      "parent": "progressivequests:default/ftb/1f9b6829a03861f6",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/74f0ebf4ea0225b1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/72/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/4a349899cb1de367",
+      "parent": "progressivequests:default/ftb/1f9b6829a03861f6",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:engineering_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/72/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/0a24fdd8b3508be7",
+      "parent": "progressivequests:default/ftb/1f9b6829a03861f6",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:buzzsaw"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/72/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/5927ac0cb52fd53b"
+      ],
+      "id": "progressivequests:default/ftb/1533e10d05fe3dc2",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "diamond",
+        "size": 19.2,
+        "subtitle": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/1533e10d05fe3dc2/quest_subtitle"
+        },
+        "x": 33.6,
+        "y": 22.4
+      },
+      "rewards": [
+        "progressivequests:default/ftb/51ddae8e1f0626ca"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/73"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/522b5589a80ccb10"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/51ddae8e1f0626ca",
+      "parent": "progressivequests:default/ftb/1533e10d05fe3dc2",
+      "properties": {
+        "xp": "50"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/73/rewards/0"
+      },
+      "type": "progressivequests:reward/xp"
+    },
+    {
+      "id": "progressivequests:default/ftb/522b5589a80ccb10",
+      "parent": "progressivequests:default/ftb/1533e10d05fe3dc2",
+      "properties": {
+        "count": "35",
+        "item": "over_stars_content:steampunk_token",
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/522b5589a80ccb10/title"
+        }
+      },
+      "settings": {
+        "consume_items": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/73/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/775aa0a98f10c8f5"
+      ],
+      "id": "progressivequests:default/ftb/2dbb1f25471bc874",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "subtitle": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/2dbb1f25471bc874/quest_subtitle"
+        },
+        "x": -70,
+        "y": 0
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/74"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/5fadc83d311214ff"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/5fadc83d311214ff",
+      "parent": "progressivequests:default/ftb/2dbb1f25471bc874",
+      "properties": {
+        "count": "1",
+        "item": "immersivepetroleum:projector"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/74/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/146060b42743d22f"
+      ],
+      "id": "progressivequests:default/ftb/0b0076140fe7c9ef",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": 280,
+        "y": 224
+      },
+      "rewards": [
+        "progressivequests:default/ftb/7eaf40b53da23a1e",
+        "progressivequests:default/ftb/2e3ba464c7f29260"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/75"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/44f8475afa88de1b"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/7eaf40b53da23a1e",
+      "parent": "progressivequests:default/ftb/0b0076140fe7c9ef",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/74f0ebf4ea0225b1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/75/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/2e3ba464c7f29260",
+      "parent": "progressivequests:default/ftb/0b0076140fe7c9ef",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:engineering_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/75/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/44f8475afa88de1b",
+      "parent": "progressivequests:default/ftb/0b0076140fe7c9ef",
+      "properties": {
+        "advancement": "immersivepetroleum:main/mb_derrick",
+        "criterion": "",
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/44f8475afa88de1b/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/75/tasks/0"
+      },
+      "type": "progressivequests:task/advancement"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/0b0076140fe7c9ef"
+      ],
+      "id": "progressivequests:default/ftb/36354a0fd2ef3c24",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "hexagon",
+        "x": 266,
+        "y": 182
+      },
+      "rewards": [
+        "progressivequests:default/ftb/70e636800a223273",
+        "progressivequests:default/ftb/28b33cad0da7150b"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/76"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2c9b2d59c08a5572"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/70e636800a223273",
+      "parent": "progressivequests:default/ftb/36354a0fd2ef3c24",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/74f0ebf4ea0225b1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/76/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/28b33cad0da7150b",
+      "parent": "progressivequests:default/ftb/36354a0fd2ef3c24",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:engineering_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/76/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2c9b2d59c08a5572",
+      "parent": "progressivequests:default/ftb/36354a0fd2ef3c24",
+      "properties": {
+        "advancement": "immersivepetroleum:main/mb_pumpjack",
+        "criterion": "",
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/2c9b2d59c08a5572/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/76/tasks/0"
+      },
+      "type": "progressivequests:task/advancement"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/0b0076140fe7c9ef"
+      ],
+      "id": "progressivequests:default/ftb/1c64aaf5484d71c4",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "hexagon",
+        "x": 294,
+        "y": 266
+      },
+      "rewards": [
+        "progressivequests:default/ftb/531d4083fa3d8f85",
+        "progressivequests:default/ftb/098cba6cadd97066"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/77"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/66774ba1a9dd9c53"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/531d4083fa3d8f85",
+      "parent": "progressivequests:default/ftb/1c64aaf5484d71c4",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/74f0ebf4ea0225b1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/77/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/098cba6cadd97066",
+      "parent": "progressivequests:default/ftb/1c64aaf5484d71c4",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:engineering_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/77/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/66774ba1a9dd9c53",
+      "parent": "progressivequests:default/ftb/1c64aaf5484d71c4",
+      "properties": {
+        "advancement": "immersivepetroleum:main/mb_oiltank",
+        "criterion": "",
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/66774ba1a9dd9c53/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/77/tasks/0"
+      },
+      "type": "progressivequests:task/advancement"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/0b0076140fe7c9ef"
+      ],
+      "id": "progressivequests:default/ftb/16e721229f7765ba",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "hexagon",
+        "size": 36,
+        "x": 343,
+        "y": 168
+      },
+      "rewards": [
+        "progressivequests:default/ftb/44ed56024ea629f5",
+        "progressivequests:default/ftb/6210632a6c2ca13e"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/78"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/591de2aa746a4958"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/44ed56024ea629f5",
+      "parent": "progressivequests:default/ftb/16e721229f7765ba",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/74f0ebf4ea0225b1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/78/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/6210632a6c2ca13e",
+      "parent": "progressivequests:default/ftb/16e721229f7765ba",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:engineering_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/78/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/591de2aa746a4958",
+      "parent": "progressivequests:default/ftb/16e721229f7765ba",
+      "properties": {
+        "advancement": "immersivepetroleum:main/mb_distillationtower",
+        "criterion": "",
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/591de2aa746a4958/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/78/tasks/0"
+      },
+      "type": "progressivequests:task/advancement"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/16e721229f7765ba"
+      ],
+      "id": "progressivequests:default/ftb/4f3e26f44d37564a",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rounded",
+        "x": 308,
+        "y": 140
+      },
+      "rewards": [
+        "progressivequests:default/ftb/5cdcf8a2e666e52f",
+        "progressivequests:default/ftb/2f9a1ac7e22e9ae7"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/79"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/46b70f63a52a0f34"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/5cdcf8a2e666e52f",
+      "parent": "progressivequests:default/ftb/4f3e26f44d37564a",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/74f0ebf4ea0225b1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/79/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/2f9a1ac7e22e9ae7",
+      "parent": "progressivequests:default/ftb/4f3e26f44d37564a",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:engineering_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/79/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/46b70f63a52a0f34",
+      "parent": "progressivequests:default/ftb/4f3e26f44d37564a",
+      "properties": {
+        "advancement": "immersivepetroleum:main/mb_hydrotreater",
+        "criterion": "",
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/46b70f63a52a0f34/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/79/tasks/0"
+      },
+      "type": "progressivequests:task/advancement"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/16e721229f7765ba"
+      ],
+      "id": "progressivequests:default/ftb/3e7f56282ae9e69a",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rounded",
+        "x": 350,
+        "y": 112
+      },
+      "rewards": [
+        "progressivequests:default/ftb/5101404978d27228",
+        "progressivequests:default/ftb/5e44454be8eff074"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/80"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/460e2b0af1279b2b"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/5101404978d27228",
+      "parent": "progressivequests:default/ftb/3e7f56282ae9e69a",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/74f0ebf4ea0225b1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/80/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/5e44454be8eff074",
+      "parent": "progressivequests:default/ftb/3e7f56282ae9e69a",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:engineering_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/80/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/460e2b0af1279b2b",
+      "parent": "progressivequests:default/ftb/3e7f56282ae9e69a",
+      "properties": {
+        "advancement": "immersivepetroleum:main/auto_lubricator",
+        "criterion": ""
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/80/tasks/0"
+      },
+      "type": "progressivequests:task/advancement"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/16e721229f7765ba"
+      ],
+      "id": "progressivequests:default/ftb/6854063f35eb1dc0",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rounded",
+        "x": 392,
+        "y": 196
+      },
+      "rewards": [
+        "progressivequests:default/ftb/4c519c7dcd090054",
+        "progressivequests:default/ftb/4fdd3a5c49192bf3"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/81"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0a621ce20d17993d"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4c519c7dcd090054",
+      "parent": "progressivequests:default/ftb/6854063f35eb1dc0",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/74f0ebf4ea0225b1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/81/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/4fdd3a5c49192bf3",
+      "parent": "progressivequests:default/ftb/6854063f35eb1dc0",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:engineering_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/81/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/0a621ce20d17993d",
+      "parent": "progressivequests:default/ftb/6854063f35eb1dc0",
+      "properties": {
+        "advancement": "immersivepetroleum:main/gas_generator",
+        "criterion": "",
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/0a621ce20d17993d/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/81/tasks/0"
+      },
+      "type": "progressivequests:task/advancement"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/16e721229f7765ba"
+      ],
+      "id": "progressivequests:default/ftb/1bf6353e733ab3e0",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "hexagon",
+        "x": 392,
+        "y": 154
+      },
+      "rewards": [
+        "progressivequests:default/ftb/718848bb48e61c1c",
+        "progressivequests:default/ftb/5d1701c88b9701a2"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/82"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2708b254cdca8f44"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/718848bb48e61c1c",
+      "parent": "progressivequests:default/ftb/1bf6353e733ab3e0",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/74f0ebf4ea0225b1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/82/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/5d1701c88b9701a2",
+      "parent": "progressivequests:default/ftb/1bf6353e733ab3e0",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:engineering_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/82/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2708b254cdca8f44",
+      "parent": "progressivequests:default/ftb/1bf6353e733ab3e0",
+      "properties": {
+        "advancement": "immersivepetroleum:main/bitumen",
+        "criterion": "",
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/2708b254cdca8f44/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/82/tasks/0"
+      },
+      "type": "progressivequests:task/advancement"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/16e721229f7765ba"
+      ],
+      "id": "progressivequests:default/ftb/60c22cf23f56be77",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rounded",
+        "x": 336,
+        "y": 224
+      },
+      "rewards": [
+        "progressivequests:default/ftb/6467ab51137bae42",
+        "progressivequests:default/ftb/6dfb7a72540ae1ed"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/83"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1b30822fa4fdeec4"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/6467ab51137bae42",
+      "parent": "progressivequests:default/ftb/60c22cf23f56be77",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/74f0ebf4ea0225b1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/83/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/6dfb7a72540ae1ed",
+      "parent": "progressivequests:default/ftb/60c22cf23f56be77",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:engineering_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/83/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/1b30822fa4fdeec4",
+      "parent": "progressivequests:default/ftb/60c22cf23f56be77",
+      "properties": {
+        "count": "1",
+        "item": "immersivepetroleum:flarestack"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/83/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/1bf6353e733ab3e0"
+      ],
+      "id": "progressivequests:default/ftb/154561698df281cd",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "size": 36,
+        "x": 448,
+        "y": 154
+      },
+      "rewards": [
+        "progressivequests:default/ftb/2a5da0bdb3eb57af",
+        "progressivequests:default/ftb/14d9d26f14420619"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/84"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/474ca381cf90a2b2"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2a5da0bdb3eb57af",
+      "parent": "progressivequests:default/ftb/154561698df281cd",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/74f0ebf4ea0225b1"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/84/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/14d9d26f14420619",
+      "parent": "progressivequests:default/ftb/154561698df281cd",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:engineering_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/84/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/474ca381cf90a2b2",
+      "parent": "progressivequests:default/ftb/154561698df281cd",
+      "properties": {
+        "advancement": "immersivepetroleum:main/mb_cokerunit",
+        "criterion": "",
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/474ca381cf90a2b2/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/84/tasks/0"
+      },
+      "type": "progressivequests:task/advancement"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/1ba9560ca9e4c822"
+      ],
+      "id": "progressivequests:default/ftb/32d6019679cc3c60",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "size": 48,
+        "subtitle": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/32d6019679cc3c60/quest_subtitle"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/32d6019679cc3c60/title"
+        },
+        "x": 112,
+        "y": 238
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/85"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/23714c6646551fb6",
+        "progressivequests:default/ftb/0951488246b57ba7",
+        "progressivequests:default/ftb/33bcefcad22669b6"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/23714c6646551fb6",
+      "parent": "progressivequests:default/ftb/32d6019679cc3c60",
+      "properties": {
+        "advancement": "immersiveengineering:multiblocks/mb_refinery",
+        "criterion": ""
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/85/tasks/0"
+      },
+      "type": "progressivequests:task/advancement"
+    },
+    {
+      "id": "progressivequests:default/ftb/0951488246b57ba7",
+      "parent": "progressivequests:default/ftb/32d6019679cc3c60",
+      "properties": {
+        "advancement": "immersiveengineering:multiblocks/mb_squeezer",
+        "criterion": ""
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/85/tasks/1"
+      },
+      "type": "progressivequests:task/advancement"
+    },
+    {
+      "id": "progressivequests:default/ftb/33bcefcad22669b6",
+      "parent": "progressivequests:default/ftb/32d6019679cc3c60",
+      "properties": {
+        "count": "1000",
+        "fluid": "over_stars_content:atomic_synthesiser"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/85/tasks/2"
+      },
+      "type": "progressivequests:task/fluid"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/775aa0a98f10c8f5"
+      ],
+      "id": "progressivequests:default/ftb/40656b57598618c1",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "x": 0,
+        "y": 70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/86"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/72ad45eb00d2dd66"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/72ad45eb00d2dd66",
+      "parent": "progressivequests:default/ftb/40656b57598618c1",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:earmuffs"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/86/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/775aa0a98f10c8f5"
+      ],
+      "id": "progressivequests:default/ftb/3cd8b85e47797208",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "x": 0,
+        "y": -70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/87"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1a0b91e1a8d24f7f"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1a0b91e1a8d24f7f",
+      "parent": "progressivequests:default/ftb/3cd8b85e47797208",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:powerpack"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/87/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/56fc918640bfefa8"
+      ],
+      "id": "progressivequests:default/ftb/49f4d66cf6a15749",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "hexagon",
+        "size": 48,
+        "x": 0,
+        "y": 350
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/88"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2a15af057054c3f5"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2a15af057054c3f5",
+      "parent": "progressivequests:default/ftb/49f4d66cf6a15749",
+      "properties": {
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/2a15af057054c3f5/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/88/tasks/0"
+      },
+      "type": "progressivequests:task/manual"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/2d79050a06c91d8f"
+      ],
+      "id": "progressivequests:default/ftb/41522885cfa67bfc",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "hexagon",
+        "size": 48,
+        "x": 448,
+        "y": 0
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/89"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/39c6b8118d8e62bb"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/39c6b8118d8e62bb",
+      "parent": "progressivequests:default/ftb/41522885cfa67bfc",
+      "properties": {
+        "count": "1",
+        "item": "minecraft:redstone"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/89/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/16e721229f7765ba"
+      ],
+      "id": "progressivequests:default/ftb/22de7dd7b594f0b8",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "hexagon",
+        "x": 392,
+        "y": 252
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/90"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3bc90f768258fd31"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3bc90f768258fd31",
+      "parent": "progressivequests:default/ftb/22de7dd7b594f0b8",
+      "properties": {
+        "count": "1",
+        "item": "immersivepetroleum:speedboat"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/90/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/22de7dd7b594f0b8"
+      ],
+      "id": "progressivequests:default/ftb/5b1d10b806821c81",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rounded",
+        "x": 350,
+        "y": 266
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/91"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/537a204501e4f727"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/537a204501e4f727",
+      "parent": "progressivequests:default/ftb/5b1d10b806821c81",
+      "properties": {
+        "count": "1",
+        "item": "immersivepetroleum:upgrade_reinforced_hull"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/91/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/22de7dd7b594f0b8"
+      ],
+      "id": "progressivequests:default/ftb/2455f9616b257ed4",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rounded",
+        "x": 364,
+        "y": 294
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/92"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/67349b83a5c4fd5f"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/67349b83a5c4fd5f",
+      "parent": "progressivequests:default/ftb/2455f9616b257ed4",
+      "properties": {
+        "count": "1",
+        "item": "immersivepetroleum:upgrade_icebreaker"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/92/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/22de7dd7b594f0b8"
+      ],
+      "id": "progressivequests:default/ftb/4d5f6f93c1eff98d",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rounded",
+        "x": 392,
+        "y": 308
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/93"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/62c056fd88db0f4e"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/62c056fd88db0f4e",
+      "parent": "progressivequests:default/ftb/4d5f6f93c1eff98d",
+      "properties": {
+        "count": "1",
+        "item": "immersivepetroleum:upgrade_tank"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/93/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/22de7dd7b594f0b8"
+      ],
+      "id": "progressivequests:default/ftb/739002f351617710",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rounded",
+        "x": 420,
+        "y": 294
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/94"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/72f9041ea6090078"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/72f9041ea6090078",
+      "parent": "progressivequests:default/ftb/739002f351617710",
+      "properties": {
+        "count": "1",
+        "item": "immersivepetroleum:upgrade_rudders"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/94/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/22de7dd7b594f0b8"
+      ],
+      "id": "progressivequests:default/ftb/14ff14ed527f5905",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rounded",
+        "x": 434,
+        "y": 266
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/95"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/33507ce74f6af116"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/33507ce74f6af116",
+      "parent": "progressivequests:default/ftb/14ff14ed527f5905",
+      "properties": {
+        "count": "1",
+        "item": "immersivepetroleum:upgrade_paddles"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/95/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/41522885cfa67bfc"
+      ],
+      "id": "progressivequests:default/ftb/437b249d4176296c",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rounded",
+        "x": 378,
+        "y": 28
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/96"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0d679b6a88ab8e89"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/0d679b6a88ab8e89",
+      "parent": "progressivequests:default/ftb/437b249d4176296c",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:turntable"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/96/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/41522885cfa67bfc"
+      ],
+      "id": "progressivequests:default/ftb/5576746300865cf0",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rounded",
+        "x": 406,
+        "y": 42
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/97"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/38882aadad06cba3"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/38882aadad06cba3",
+      "parent": "progressivequests:default/ftb/5576746300865cf0",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:item_batcher"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/97/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/41522885cfa67bfc"
+      ],
+      "id": "progressivequests:default/ftb/5c56af0e7aafe334",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rounded",
+        "x": 434,
+        "y": 56
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/98"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/354ecf6662cb7153"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/354ecf6662cb7153",
+      "parent": "progressivequests:default/ftb/5c56af0e7aafe334",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:machine_interface"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/98/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/41522885cfa67bfc"
+      ],
+      "id": "progressivequests:default/ftb/0a03f7f552e084f2",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rounded",
+        "x": 462,
+        "y": 70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/99"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/456f98431c683dc6"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/456f98431c683dc6",
+      "parent": "progressivequests:default/ftb/0a03f7f552e084f2",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:electromagnet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/99/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/41522885cfa67bfc"
+      ],
+      "id": "progressivequests:default/ftb/17952a18dcb4a73e",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "hexagon",
+        "size": 48,
+        "x": 518,
+        "y": 0
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/100"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1d5d15007a4a7f2b"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1d5d15007a4a7f2b",
+      "parent": "progressivequests:default/ftb/17952a18dcb4a73e",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:logic_unit"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/100/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/17952a18dcb4a73e"
+      ],
+      "id": "progressivequests:default/ftb/5e564b7f35c26650",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "x": 574,
+        "y": -56
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/101"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/50d08d4d2bded8bb"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/50d08d4d2bded8bb",
+      "parent": "progressivequests:default/ftb/5e564b7f35c26650",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:redstone_breaker"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/101/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/17952a18dcb4a73e"
+      ],
+      "id": "progressivequests:default/ftb/1cf90db0dd160a0f",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "x": 588,
+        "y": -28
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/102"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/69cdf330e6cb945c"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/69cdf330e6cb945c",
+      "parent": "progressivequests:default/ftb/1cf90db0dd160a0f",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:connector_redstone"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/102/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/17952a18dcb4a73e"
+      ],
+      "id": "progressivequests:default/ftb/2de0e85b0d73015f",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "x": 588,
+        "y": 0
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/103"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/7c6c6eb14ea000b6"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/7c6c6eb14ea000b6",
+      "parent": "progressivequests:default/ftb/2de0e85b0d73015f",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:connector_probe"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/103/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/17952a18dcb4a73e"
+      ],
+      "id": "progressivequests:default/ftb/4299478a1e72a935",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "x": 588,
+        "y": 28
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/104"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/69b47e51446c8da8"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/69b47e51446c8da8",
+      "parent": "progressivequests:default/ftb/4299478a1e72a935",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:connector_bundled"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/104/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/17952a18dcb4a73e"
+      ],
+      "id": "progressivequests:default/ftb/07a50d3f4f13deec",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "x": 574,
+        "y": 56
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/105"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/6bc4e6ee74ad5dfb"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/6bc4e6ee74ad5dfb",
+      "parent": "progressivequests:default/ftb/07a50d3f4f13deec",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:redstone_state_cell"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/105/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/17952a18dcb4a73e"
+      ],
+      "id": "progressivequests:default/ftb/6b444972128e3f35",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "x": 546,
+        "y": 70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/106"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/7e69e690415861d0"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/7e69e690415861d0",
+      "parent": "progressivequests:default/ftb/6b444972128e3f35",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:redstone_timer"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/106/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/17952a18dcb4a73e"
+      ],
+      "id": "progressivequests:default/ftb/0d6fca2a348fe102",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "x": 518,
+        "y": 70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/107"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2372c8aec214a70e"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2372c8aec214a70e",
+      "parent": "progressivequests:default/ftb/0d6fca2a348fe102",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:redstone_switchboard"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/107/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/17952a18dcb4a73e"
+      ],
+      "id": "progressivequests:default/ftb/65339667ba8bf0fa",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "x": 546,
+        "y": -70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/108"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/355d10d1e21b28dd"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/355d10d1e21b28dd",
+      "parent": "progressivequests:default/ftb/65339667ba8bf0fa",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:breaker_switch"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/108/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/17952a18dcb4a73e"
+      ],
+      "id": "progressivequests:default/ftb/16d06fbcd2d6c421",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "x": 518,
+        "y": -70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/109"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/784547f4703db070"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/784547f4703db070",
+      "parent": "progressivequests:default/ftb/16d06fbcd2d6c421",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:siren"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/109/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/146060b42743d22f"
+      ],
+      "id": "progressivequests:default/ftb/0b2e250474e8cc8b",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "size": 60,
+        "subtitle": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/0b2e250474e8cc8b/quest_subtitle"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/0b2e250474e8cc8b/title"
+        },
+        "x": 210,
+        "y": 350
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/110"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/6769f92bb0eca4d3"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/6769f92bb0eca4d3",
+      "parent": "progressivequests:default/ftb/0b2e250474e8cc8b",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:protonic_catalyst"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/110/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/32d6019679cc3c60"
+      ],
+      "id": "progressivequests:default/ftb/146060b42743d22f",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "x": 224,
+        "y": 252
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/111"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/63083383dc8d42c8"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/63083383dc8d42c8",
+      "parent": "progressivequests:default/ftb/146060b42743d22f",
+      "properties": {
+        "count": "1",
+        "item": "immersivepetroleum:seismic_survey"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/111/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/165a447956723a8c",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": 42,
+        "y": 504
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/112"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/527e307ed73d7d6e"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/527e307ed73d7d6e",
+      "parent": "progressivequests:default/ftb/165a447956723a8c",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_drill_waterproof"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/112/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/2c91563bc172b72a",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": -70,
+        "y": 420
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/113"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0183d5154f0c7de8"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/0183d5154f0c7de8",
+      "parent": "progressivequests:default/ftb/2c91563bc172b72a",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_drill_lube"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/113/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/38408e63093abab4",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": -42,
+        "y": 420
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/114"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/10e5fb0307cdce38"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/10e5fb0307cdce38",
+      "parent": "progressivequests:default/ftb/38408e63093abab4",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_drill_damage"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/114/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/7511674ee66bd951",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": -14,
+        "y": 420
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/115"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3ca9caad62cab78a"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3ca9caad62cab78a",
+      "parent": "progressivequests:default/ftb/7511674ee66bd951",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_drill_fortune"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/115/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/045ddb239a37fa58",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": 14,
+        "y": 420
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/116"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4bb366b095b66768"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4bb366b095b66768",
+      "parent": "progressivequests:default/ftb/045ddb239a37fa58",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_drill_capacity"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/116/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/0d9523e758073c1a",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": 42,
+        "y": 420
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/117"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1c38ba8198495199"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1c38ba8198495199",
+      "parent": "progressivequests:default/ftb/0d9523e758073c1a",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_revolver_bayonet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/117/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/7cde453c1c34fe72",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": -70,
+        "y": 448
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/118"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/5bb285b317072411"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/5bb285b317072411",
+      "parent": "progressivequests:default/ftb/7cde453c1c34fe72",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_revolver_magazine"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/118/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/4a3aca86ac4d1e03",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": -42,
+        "y": 448
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/119"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3974447bc80b4bb4"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3974447bc80b4bb4",
+      "parent": "progressivequests:default/ftb/4a3aca86ac4d1e03",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_revolver_electro"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/119/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/65d8d40ab5f69029",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": -14,
+        "y": 448
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/120"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/14a711900e6ec975"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/14a711900e6ec975",
+      "parent": "progressivequests:default/ftb/65d8d40ab5f69029",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_chemthrower_focus"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/120/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/4f447abd638fad2f",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": 14,
+        "y": 448
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/121"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3457b2523ab19d43"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3457b2523ab19d43",
+      "parent": "progressivequests:default/ftb/4f447abd638fad2f",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_railgun_scope"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/121/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/49f4d66cf6a15749"
+      ],
+      "id": "progressivequests:default/ftb/4d9adf3994d67540",
+      "parent": "progressivequests:default/ftb/496ca8d8f735677f",
+      "properties": {
+        "shape": "rectangle",
+        "x": 42,
+        "y": 448
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/122"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/497f7aa95ee5a07f"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/497f7aa95ee5a07f",
+      "parent": "progressivequests:default/ftb/4d9adf3994d67540",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:toolupgrade_railgun_capacitors"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/immersive_engineering.snbt",
+        "line": 0,
+        "pointer": "/quests/122/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    }
+  ],
+  "packId": "progressivequests:default",
+  "schemaVersion": 1
+}

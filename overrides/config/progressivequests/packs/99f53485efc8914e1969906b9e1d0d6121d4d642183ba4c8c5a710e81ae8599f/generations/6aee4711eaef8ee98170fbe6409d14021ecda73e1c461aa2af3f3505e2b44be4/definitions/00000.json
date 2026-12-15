@@ -1,0 +1,3783 @@
+{
+  "objects": [
+    {
+      "children": [
+        "progressivequests:default/ftb/61faa6598dd00ad6",
+        "progressivequests:default/ftb/01ee4fcaa255cc9c",
+        "progressivequests:default/ftb/651cce2990c46a52"
+      ],
+      "id": "progressivequests:default/ftb/0852356ba522c1eb",
+      "parent": "progressivequests:default/book",
+      "properties": {
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/chapter_group/0852356ba522c1eb/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapter_groups.snbt",
+        "line": 0,
+        "pointer": "/chapter_groups/0"
+      },
+      "type": "progressivequests:group"
+    },
+    {
+      "children": [
+        "progressivequests:default/ftb/2fa0e3d694bab272",
+        "progressivequests:default/ftb/294c4732c7402a98",
+        "progressivequests:default/ftb/393e2f371deb97a7",
+        "progressivequests:default/ftb/0b8198d85df50ecd",
+        "progressivequests:default/ftb/73e5b4f7c7475fd0",
+        "progressivequests:default/ftb/6a897b2394961c88"
+      ],
+      "id": "progressivequests:default/ftb/284bbcfa674d5f8a",
+      "parent": "progressivequests:default/book",
+      "properties": {
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/chapter_group/284bbcfa674d5f8a/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapter_groups.snbt",
+        "line": 0,
+        "pointer": "/chapter_groups/1"
+      },
+      "type": "progressivequests:group"
+    },
+    {
+      "children": [
+        "progressivequests:default/ftb/2f793c074f0f4597",
+        "progressivequests:default/ftb/5144c52fe7ceaff7",
+        "progressivequests:default/ftb/496ca8d8f735677f"
+      ],
+      "id": "progressivequests:default/ftb/6b2535b944010482",
+      "parent": "progressivequests:default/book",
+      "properties": {
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/chapter_group/6b2535b944010482/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapter_groups.snbt",
+        "line": 0,
+        "pointer": "/chapter_groups/2"
+      },
+      "type": "progressivequests:group"
+    },
+    {
+      "children": [
+        "progressivequests:default/ftb/41ac3b17547f0a1e",
+        "progressivequests:default/ftb/1411396f4ff835d7",
+        "progressivequests:default/ftb/773dcd62e086064e",
+        "progressivequests:default/ftb/47c2f9146c25d7e4",
+        "progressivequests:default/ftb/199a43a3aac25840",
+        "progressivequests:default/ftb/1e58bdf05d8f18cc",
+        "progressivequests:default/ftb/0259b5f85c167569",
+        "progressivequests:default/ftb/5c875a7e88ad71ac",
+        "progressivequests:default/ftb/6f76154bb734a21f",
+        "progressivequests:default/ftb/7a8b49d1e1ded076",
+        "progressivequests:default/ftb/46c3a6316324e726",
+        "progressivequests:default/ftb/3e95f118b09d4176",
+        "progressivequests:default/ftb/281e596057aa0efb",
+        "progressivequests:default/ftb/4f17293073ffb85c",
+        "progressivequests:default/ftb/0b6cd96e09425e8d",
+        "progressivequests:default/ftb/23d76bcc250c4b2a",
+        "progressivequests:default/ftb/47b3c976931f86e2",
+        "progressivequests:default/ftb/166d1c02b12131af",
+        "progressivequests:default/ftb/7534c671beed1dc4",
+        "progressivequests:default/ftb/53aa1aecfd465464",
+        "progressivequests:default/ftb/73938c0063ad661a",
+        "progressivequests:default/ftb/55a0a37214a7673b",
+        "progressivequests:default/ftb/5feec11c65885da5",
+        "progressivequests:default/ftb/65af49f0ed58d14b",
+        "progressivequests:default/ftb/2c0ebe0ee0868981",
+        "progressivequests:default/ftb/68f61a9c89b20670"
+      ],
+      "id": "progressivequests:default/ftb/1f4a8b9c0d2e3f41",
+      "parent": "progressivequests:default/book",
+      "properties": {
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/chapter_group/1f4a8b9c0d2e3f41/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapter_groups.snbt",
+        "line": 0,
+        "pointer": "/chapter_groups/3"
+      },
+      "type": "progressivequests:group"
+    },
+    {
+      "children": [
+        "progressivequests:default/ftb/0b169b5f8823db57",
+        "progressivequests:default/ftb/35273910a108ee57",
+        "progressivequests:default/ftb/462f7aac6cbbc240",
+        "progressivequests:default/ftb/6fdee077dd57eefe",
+        "progressivequests:default/ftb/4d80b9d87e896253",
+        "progressivequests:default/ftb/6e9396dbe4663d41",
+        "progressivequests:default/ftb/457289fd0cdbcb23",
+        "progressivequests:default/ftb/26873252c3d6c2bf",
+        "progressivequests:default/ftb/7f1d6a036dc39ebe",
+        "progressivequests:default/ftb/5c734f0542d46fa7",
+        "progressivequests:default/ftb/1a0050d0a29fe52f",
+        "progressivequests:default/ftb/61f42461fd8a9b70",
+        "progressivequests:default/ftb/0824a2ed5bfa7b2c",
+        "progressivequests:default/ftb/1990f5cd7aeb4013",
+        "progressivequests:default/ftb/6d8764766e569d08",
+        "progressivequests:default/ftb/4e6e8499d1f85ac1",
+        "progressivequests:default/ftb/59eca0b5a812d4f4",
+        "progressivequests:default/ftb/15a32972aa9aa7a2",
+        "progressivequests:default/ftb/05adb404c51911f0",
+        "progressivequests:default/ftb/214651a115568e69",
+        "progressivequests:default/ftb/7c483a82b1eb504e",
+        "progressivequests:default/ftb/3ecce307af2f3e97",
+        "progressivequests:default/ftb/4834845c10a2f3e0",
+        "progressivequests:default/ftb/681579ad7f5ac37c",
+        "progressivequests:default/ftb/1f02001a18d7ec0f",
+        "progressivequests:default/ftb/719b9fc84f2236eb",
+        "progressivequests:default/ftb/6d9ca72cfd747468",
+        "progressivequests:default/ftb/71a14291ab15d7c0",
+        "progressivequests:default/ftb/00e5292632d5ed21",
+        "progressivequests:default/ftb/2da9205bd2b692e0",
+        "progressivequests:default/ftb/2cf528121a6b8b9d",
+        "progressivequests:default/ftb/45aab4c0442289fd",
+        "progressivequests:default/ftb/1b8112b8012f3bfd",
+        "progressivequests:default/ftb/36a3310c5c01edbe",
+        "progressivequests:default/ftb/69d651e0f077b70c",
+        "progressivequests:default/ftb/399ae24aa8132545",
+        "progressivequests:default/ftb/07d790e1afb369ab",
+        "progressivequests:default/ftb/0838caaf08205cd2",
+        "progressivequests:default/ftb/24277c533c149a03",
+        "progressivequests:default/ftb/712a726894682395",
+        "progressivequests:default/ftb/42c346eca1717560",
+        "progressivequests:default/ftb/066b36d57c4adf01",
+        "progressivequests:default/ftb/5927ac0cb52fd53b",
+        "progressivequests:default/ftb/528e42fa0577cf50",
+        "progressivequests:default/ftb/5b830f3b2a03fb06",
+        "progressivequests:default/ftb/4286fd25bfe02fa7",
+        "progressivequests:default/ftb/3c6398f538606019",
+        "progressivequests:default/ftb/16610087fde4bcd4",
+        "progressivequests:default/ftb/57318620728f36d1",
+        "progressivequests:default/ftb/1336281dda3c0287",
+        "progressivequests:default/ftb/08af43d20a9004b4",
+        "progressivequests:default/ftb/74dcae14580cefa6",
+        "progressivequests:default/ftb/276537b5ea719d7e",
+        "progressivequests:default/ftb/60fb8ed57d86623c",
+        "progressivequests:default/ftb/2ceca7731a711b97",
+        "progressivequests:default/ftb/0ca042487ca4a55a",
+        "progressivequests:default/ftb/53a5899428c714a9",
+        "progressivequests:default/ftb/5680fb514aa8d074",
+        "progressivequests:default/ftb/310cd92734b7d376",
+        "progressivequests:default/ftb/6ea6c324e503205f",
+        "progressivequests:default/ftb/2cb806ccffddf8f9",
+        "progressivequests:default/ftb/4299bc866ef90a70",
+        "progressivequests:default/ftb/39ec62d1aba71fdb",
+        "progressivequests:default/ftb/500ce717d934ac4a",
+        "progressivequests:default/ftb/1254a55ffefbf836",
+        "progressivequests:default/ftb/1f65e9b4cd136983",
+        "progressivequests:default/ftb/2c6a0fdc7cf9f77f",
+        "progressivequests:default/ftb/38d8597189fafd40",
+        "progressivequests:default/ftb/0f2248dfe3952ff9",
+        "progressivequests:default/ftb/48393ae08fffa051",
+        "progressivequests:default/ftb/48e1e3d319f40df8",
+        "progressivequests:default/ftb/46164f36cc8a2474",
+        "progressivequests:default/ftb/416cccf8bb29a18f",
+        "progressivequests:default/ftb/3cf57ec5a2e9ac62",
+        "progressivequests:default/ftb/37d03f3902548965",
+        "progressivequests:default/ftb/7447327a14491e94",
+        "progressivequests:default/ftb/6c4097b39eddb238",
+        "progressivequests:default/ftb/0781042a777ba1fc",
+        "progressivequests:default/ftb/473078f9226bc19e",
+        "progressivequests:default/ftb/15801a91844d2e07",
+        "progressivequests:default/ftb/7afd7a34b0e0ff14",
+        "progressivequests:default/ftb/125d034825bfcdfe",
+        "progressivequests:default/ftb/0a7219da9c1b0411",
+        "progressivequests:default/ftb/00e35a36affba520",
+        "progressivequests:default/ftb/035e8cda9aa6e34c",
+        "progressivequests:default/ftb/70a9aa9b39919c64",
+        "progressivequests:default/ftb/5f9ea95ade3ea153",
+        "progressivequests:default/ftb/3490d119cc7580d8",
+        "progressivequests:default/ftb/5fbc22cd8bf13683",
+        "progressivequests:default/ftb/68a292232a12093f",
+        "progressivequests:default/ftb/47427205176f8269",
+        "progressivequests:default/ftb/42cecd938d525062",
+        "progressivequests:default/ftb/5861f767826a5afb",
+        "progressivequests:default/ftb/62d61ea34c11f014",
+        "progressivequests:default/ftb/27ac81c3a3f8c430",
+        "progressivequests:default/ftb/042e437d7bb320f9",
+        "progressivequests:default/ftb/1b3dc2aed93a6c30"
+      ],
+      "id": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "parent": "progressivequests:default/ftb/6b2535b944010482",
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/chapter/5144c52fe7ceaff7/title"
+        }
+      },
+      "settings": {
+        "hide_details_until_startable": {
+          "value": true
+        },
+        "hide_until_deps_complete": {
+          "value": true
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": ""
+      },
+      "type": "progressivequests:chapter"
+    },
+    {
+      "id": "progressivequests:default/ftb/0b169b5f8823db57",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/0b169b5f8823db57/quest_desc"
+        },
+        "shape": "hexagon",
+        "size": 48,
+        "subtitle": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/0b169b5f8823db57/quest_subtitle"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/0b169b5f8823db57/title"
+        },
+        "x": 518,
+        "y": -28
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/0"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/040b65d3f8ff0e8c"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/040b65d3f8ff0e8c",
+      "parent": "progressivequests:default/ftb/0b169b5f8823db57",
+      "properties": {
+        "provider": "progressivestages:stages",
+        "stage": "progressivestages:advancedsteampunk"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/0/tasks/0"
+      },
+      "type": "progressivequests:task/stage"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/0b169b5f8823db57"
+      ],
+      "id": "progressivequests:default/ftb/35273910a108ee57",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "diamond",
+        "x": 504,
+        "y": -98
+      },
+      "rewards": [
+        "progressivequests:default/ftb/47a41afff48d6e3a"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/1"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/76c519b8d4d8e712"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/47a41afff48d6e3a",
+      "parent": "progressivequests:default/ftb/35273910a108ee57",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/1/rewards/0"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/76c519b8d4d8e712",
+      "parent": "progressivequests:default/ftb/35273910a108ee57",
+      "properties": {
+        "count": "1",
+        "item": "create:brass_funnel"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/1/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/0b169b5f8823db57"
+      ],
+      "id": "progressivequests:default/ftb/462f7aac6cbbc240",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "diamond",
+        "x": 518,
+        "y": -84
+      },
+      "rewards": [
+        "progressivequests:default/ftb/48bf8809d1acfa43"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/2"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1a778b35690f0e85"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/48bf8809d1acfa43",
+      "parent": "progressivequests:default/ftb/462f7aac6cbbc240",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/2/rewards/0"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/1a778b35690f0e85",
+      "parent": "progressivequests:default/ftb/462f7aac6cbbc240",
+      "properties": {
+        "count": "1",
+        "item": "create:brass_tunnel"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/2/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/0b169b5f8823db57"
+      ],
+      "id": "progressivequests:default/ftb/6fdee077dd57eefe",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "diamond",
+        "x": 532,
+        "y": -98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/3"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1c316496360f24d9"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1c316496360f24d9",
+      "parent": "progressivequests:default/ftb/6fdee077dd57eefe",
+      "properties": {
+        "count": "1",
+        "item": "create:flywheel"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/3/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/6e9396dbe4663d41"
+      ],
+      "id": "progressivequests:default/ftb/4d80b9d87e896253",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "x": 616,
+        "y": -56
+      },
+      "rewards": [
+        "progressivequests:default/ftb/287dd2b94febf648",
+        "progressivequests:default/ftb/043fa30c0fa22345"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/4"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/6d4ce94a3156a0bb"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/287dd2b94febf648",
+      "parent": "progressivequests:default/ftb/4d80b9d87e896253",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/4/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/043fa30c0fa22345",
+      "parent": "progressivequests:default/ftb/4d80b9d87e896253",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/4/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/6d4ce94a3156a0bb",
+      "parent": "progressivequests:default/ftb/4d80b9d87e896253",
+      "properties": {
+        "count": "1",
+        "item": "create:deployer"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/4/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/0b169b5f8823db57"
+      ],
+      "id": "progressivequests:default/ftb/6e9396dbe4663d41",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "x": 574,
+        "y": -28
+      },
+      "rewards": [
+        "progressivequests:default/ftb/159d7c9fe44d6d9c",
+        "progressivequests:default/ftb/5b384e86ebd301b0"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/5"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/784054934b723abb"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/159d7c9fe44d6d9c",
+      "parent": "progressivequests:default/ftb/6e9396dbe4663d41",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/5/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/5b384e86ebd301b0",
+      "parent": "progressivequests:default/ftb/6e9396dbe4663d41",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/5/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/784054934b723abb",
+      "parent": "progressivequests:default/ftb/6e9396dbe4663d41",
+      "properties": {
+        "count": "1",
+        "item": "create:brass_hand"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/5/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/0b169b5f8823db57"
+      ],
+      "id": "progressivequests:default/ftb/457289fd0cdbcb23",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "x": 462,
+        "y": -42
+      },
+      "rewards": [
+        "progressivequests:default/ftb/613903ff9c7f9a50",
+        "progressivequests:default/ftb/310ee0e20386e019"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/6"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2b3b86370d5a7951"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/613903ff9c7f9a50",
+      "parent": "progressivequests:default/ftb/457289fd0cdbcb23",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/6/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/310ee0e20386e019",
+      "parent": "progressivequests:default/ftb/457289fd0cdbcb23",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/6/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2b3b86370d5a7951",
+      "parent": "progressivequests:default/ftb/457289fd0cdbcb23",
+      "properties": {
+        "count": "1",
+        "item": "create:precision_mechanism"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/6/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/0b169b5f8823db57"
+      ],
+      "id": "progressivequests:default/ftb/26873252c3d6c2bf",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "hexagon",
+        "size": 48,
+        "x": 532,
+        "y": 56
+      },
+      "rewards": [
+        "progressivequests:default/ftb/22a1c1d63917de86",
+        "progressivequests:default/ftb/082bffb97eef5eff"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/7"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4d955cd34e4bd0aa"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/22a1c1d63917de86",
+      "parent": "progressivequests:default/ftb/26873252c3d6c2bf",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/7/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/082bffb97eef5eff",
+      "parent": "progressivequests:default/ftb/26873252c3d6c2bf",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/7/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/4d955cd34e4bd0aa",
+      "parent": "progressivequests:default/ftb/26873252c3d6c2bf",
+      "properties": {
+        "count": "1",
+        "item": "create:brass_casing"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/7/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/457289fd0cdbcb23"
+      ],
+      "id": "progressivequests:default/ftb/7f1d6a036dc39ebe",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/7f1d6a036dc39ebe/quest_desc"
+        },
+        "shape": "rounded",
+        "x": 434,
+        "y": -70
+      },
+      "rewards": [
+        "progressivequests:default/ftb/26f3b45258589301",
+        "progressivequests:default/ftb/10a6d0dad96c1407"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/8"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/03b7890117af7c8d"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/26f3b45258589301",
+      "parent": "progressivequests:default/ftb/7f1d6a036dc39ebe",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/8/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/10a6d0dad96c1407",
+      "parent": "progressivequests:default/ftb/7f1d6a036dc39ebe",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/8/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/03b7890117af7c8d",
+      "parent": "progressivequests:default/ftb/7f1d6a036dc39ebe",
+      "properties": {
+        "advancement": "create:speed_controller",
+        "criterion": ""
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/8/tasks/0"
+      },
+      "type": "progressivequests:task/advancement"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/457289fd0cdbcb23"
+      ],
+      "id": "progressivequests:default/ftb/5c734f0542d46fa7",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/5c734f0542d46fa7/quest_desc"
+        },
+        "shape": "rounded",
+        "x": 420,
+        "y": -42
+      },
+      "rewards": [
+        "progressivequests:default/ftb/1c10104c5c17b7da",
+        "progressivequests:default/ftb/263f3f23a08977d7"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/9"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3cc563c830c86a5b"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1c10104c5c17b7da",
+      "parent": "progressivequests:default/ftb/5c734f0542d46fa7",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/9/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/263f3f23a08977d7",
+      "parent": "progressivequests:default/ftb/5c734f0542d46fa7",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/9/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/3cc563c830c86a5b",
+      "parent": "progressivequests:default/ftb/5c734f0542d46fa7",
+      "properties": {
+        "advancement": "create:mechanical_arm",
+        "criterion": ""
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/9/tasks/0"
+      },
+      "type": "progressivequests:task/advancement"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/26873252c3d6c2bf"
+      ],
+      "id": "progressivequests:default/ftb/1a0050d0a29fe52f",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/1a0050d0a29fe52f/quest_desc"
+        },
+        "shape": "rounded",
+        "x": 490,
+        "y": 42
+      },
+      "rewards": [
+        "progressivequests:default/ftb/00b2d957a63ae2de",
+        "progressivequests:default/ftb/6b1a37fa7de7d715"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/10"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/108bbb93786cdb8c"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/00b2d957a63ae2de",
+      "parent": "progressivequests:default/ftb/1a0050d0a29fe52f",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/10/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/6b1a37fa7de7d715",
+      "parent": "progressivequests:default/ftb/1a0050d0a29fe52f",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/10/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/108bbb93786cdb8c",
+      "parent": "progressivequests:default/ftb/1a0050d0a29fe52f",
+      "properties": {
+        "advancement": "create:mechanical_crafter",
+        "criterion": ""
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/10/tasks/0"
+      },
+      "type": "progressivequests:task/advancement"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/1a0050d0a29fe52f"
+      ],
+      "id": "progressivequests:default/ftb/61f42461fd8a9b70",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/61f42461fd8a9b70/quest_desc"
+        },
+        "x": 476,
+        "y": 0
+      },
+      "rewards": [
+        "progressivequests:default/ftb/63072fb390229069"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/11"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4c4c18df0b80953a"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/63072fb390229069",
+      "parent": "progressivequests:default/ftb/61f42461fd8a9b70",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/11/rewards/0"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/4c4c18df0b80953a",
+      "parent": "progressivequests:default/ftb/61f42461fd8a9b70",
+      "properties": {
+        "advancement": "create:crushing_wheel",
+        "criterion": ""
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/11/tasks/0"
+      },
+      "type": "progressivequests:task/advancement"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/61f42461fd8a9b70"
+      ],
+      "id": "progressivequests:default/ftb/0824a2ed5bfa7b2c",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "diamond",
+        "x": 448,
+        "y": 0
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/12"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/43cdb4e7ecd684bb"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/43cdb4e7ecd684bb",
+      "parent": "progressivequests:default/ftb/0824a2ed5bfa7b2c",
+      "properties": {
+        "count": "1",
+        "item": "minecraft:obsidian"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/12/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/26873252c3d6c2bf"
+      ],
+      "id": "progressivequests:default/ftb/1990f5cd7aeb4013",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "x": 504,
+        "y": 112
+      },
+      "rewards": [
+        "progressivequests:default/ftb/706633d2cda5e0b9",
+        "progressivequests:default/ftb/08b2a15b905445c6"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/13"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0781145f3e3c4302"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/706633d2cda5e0b9",
+      "parent": "progressivequests:default/ftb/1990f5cd7aeb4013",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/13/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/08b2a15b905445c6",
+      "parent": "progressivequests:default/ftb/1990f5cd7aeb4013",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/13/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/0781145f3e3c4302",
+      "parent": "progressivequests:default/ftb/1990f5cd7aeb4013",
+      "properties": {
+        "count": "1",
+        "item": "create:sequenced_gearshift"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/13/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/26873252c3d6c2bf"
+      ],
+      "id": "progressivequests:default/ftb/6d8764766e569d08",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "x": 462,
+        "y": 98
+      },
+      "rewards": [
+        "progressivequests:default/ftb/4219b98b4f518152",
+        "progressivequests:default/ftb/31a61ba45d3a1939"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/14"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/5e973e87f2adf4af"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4219b98b4f518152",
+      "parent": "progressivequests:default/ftb/6d8764766e569d08",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/14/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/31a61ba45d3a1939",
+      "parent": "progressivequests:default/ftb/6d8764766e569d08",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/14/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/5e973e87f2adf4af",
+      "parent": "progressivequests:default/ftb/6d8764766e569d08",
+      "properties": {
+        "count": "1",
+        "item": "create:stockpile_switch"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/14/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/26873252c3d6c2bf"
+      ],
+      "id": "progressivequests:default/ftb/4e6e8499d1f85ac1",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "x": 560,
+        "y": 112
+      },
+      "rewards": [
+        "progressivequests:default/ftb/381cb30b4862c11c",
+        "progressivequests:default/ftb/7c300a3cfb8810bd"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/15"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/6ceda46da8b26deb"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/381cb30b4862c11c",
+      "parent": "progressivequests:default/ftb/4e6e8499d1f85ac1",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/15/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/7c300a3cfb8810bd",
+      "parent": "progressivequests:default/ftb/4e6e8499d1f85ac1",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/15/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/6ceda46da8b26deb",
+      "parent": "progressivequests:default/ftb/4e6e8499d1f85ac1",
+      "properties": {
+        "count": "1",
+        "item": "create:content_observer"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/15/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/26873252c3d6c2bf"
+      ],
+      "id": "progressivequests:default/ftb/59eca0b5a812d4f4",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/59eca0b5a812d4f4/quest_desc"
+        },
+        "x": 588,
+        "y": 126
+      },
+      "rewards": [
+        "progressivequests:default/ftb/2209f407d1d8f86b",
+        "progressivequests:default/ftb/29e09c1647c2fb04"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/16"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/5cee163fb95208a9"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2209f407d1d8f86b",
+      "parent": "progressivequests:default/ftb/59eca0b5a812d4f4",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/16/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/29e09c1647c2fb04",
+      "parent": "progressivequests:default/ftb/59eca0b5a812d4f4",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/16/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/5cee163fb95208a9",
+      "parent": "progressivequests:default/ftb/59eca0b5a812d4f4",
+      "properties": {
+        "advancement": "create:clockwork_bearing",
+        "criterion": ""
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/16/tasks/0"
+      },
+      "type": "progressivequests:task/advancement"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/26873252c3d6c2bf"
+      ],
+      "id": "progressivequests:default/ftb/15a32972aa9aa7a2",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "x": 602,
+        "y": 98
+      },
+      "rewards": [
+        "progressivequests:default/ftb/669b630bcbe15247",
+        "progressivequests:default/ftb/2bbc693287815c15"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/17"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2687167c6796e952"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/669b630bcbe15247",
+      "parent": "progressivequests:default/ftb/15a32972aa9aa7a2",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/17/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/2bbc693287815c15",
+      "parent": "progressivequests:default/ftb/15a32972aa9aa7a2",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/17/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2687167c6796e952",
+      "parent": "progressivequests:default/ftb/15a32972aa9aa7a2",
+      "properties": {
+        "count": "1",
+        "item": "create:smart_chute"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/17/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/26873252c3d6c2bf"
+      ],
+      "id": "progressivequests:default/ftb/05adb404c51911f0",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "x": 476,
+        "y": 126
+      },
+      "rewards": [
+        "progressivequests:default/ftb/2859f22a5c4447e7",
+        "progressivequests:default/ftb/4982aa463d25124e"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/18"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/5a5a9cbfac5b0f05"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2859f22a5c4447e7",
+      "parent": "progressivequests:default/ftb/05adb404c51911f0",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/18/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/4982aa463d25124e",
+      "parent": "progressivequests:default/ftb/05adb404c51911f0",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/18/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/5a5a9cbfac5b0f05",
+      "parent": "progressivequests:default/ftb/05adb404c51911f0",
+      "properties": {
+        "count": "1",
+        "item": "create:elevator_pulley"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/18/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/26873252c3d6c2bf"
+      ],
+      "id": "progressivequests:default/ftb/214651a115568e69",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "hexagon",
+        "x": 532,
+        "y": 140
+      },
+      "rewards": [
+        "progressivequests:default/ftb/5e578ce89e791f0c",
+        "progressivequests:default/ftb/4d1f69636a5503bb"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/19"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/5138b47cd16a207a"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/5e578ce89e791f0c",
+      "parent": "progressivequests:default/ftb/214651a115568e69",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/19/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/4d1f69636a5503bb",
+      "parent": "progressivequests:default/ftb/214651a115568e69",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/19/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/5138b47cd16a207a",
+      "parent": "progressivequests:default/ftb/214651a115568e69",
+      "properties": {
+        "count": "1",
+        "item": "create:railway_casing"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/19/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/1a0050d0a29fe52f"
+      ],
+      "id": "progressivequests:default/ftb/7c483a82b1eb504e",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "diamond",
+        "x": 434,
+        "y": 56
+      },
+      "rewards": [
+        "progressivequests:default/ftb/3c056f83acfdb6d2"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/20"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0ac6f68f9c36c727"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3c056f83acfdb6d2",
+      "parent": "progressivequests:default/ftb/7c483a82b1eb504e",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/20/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/0ac6f68f9c36c727",
+      "parent": "progressivequests:default/ftb/7c483a82b1eb504e",
+      "properties": {
+        "count": "1",
+        "item": "create:potato_cannon"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/20/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/1a0050d0a29fe52f"
+      ],
+      "id": "progressivequests:default/ftb/3ecce307af2f3e97",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "diamond",
+        "x": 448,
+        "y": 42
+      },
+      "rewards": [
+        "progressivequests:default/ftb/0b1859874d64be27"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/21"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/52d25696ad164939"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/0b1859874d64be27",
+      "parent": "progressivequests:default/ftb/3ecce307af2f3e97",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/21/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/52d25696ad164939",
+      "parent": "progressivequests:default/ftb/3ecce307af2f3e97",
+      "properties": {
+        "count": "1",
+        "item": "create:extendo_grip"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/21/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/1a0050d0a29fe52f"
+      ],
+      "id": "progressivequests:default/ftb/4834845c10a2f3e0",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "diamond",
+        "x": 434,
+        "y": 28
+      },
+      "rewards": [
+        "progressivequests:default/ftb/7401870b1016f8d2"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/22"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3fcc458f48e1c739"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/7401870b1016f8d2",
+      "parent": "progressivequests:default/ftb/4834845c10a2f3e0",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/22/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/3fcc458f48e1c739",
+      "parent": "progressivequests:default/ftb/4834845c10a2f3e0",
+      "properties": {
+        "count": "1",
+        "item": "create:wand_of_symmetry"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/22/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/05adb404c51911f0"
+      ],
+      "id": "progressivequests:default/ftb/681579ad7f5ac37c",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "diamond",
+        "x": 448,
+        "y": 140
+      },
+      "rewards": [
+        "progressivequests:default/ftb/277a759afde6eb08"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/23"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/6f050ba30bad92f9"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/277a759afde6eb08",
+      "parent": "progressivequests:default/ftb/681579ad7f5ac37c",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/23/rewards/0"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/6f050ba30bad92f9",
+      "parent": "progressivequests:default/ftb/681579ad7f5ac37c",
+      "properties": {
+        "count": "1",
+        "item": "create:contraption_controls"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/23/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/05adb404c51911f0"
+      ],
+      "id": "progressivequests:default/ftb/1f02001a18d7ec0f",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "diamond",
+        "x": 462,
+        "y": 154
+      },
+      "rewards": [
+        "progressivequests:default/ftb/420296eebcd0f4d4"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/24"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4c77a086aee68e26"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/420296eebcd0f4d4",
+      "parent": "progressivequests:default/ftb/1f02001a18d7ec0f",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/24/rewards/0"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/4c77a086aee68e26",
+      "parent": "progressivequests:default/ftb/1f02001a18d7ec0f",
+      "properties": {
+        "count": "1",
+        "item": "create:redstone_contact"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/24/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/214651a115568e69"
+      ],
+      "id": "progressivequests:default/ftb/719b9fc84f2236eb",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "rounded",
+        "x": 504,
+        "y": 168
+      },
+      "rewards": [
+        "progressivequests:default/ftb/1a3b0ab3a0749e4b"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/25"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/6fbfbcca953edef4"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1a3b0ab3a0749e4b",
+      "parent": "progressivequests:default/ftb/719b9fc84f2236eb",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/25/rewards/0"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/6fbfbcca953edef4",
+      "parent": "progressivequests:default/ftb/719b9fc84f2236eb",
+      "properties": {
+        "count": "1",
+        "item": "create:track"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/25/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/71a14291ab15d7c0"
+      ],
+      "id": "progressivequests:default/ftb/6d9ca72cfd747468",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/6d9ca72cfd747468/quest_desc"
+        },
+        "shape": "diamond",
+        "x": 518,
+        "y": 224
+      },
+      "rewards": [
+        "progressivequests:default/ftb/2283948870e4a98b"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/26"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/255e4337caa0297b"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2283948870e4a98b",
+      "parent": "progressivequests:default/ftb/6d9ca72cfd747468",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/26/rewards/0"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/255e4337caa0297b",
+      "parent": "progressivequests:default/ftb/6d9ca72cfd747468",
+      "properties": {
+        "advancement": "create:conductor",
+        "criterion": ""
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/26/tasks/0"
+      },
+      "type": "progressivequests:task/advancement"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/214651a115568e69"
+      ],
+      "id": "progressivequests:default/ftb/71a14291ab15d7c0",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "rounded",
+        "x": 532,
+        "y": 182
+      },
+      "rewards": [
+        "progressivequests:default/ftb/7c156bb475a32484"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/27"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2246e55cf93548a0",
+        "progressivequests:default/ftb/3b905b1f333b026e"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/7c156bb475a32484",
+      "parent": "progressivequests:default/ftb/71a14291ab15d7c0",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/27/rewards/0"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2246e55cf93548a0",
+      "parent": "progressivequests:default/ftb/71a14291ab15d7c0",
+      "properties": {
+        "count": "1",
+        "item": "create:track_station"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/27/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/3b905b1f333b026e",
+      "parent": "progressivequests:default/ftb/71a14291ab15d7c0",
+      "properties": {
+        "advancement": "create:train",
+        "criterion": ""
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/27/tasks/1"
+      },
+      "type": "progressivequests:task/advancement"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/71a14291ab15d7c0"
+      ],
+      "id": "progressivequests:default/ftb/00e5292632d5ed21",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "diamond",
+        "x": 532,
+        "y": 238
+      },
+      "rewards": [
+        "progressivequests:default/ftb/7c15a9dff18150d5"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/28"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/01f94b14ab645e77"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/7c15a9dff18150d5",
+      "parent": "progressivequests:default/ftb/00e5292632d5ed21",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/28/rewards/0"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/01f94b14ab645e77",
+      "parent": "progressivequests:default/ftb/00e5292632d5ed21",
+      "properties": {
+        "count": "1",
+        "item": "create:track_signal"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/28/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/71a14291ab15d7c0"
+      ],
+      "id": "progressivequests:default/ftb/2da9205bd2b692e0",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "diamond",
+        "x": 546,
+        "y": 224
+      },
+      "rewards": [
+        "progressivequests:default/ftb/02960553aeff11e9"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/29"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2fcf219b20425037"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/02960553aeff11e9",
+      "parent": "progressivequests:default/ftb/2da9205bd2b692e0",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/29/rewards/0"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2fcf219b20425037",
+      "parent": "progressivequests:default/ftb/2da9205bd2b692e0",
+      "properties": {
+        "count": "1",
+        "item": "create:track_observer"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/29/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/214651a115568e69"
+      ],
+      "id": "progressivequests:default/ftb/2cf528121a6b8b9d",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "rounded",
+        "x": 560,
+        "y": 168
+      },
+      "rewards": [
+        "progressivequests:default/ftb/08bbf5ef259dbff7"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/30"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/72f2b35f7bf3e580"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/08bbf5ef259dbff7",
+      "parent": "progressivequests:default/ftb/2cf528121a6b8b9d",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/30/rewards/0"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/72f2b35f7bf3e580",
+      "parent": "progressivequests:default/ftb/2cf528121a6b8b9d",
+      "properties": {
+        "count": "1",
+        "item": "create:controls"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/30/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/4d80b9d87e896253"
+      ],
+      "id": "progressivequests:default/ftb/45aab4c0442289fd",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "hexagon",
+        "size": 48,
+        "subtitle": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/45aab4c0442289fd/quest_subtitle"
+        },
+        "x": 658,
+        "y": -98
+      },
+      "rewards": [
+        "progressivequests:default/ftb/60614c80ac0baf2e"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/31"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/274651697ebb06d0"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/60614c80ac0baf2e",
+      "parent": "progressivequests:default/ftb/45aab4c0442289fd",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/31/rewards/0"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/274651697ebb06d0",
+      "parent": "progressivequests:default/ftb/45aab4c0442289fd",
+      "properties": {
+        "count": "1",
+        "item": "create_sa:steam_engine"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/31/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/45aab4c0442289fd"
+      ],
+      "id": "progressivequests:default/ftb/1b8112b8012f3bfd",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "rounded",
+        "x": 672,
+        "y": -28
+      },
+      "rewards": [
+        "progressivequests:default/ftb/31227d74d97284e1",
+        "progressivequests:default/ftb/1877ab5aa8f132dc"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/32"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3898111359460fd9",
+        "progressivequests:default/ftb/637e734c6b34c6d0"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/31227d74d97284e1",
+      "parent": "progressivequests:default/ftb/1b8112b8012f3bfd",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/32/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/1877ab5aa8f132dc",
+      "parent": "progressivequests:default/ftb/1b8112b8012f3bfd",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/32/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/3898111359460fd9",
+      "parent": "progressivequests:default/ftb/1b8112b8012f3bfd",
+      "properties": {
+        "count": "1",
+        "item": "create_sa:drone_controller"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/32/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/637e734c6b34c6d0",
+      "parent": "progressivequests:default/ftb/1b8112b8012f3bfd",
+      "properties": {
+        "count": "1",
+        "item": "create_sa:brass_drone_item"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/32/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/45aab4c0442289fd"
+      ],
+      "id": "progressivequests:default/ftb/36a3310c5c01edbe",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "rounded",
+        "x": 658,
+        "y": -154
+      },
+      "rewards": [
+        "progressivequests:default/ftb/1582141576d79093",
+        "progressivequests:default/ftb/29389ead6e461ead"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/33"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2a1b02f07cc1b4e6",
+        "progressivequests:default/ftb/71ada04491e19784"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1582141576d79093",
+      "parent": "progressivequests:default/ftb/36a3310c5c01edbe",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/33/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/29389ead6e461ead",
+      "parent": "progressivequests:default/ftb/36a3310c5c01edbe",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/33/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2a1b02f07cc1b4e6",
+      "parent": "progressivequests:default/ftb/36a3310c5c01edbe",
+      "properties": {
+        "count": "1",
+        "item": "create_sa:small_filling_tank"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/33/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/71ada04491e19784",
+      "parent": "progressivequests:default/ftb/36a3310c5c01edbe",
+      "properties": {
+        "count": "1",
+        "item": "create_sa:small_fueling_tank"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/33/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/36a3310c5c01edbe"
+      ],
+      "id": "progressivequests:default/ftb/69d651e0f077b70c",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "x": 630,
+        "y": -196
+      },
+      "rewards": [
+        "progressivequests:default/ftb/4a901d27039a7ee4",
+        "progressivequests:default/ftb/26eecaa953d5e871"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/34"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/140492a198dd0408"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4a901d27039a7ee4",
+      "parent": "progressivequests:default/ftb/69d651e0f077b70c",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/34/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/26eecaa953d5e871",
+      "parent": "progressivequests:default/ftb/69d651e0f077b70c",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/34/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/140492a198dd0408",
+      "parent": "progressivequests:default/ftb/69d651e0f077b70c",
+      "properties": {
+        "count": "1",
+        "item": "create_sa:brass_jetpack_chestplate"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/34/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/36a3310c5c01edbe"
+      ],
+      "id": "progressivequests:default/ftb/399ae24aa8132545",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "x": 686,
+        "y": -196
+      },
+      "rewards": [
+        "progressivequests:default/ftb/71243b48c6a7075d",
+        "progressivequests:default/ftb/24ac7690cc901d15"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/35"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/714a7f8a64bed890"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/71243b48c6a7075d",
+      "parent": "progressivequests:default/ftb/399ae24aa8132545",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/35/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/24ac7690cc901d15",
+      "parent": "progressivequests:default/ftb/399ae24aa8132545",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/35/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/714a7f8a64bed890",
+      "parent": "progressivequests:default/ftb/399ae24aa8132545",
+      "properties": {
+        "count": "1",
+        "item": "create_sa:brass_exoskeleton_chestplate"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/35/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/45aab4c0442289fd"
+      ],
+      "id": "progressivequests:default/ftb/07d790e1afb369ab",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "hexagon",
+        "x": 602,
+        "y": -140
+      },
+      "rewards": [
+        "progressivequests:default/ftb/4a14ca870a168a43",
+        "progressivequests:default/ftb/0c4c267e3cc7e1ce"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/36"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/10031547e2adb4a4"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4a14ca870a168a43",
+      "parent": "progressivequests:default/ftb/07d790e1afb369ab",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/36/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/0c4c267e3cc7e1ce",
+      "parent": "progressivequests:default/ftb/07d790e1afb369ab",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/36/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/10031547e2adb4a4",
+      "parent": "progressivequests:default/ftb/07d790e1afb369ab",
+      "properties": {
+        "count": "1",
+        "item": "create_sa:portable_drill"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/36/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/45aab4c0442289fd"
+      ],
+      "id": "progressivequests:default/ftb/0838caaf08205cd2",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "rounded",
+        "x": 714,
+        "y": -126
+      },
+      "rewards": [
+        "progressivequests:default/ftb/750c0d58d2e15b99",
+        "progressivequests:default/ftb/6bebd5cd60fbeb5b"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/37"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/148c39270e56fe04"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/750c0d58d2e15b99",
+      "parent": "progressivequests:default/ftb/0838caaf08205cd2",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/37/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/6bebd5cd60fbeb5b",
+      "parent": "progressivequests:default/ftb/0838caaf08205cd2",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/37/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/148c39270e56fe04",
+      "parent": "progressivequests:default/ftb/0838caaf08205cd2",
+      "properties": {
+        "count": "1",
+        "item": "create_sa:heat_engine"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/37/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/0838caaf08205cd2"
+      ],
+      "id": "progressivequests:default/ftb/24277c533c149a03",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "diamond",
+        "x": 756,
+        "y": -126
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/38"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/427ba79aecbefac7"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/427ba79aecbefac7",
+      "parent": "progressivequests:default/ftb/24277c533c149a03",
+      "properties": {
+        "count": "1",
+        "item": "create_sa:grapplin_whisk"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/38/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/45aab4c0442289fd"
+      ],
+      "id": "progressivequests:default/ftb/712a726894682395",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "rounded",
+        "x": 714,
+        "y": -70
+      },
+      "rewards": [
+        "progressivequests:default/ftb/761a0b5546d38b1c",
+        "progressivequests:default/ftb/0c45a27dca2d2398"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/39"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/34e8ce295c2b9ab9"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/761a0b5546d38b1c",
+      "parent": "progressivequests:default/ftb/712a726894682395",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/39/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/0c45a27dca2d2398",
+      "parent": "progressivequests:default/ftb/712a726894682395",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/39/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/34e8ce295c2b9ab9",
+      "parent": "progressivequests:default/ftb/712a726894682395",
+      "properties": {
+        "count": "1",
+        "item": "create_sa:hydraulic_engine"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/39/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/712a726894682395"
+      ],
+      "id": "progressivequests:default/ftb/42c346eca1717560",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "diamond",
+        "x": 756,
+        "y": -70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/40"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3f156adadeb8741a"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3f156adadeb8741a",
+      "parent": "progressivequests:default/ftb/42c346eca1717560",
+      "properties": {
+        "count": "1",
+        "item": "create_sa:block_picker"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/40/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/5927ac0cb52fd53b"
+      ],
+      "id": "progressivequests:default/ftb/066b36d57c4adf01",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "hexagon",
+        "x": 700,
+        "y": 224
+      },
+      "rewards": [
+        "progressivequests:default/ftb/36925dd462c995b7",
+        "progressivequests:default/ftb/6179d4a6217633a7"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/41"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/081ae322bf8308ef",
+        "progressivequests:default/ftb/440354430764895b",
+        "progressivequests:default/ftb/587c92f7004389bb",
+        "progressivequests:default/ftb/02f93bc4cd7be528",
+        "progressivequests:default/ftb/1ab9010766b64a19",
+        "progressivequests:default/ftb/12aabc466c2ca0a2"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/36925dd462c995b7",
+      "parent": "progressivequests:default/ftb/066b36d57c4adf01",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/41/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/6179d4a6217633a7",
+      "parent": "progressivequests:default/ftb/066b36d57c4adf01",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/41/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/081ae322bf8308ef",
+      "parent": "progressivequests:default/ftb/066b36d57c4adf01",
+      "properties": {
+        "count": "1",
+        "item": "createaddition:capacitor"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/41/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/440354430764895b",
+      "parent": "progressivequests:default/ftb/066b36d57c4adf01",
+      "properties": {
+        "count": "3",
+        "item": "createaddition:copper_spool"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/41/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/587c92f7004389bb",
+      "parent": "progressivequests:default/ftb/066b36d57c4adf01",
+      "properties": {
+        "count": "6",
+        "item": "create:iron_sheet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/41/tasks/2"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/02f93bc4cd7be528",
+      "parent": "progressivequests:default/ftb/066b36d57c4adf01",
+      "properties": {
+        "count": "1",
+        "item": "immersiveengineering:stick_iron"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/41/tasks/3"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/1ab9010766b64a19",
+      "parent": "progressivequests:default/ftb/066b36d57c4adf01",
+      "properties": {
+        "count": "1",
+        "item": "create:andesite_alloy"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/41/tasks/4"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/12aabc466c2ca0a2",
+      "parent": "progressivequests:default/ftb/066b36d57c4adf01",
+      "properties": {
+        "count": "1",
+        "item": "createaddition:alternator"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/41/tasks/5"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/1336281dda3c0287"
+      ],
+      "id": "progressivequests:default/ftb/5927ac0cb52fd53b",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "description": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/5927ac0cb52fd53b/quest_desc"
+        },
+        "shape": "hexagon",
+        "size": 48,
+        "subtitle": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/5927ac0cb52fd53b/quest_subtitle"
+        },
+        "x": 700,
+        "y": 182
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/42"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/389f808cee859f51"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/389f808cee859f51",
+      "parent": "progressivequests:default/ftb/5927ac0cb52fd53b",
+      "properties": {
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/389f808cee859f51/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/42/tasks/0"
+      },
+      "type": "progressivequests:task/manual"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/5927ac0cb52fd53b"
+      ],
+      "id": "progressivequests:default/ftb/528e42fa0577cf50",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "rounded",
+        "x": 630,
+        "y": 224
+      },
+      "rewards": [
+        "progressivequests:default/ftb/05e275917c749cef",
+        "progressivequests:default/ftb/482021fcd8ea4cf5"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/43"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/662f77d7deb106cb"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/05e275917c749cef",
+      "parent": "progressivequests:default/ftb/528e42fa0577cf50",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/43/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/482021fcd8ea4cf5",
+      "parent": "progressivequests:default/ftb/528e42fa0577cf50",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/43/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/662f77d7deb106cb",
+      "parent": "progressivequests:default/ftb/528e42fa0577cf50",
+      "properties": {
+        "count": "1",
+        "item": "createaddition:electric_motor"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/43/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/5927ac0cb52fd53b"
+      ],
+      "id": "progressivequests:default/ftb/5b830f3b2a03fb06",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "rounded",
+        "x": 672,
+        "y": 238
+      },
+      "rewards": [
+        "progressivequests:default/ftb/5f5815a686cc0b43",
+        "progressivequests:default/ftb/196252161fa62df1"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/44"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3c6dfe5785593669"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/5f5815a686cc0b43",
+      "parent": "progressivequests:default/ftb/5b830f3b2a03fb06",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/44/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/196252161fa62df1",
+      "parent": "progressivequests:default/ftb/5b830f3b2a03fb06",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/44/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/3c6dfe5785593669",
+      "parent": "progressivequests:default/ftb/5b830f3b2a03fb06",
+      "properties": {
+        "count": "1",
+        "item": "createaddition:tesla_coil"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/44/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/5927ac0cb52fd53b"
+      ],
+      "id": "progressivequests:default/ftb/4286fd25bfe02fa7",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "rounded",
+        "x": 728,
+        "y": 238
+      },
+      "rewards": [
+        "progressivequests:default/ftb/45aef063d0dc648a",
+        "progressivequests:default/ftb/0663be6dca0c6a5e"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/45"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/504d2f04c6c06860"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/45aef063d0dc648a",
+      "parent": "progressivequests:default/ftb/4286fd25bfe02fa7",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/45/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/0663be6dca0c6a5e",
+      "parent": "progressivequests:default/ftb/4286fd25bfe02fa7",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/45/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/504d2f04c6c06860",
+      "parent": "progressivequests:default/ftb/4286fd25bfe02fa7",
+      "properties": {
+        "count": "1",
+        "item": "createaddition:portable_energy_interface"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/45/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/5927ac0cb52fd53b"
+      ],
+      "id": "progressivequests:default/ftb/3c6398f538606019",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "rounded",
+        "x": 770,
+        "y": 224
+      },
+      "rewards": [
+        "progressivequests:default/ftb/4f9aa65f50f17591",
+        "progressivequests:default/ftb/4a42d9cf4a6c1c22"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/46"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/5dd3d8e6f103a940"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4f9aa65f50f17591",
+      "parent": "progressivequests:default/ftb/3c6398f538606019",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/46/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/4a42d9cf4a6c1c22",
+      "parent": "progressivequests:default/ftb/3c6398f538606019",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/46/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/5dd3d8e6f103a940",
+      "parent": "progressivequests:default/ftb/3c6398f538606019",
+      "properties": {
+        "count": "1",
+        "item": "createaddition:modular_accumulator"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/46/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/5927ac0cb52fd53b"
+      ],
+      "id": "progressivequests:default/ftb/16610087fde4bcd4",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "diamond",
+        "x": 686,
+        "y": 266
+      },
+      "rewards": [
+        "progressivequests:default/ftb/14f670447d95ee72",
+        "progressivequests:default/ftb/4784d04c15bb6c89"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/47"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/7d58351b0fe0610f",
+        "progressivequests:default/ftb/0cf9d46f455963de"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/14f670447d95ee72",
+      "parent": "progressivequests:default/ftb/16610087fde4bcd4",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/47/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/4784d04c15bb6c89",
+      "parent": "progressivequests:default/ftb/16610087fde4bcd4",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/47/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/7d58351b0fe0610f",
+      "parent": "progressivequests:default/ftb/16610087fde4bcd4",
+      "properties": {
+        "count": "1",
+        "item": "createaddition:connector"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/47/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/0cf9d46f455963de",
+      "parent": "progressivequests:default/ftb/16610087fde4bcd4",
+      "properties": {
+        "count": "1",
+        "item": "createaddition:large_connector"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/47/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/5927ac0cb52fd53b"
+      ],
+      "id": "progressivequests:default/ftb/57318620728f36d1",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "diamond",
+        "x": 714,
+        "y": 266
+      },
+      "rewards": [
+        "progressivequests:default/ftb/4c11d54e92040d28",
+        "progressivequests:default/ftb/6a628f4bbd6f5e7b"
+      ],
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/48"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2f62aa6490974a43",
+        "progressivequests:default/ftb/18cc153beb7ee127"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4c11d54e92040d28",
+      "parent": "progressivequests:default/ftb/57318620728f36d1",
+      "properties": {
+        "exclude_from_claim_all": true,
+        "table_id": "progressivequests:default/ftb/15fc6f6fd8c9a43f"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/48/rewards/0"
+      },
+      "type": "progressivequests:reward/random"
+    },
+    {
+      "id": "progressivequests:default/ftb/6a628f4bbd6f5e7b",
+      "parent": "progressivequests:default/ftb/57318620728f36d1",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:steampunk_token"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/48/rewards/1"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2f62aa6490974a43",
+      "parent": "progressivequests:default/ftb/57318620728f36d1",
+      "properties": {
+        "count": "1",
+        "item": "createaddition:copper_spool"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/48/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/18cc153beb7ee127",
+      "parent": "progressivequests:default/ftb/57318620728f36d1",
+      "properties": {
+        "count": "1",
+        "item": "createaddition:gold_spool"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/48/tasks/1"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/26873252c3d6c2bf"
+      ],
+      "id": "progressivequests:default/ftb/1336281dda3c0287",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "size": 48,
+        "subtitle": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/1336281dda3c0287/quest_subtitle"
+        },
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/quest/1336281dda3c0287/title"
+        },
+        "x": 630,
+        "y": 42
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/49"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4bce4635384b56b2",
+        "progressivequests:default/ftb/1524ec24acdd69d1",
+        "progressivequests:default/ftb/2c02f92c254902db",
+        "progressivequests:default/ftb/58505f61e6a2e538"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4bce4635384b56b2",
+      "parent": "progressivequests:default/ftb/1336281dda3c0287",
+      "properties": {
+        "count": "50",
+        "item": "over_stars_content:tuffanite"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/49/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/1524ec24acdd69d1",
+      "parent": "progressivequests:default/ftb/1336281dda3c0287",
+      "properties": {
+        "advancement": "create:arm_many_targets",
+        "criterion": ""
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/49/tasks/1"
+      },
+      "type": "progressivequests:task/advancement"
+    },
+    {
+      "id": "progressivequests:default/ftb/2c02f92c254902db",
+      "parent": "progressivequests:default/ftb/1336281dda3c0287",
+      "properties": {
+        "advancement": "create:mechanical_crafter",
+        "criterion": ""
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/49/tasks/2"
+      },
+      "type": "progressivequests:task/advancement"
+    },
+    {
+      "id": "progressivequests:default/ftb/58505f61e6a2e538",
+      "parent": "progressivequests:default/ftb/1336281dda3c0287",
+      "properties": {
+        "advancement": "create:train",
+        "criterion": ""
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/49/tasks/3"
+      },
+      "type": "progressivequests:task/advancement"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/1336281dda3c0287"
+      ],
+      "id": "progressivequests:default/ftb/08af43d20a9004b4",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "hexagon",
+        "size": 48,
+        "x": 812,
+        "y": 84
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/50"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3df89a930e6366cc"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3df89a930e6366cc",
+      "parent": "progressivequests:default/ftb/08af43d20a9004b4",
+      "properties": {
+        "title": {
+          "fallback": "",
+          "key": "progressivequests:legacy/task/3df89a930e6366cc/title"
+        }
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/50/tasks/0"
+      },
+      "type": "progressivequests:task/manual"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/08af43d20a9004b4"
+      ],
+      "id": "progressivequests:default/ftb/74dcae14580cefa6",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "rectangle",
+        "x": 784,
+        "y": 28
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/51"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2bf01ff73c4c6095"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2bf01ff73c4c6095",
+      "parent": "progressivequests:default/ftb/74dcae14580cefa6",
+      "properties": {
+        "count": "1",
+        "item": "simulated:swivel_bearing"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/51/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/08af43d20a9004b4"
+      ],
+      "id": "progressivequests:default/ftb/276537b5ea719d7e",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "rectangle",
+        "x": 812,
+        "y": 28
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/52"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0f24f0c696521fed"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/0f24f0c696521fed",
+      "parent": "progressivequests:default/ftb/276537b5ea719d7e",
+      "properties": {
+        "count": "1",
+        "item": "aeronautics:propeller_bearing"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/52/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/08af43d20a9004b4"
+      ],
+      "id": "progressivequests:default/ftb/60fb8ed57d86623c",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "rectangle",
+        "x": 840,
+        "y": 28
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/53"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/59a7232a65f1efe9"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/59a7232a65f1efe9",
+      "parent": "progressivequests:default/ftb/60fb8ed57d86623c",
+      "properties": {
+        "count": "1",
+        "item": "aeronautics:gyroscopic_propeller_bearing"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/53/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/08af43d20a9004b4"
+      ],
+      "id": "progressivequests:default/ftb/2ceca7731a711b97",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "rectangle",
+        "x": 770,
+        "y": 0
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/54"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2d92f7e9760fd882"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2d92f7e9760fd882",
+      "parent": "progressivequests:default/ftb/2ceca7731a711b97",
+      "properties": {
+        "count": "1",
+        "item": "aeronautics:smart_propeller"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/54/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/08af43d20a9004b4"
+      ],
+      "id": "progressivequests:default/ftb/0ca042487ca4a55a",
+      "parent": "progressivequests:default/ftb/5144c52fe7ceaff7",
+      "properties": {
+        "shape": "rectangle",
+        "x": 798,
+        "y": 0
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/advancedsteampunk.snbt",
+        "line": 0,
+        "pointer": "/quests/55"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1e14c94b9d1a885b"
+      ],
+      "type": "progressivequests:quest"
+    }
+  ],
+  "packId": "progressivequests:default",
+  "schemaVersion": 1
+}

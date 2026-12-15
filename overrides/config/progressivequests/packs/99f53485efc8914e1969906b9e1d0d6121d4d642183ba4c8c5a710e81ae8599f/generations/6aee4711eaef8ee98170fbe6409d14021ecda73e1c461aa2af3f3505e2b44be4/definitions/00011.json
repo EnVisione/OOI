@@ -1,0 +1,455 @@
+{
+  "schemaVersion": 1,
+  "packId": "progressivequests:default",
+  "objects": [
+    {
+      "id": "progressivequests:default/ooi/malkuth_contract_search",
+      "parent": "progressivequests:default/ftb/4730c723fb4a5373",
+      "type": "quest_token_api:contract_action",
+      "properties": {
+        "action": "search",
+        "profile": "quest_token_api:malkuth"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/malkuth_skill_points",
+      "parent": "progressivequests:default/ftb/536bc18d84ddefd0",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "currency",
+        "target_id": "ooi:skill_points",
+        "amount": "2"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/15a4c26278b92e2f_mage_xp",
+      "parent": "progressivequests:default/ftb/15a4c26278b92e2f",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/0fdb1fedd8184325_mage_xp",
+      "parent": "progressivequests:default/ftb/0fdb1fedd8184325",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/484b7a8f98701e58_mage_xp",
+      "parent": "progressivequests:default/ftb/484b7a8f98701e58",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/0a2c4f6a7924c865_mage_xp",
+      "parent": "progressivequests:default/ftb/0a2c4f6a7924c865",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/79614fb6cf84994f_mage_xp",
+      "parent": "progressivequests:default/ftb/79614fb6cf84994f",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/52009b98ea86af17_mage_xp",
+      "parent": "progressivequests:default/ftb/52009b98ea86af17",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/1984e2cc8b63dfa7_mage_xp",
+      "parent": "progressivequests:default/ftb/1984e2cc8b63dfa7",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/561ada08985b412b_mage_xp",
+      "parent": "progressivequests:default/ftb/561ada08985b412b",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/3bb6f44990b77c53_mage_xp",
+      "parent": "progressivequests:default/ftb/3bb6f44990b77c53",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/5ddf08c16c572dc2_mage_xp",
+      "parent": "progressivequests:default/ftb/5ddf08c16c572dc2",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/2914a1cc2d801f9e_mage_xp",
+      "parent": "progressivequests:default/ftb/2914a1cc2d801f9e",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/4be59a7405f4e192_mage_xp",
+      "parent": "progressivequests:default/ftb/4be59a7405f4e192",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/6a8071c1fa174407_mage_xp",
+      "parent": "progressivequests:default/ftb/6a8071c1fa174407",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/350ce460d9db1afd_mage_xp",
+      "parent": "progressivequests:default/ftb/350ce460d9db1afd",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/68c1fc81e7a1da1e_mage_xp",
+      "parent": "progressivequests:default/ftb/68c1fc81e7a1da1e",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/368d440174d4a1f0_mage_xp",
+      "parent": "progressivequests:default/ftb/368d440174d4a1f0",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/1ec73b3ccb4688f6_mage_xp",
+      "parent": "progressivequests:default/ftb/1ec73b3ccb4688f6",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/7c76a368404908a9_mage_xp",
+      "parent": "progressivequests:default/ftb/7c76a368404908a9",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/301e5fdebc632cfc_mage_xp",
+      "parent": "progressivequests:default/ftb/301e5fdebc632cfc",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/7922c626e6fcc703_mage_xp",
+      "parent": "progressivequests:default/ftb/7922c626e6fcc703",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/6f8f5063e27e6826_mage_xp",
+      "parent": "progressivequests:default/ftb/6f8f5063e27e6826",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/0d3ec3c9bf5afbed_mage_xp",
+      "parent": "progressivequests:default/ftb/0d3ec3c9bf5afbed",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/517e17e7781e8093_mage_xp",
+      "parent": "progressivequests:default/ftb/517e17e7781e8093",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/67741582b465fc47_mage_xp",
+      "parent": "progressivequests:default/ftb/67741582b465fc47",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/1b222adf91dcc233_mage_xp",
+      "parent": "progressivequests:default/ftb/1b222adf91dcc233",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/4dafff6babf507c8_mage_xp",
+      "parent": "progressivequests:default/ftb/4dafff6babf507c8",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/4432ee1c690bd5b5_mage_xp",
+      "parent": "progressivequests:default/ftb/4432ee1c690bd5b5",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/31424d4230e878e7_mage_xp",
+      "parent": "progressivequests:default/ftb/31424d4230e878e7",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/27958aa1e9a584ee_mage_xp",
+      "parent": "progressivequests:default/ftb/27958aa1e9a584ee",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/236fa7ec0896cb93_mage_xp",
+      "parent": "progressivequests:default/ftb/236fa7ec0896cb93",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/270d65e48339e285_mage_xp",
+      "parent": "progressivequests:default/ftb/270d65e48339e285",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/3569f30f2f1a5842_mage_xp",
+      "parent": "progressivequests:default/ftb/3569f30f2f1a5842",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/3ed168c418f0d64b_mage_xp",
+      "parent": "progressivequests:default/ftb/3ed168c418f0d64b",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/3c05892e5b40f78c_mage_xp",
+      "parent": "progressivequests:default/ftb/3c05892e5b40f78c",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/10ee554e530957e8_mage_xp",
+      "parent": "progressivequests:default/ftb/10ee554e530957e8",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/20cbaff8817ea5b9_mage_xp",
+      "parent": "progressivequests:default/ftb/20cbaff8817ea5b9",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/09c8091ef57daae2_mage_xp",
+      "parent": "progressivequests:default/ftb/09c8091ef57daae2",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/27a8d99c5f2832e7_mage_xp",
+      "parent": "progressivequests:default/ftb/27a8d99c5f2832e7",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/3320dc442f1441b9_mage_xp",
+      "parent": "progressivequests:default/ftb/3320dc442f1441b9",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/65316510d1efb262_mage_xp",
+      "parent": "progressivequests:default/ftb/65316510d1efb262",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/5ac09e5f7aaee365_mage_xp",
+      "parent": "progressivequests:default/ftb/5ac09e5f7aaee365",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/19bb056853020b9a_mage_xp",
+      "parent": "progressivequests:default/ftb/19bb056853020b9a",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/2e7ca83175ab5ce1_mage_xp",
+      "parent": "progressivequests:default/ftb/2e7ca83175ab5ce1",
+      "type": "progressiveskills:grant",
+      "properties": {
+        "grant_type": "skill_xp",
+        "target_id": "ooi:mage_arcana",
+        "amount": "120"
+      }
+    }
+  ]
+}

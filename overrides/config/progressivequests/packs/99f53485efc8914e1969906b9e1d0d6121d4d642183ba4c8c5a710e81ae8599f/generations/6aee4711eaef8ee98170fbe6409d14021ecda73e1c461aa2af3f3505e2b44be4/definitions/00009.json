@@ -1,0 +1,3310 @@
+{
+  "objects": [
+    {
+      "dependencies": [
+        "progressivequests:default/ftb/2077490e84a96604"
+      ],
+      "id": "progressivequests:default/ftb/6852e334df55e23f",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 168,
+        "y": 14
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/25"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/7c3b2fbeaffdc18b"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/7c3b2fbeaffdc18b",
+      "parent": "progressivequests:default/ftb/6852e334df55e23f",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/25/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:netherite_spell_book",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/4e1edab245c53c8f",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 336,
+        "y": -238
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/26"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3a98695a63d832ee"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3a98695a63d832ee",
+      "parent": "progressivequests:default/ftb/4e1edab245c53c8f",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:pyromancer_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/26/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/49977573bd33789d",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 336,
+        "y": -210
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/27"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1d27926f42f33232"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1d27926f42f33232",
+      "parent": "progressivequests:default/ftb/49977573bd33789d",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/27/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:pyromancer_chestplate",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/49988cd9d788c009",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 336,
+        "y": -182
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/28"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/07342a9ae148b44b"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/07342a9ae148b44b",
+      "parent": "progressivequests:default/ftb/49988cd9d788c009",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:pyromancer_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/28/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/6b139180c6733216",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 336,
+        "y": -154
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/29"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/695ae2b4795eeb27"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/695ae2b4795eeb27",
+      "parent": "progressivequests:default/ftb/6b139180c6733216",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:pyromancer_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/29/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/47e016a42c9ab051",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 364,
+        "y": -238
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/30"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0922e5c24a39744c"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/0922e5c24a39744c",
+      "parent": "progressivequests:default/ftb/47e016a42c9ab051",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:fire_ale"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/30/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/599ee68d08eb499c",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 392,
+        "y": -238
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/31"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4989bc5cacf78242"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4989bc5cacf78242",
+      "parent": "progressivequests:default/ftb/599ee68d08eb499c",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:fire_rune"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/31/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/17ef7778766501d2",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 364,
+        "y": -182
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/32"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/72fc92ae0732b8b1"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/72fc92ae0732b8b1",
+      "parent": "progressivequests:default/ftb/17ef7778766501d2",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:fire_upgrade_orb"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/32/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/5a1d6fd1fc8ff69e",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 392,
+        "y": -154
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/33"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/130b2698145c7f6e"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/130b2698145c7f6e",
+      "parent": "progressivequests:default/ftb/5a1d6fd1fc8ff69e",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:fireward_ring"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/33/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/1caaa51858835244",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 308,
+        "y": -238
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/34"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4acd073ff1f4d20d"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4acd073ff1f4d20d",
+      "parent": "progressivequests:default/ftb/1caaa51858835244",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:fire_knight_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/34/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/1dd7f4b494b7b461",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 308,
+        "y": -210
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/35"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3d7d8f0cff89e663"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3d7d8f0cff89e663",
+      "parent": "progressivequests:default/ftb/1dd7f4b494b7b461",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:fire_knight_chestplate"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/35/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2f08fad691a71037",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 308,
+        "y": -182
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/36"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/52632f30ceb8d761"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/52632f30ceb8d761",
+      "parent": "progressivequests:default/ftb/2f08fad691a71037",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:fire_knight_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/36/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/6720f74830914a4e",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 308,
+        "y": -154
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/37"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4834438070232c36"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4834438070232c36",
+      "parent": "progressivequests:default/ftb/6720f74830914a4e",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:fire_knight_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/37/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/43f25a33d1fc8457",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 364,
+        "y": -98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/38"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4a65589e8a8a5bff"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4a65589e8a8a5bff",
+      "parent": "progressivequests:default/ftb/43f25a33d1fc8457",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:electromancer_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/38/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/56082f6d07bdb91f",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 364,
+        "y": -70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/39"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/7de3a9af9f32d14c"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/7de3a9af9f32d14c",
+      "parent": "progressivequests:default/ftb/56082f6d07bdb91f",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/39/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:electromancer_chestplate",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/7c6ef4f5ccceed1d",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 364,
+        "y": -42
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/40"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/242b3e4fb2ac8e14"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/242b3e4fb2ac8e14",
+      "parent": "progressivequests:default/ftb/7c6ef4f5ccceed1d",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:electromancer_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/40/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/7f1ceb19d707b590",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 364,
+        "y": -14
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/41"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/605adbf8c49c0a20"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/605adbf8c49c0a20",
+      "parent": "progressivequests:default/ftb/7f1ceb19d707b590",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:electromancer_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/41/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/03e6b4e01c7d7007",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 336,
+        "y": -98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/42"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/18b804a547a66d15"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/18b804a547a66d15",
+      "parent": "progressivequests:default/ftb/03e6b4e01c7d7007",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:lightning_knight_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/42/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2a0ad8ecc44809ae",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 336,
+        "y": -70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/43"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/35180c947cdcb678"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/35180c947cdcb678",
+      "parent": "progressivequests:default/ftb/2a0ad8ecc44809ae",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:lightning_knight_chestplate"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/43/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2cefb59958ec164e",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 336,
+        "y": -42
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/44"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3f7fedab49daf055"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3f7fedab49daf055",
+      "parent": "progressivequests:default/ftb/2cefb59958ec164e",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:lightning_knight_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/44/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/1eccb5c165cd4e70",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 336,
+        "y": -14
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/45"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/71c041ab52817cee"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/71c041ab52817cee",
+      "parent": "progressivequests:default/ftb/1eccb5c165cd4e70",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:lightning_knight_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/45/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/4f212c7b2592900f",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 392,
+        "y": -98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/46"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1951ffce9e7c4576"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1951ffce9e7c4576",
+      "parent": "progressivequests:default/ftb/4f212c7b2592900f",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:lightning_rod"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/46/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/1e5fb15bc8716f27",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 406,
+        "y": -70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/47"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/5ee22609b7bd2fb1"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/5ee22609b7bd2fb1",
+      "parent": "progressivequests:default/ftb/1e5fb15bc8716f27",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:lightning_upgrade_orb"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/47/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/52288835eb26c44b",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 420,
+        "y": -182
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/48"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/29a7152334610ef1"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/29a7152334610ef1",
+      "parent": "progressivequests:default/ftb/52288835eb26c44b",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:pyrium_staff"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/48/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/00efbf6e3a9e5838",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 392,
+        "y": -28
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/49"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/34f171604ee1f1fd"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/34f171604ee1f1fd",
+      "parent": "progressivequests:default/ftb/00efbf6e3a9e5838",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:lightning_bottle"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/49/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/61c676fb937c967a",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 420,
+        "y": -28
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/50"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/39032bddebc6aa91"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/39032bddebc6aa91",
+      "parent": "progressivequests:default/ftb/61c676fb937c967a",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:lightning_rune"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/50/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/76443b28ebb09ae9",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 490,
+        "y": -224
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/51"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4c7d809f495fd322"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4c7d809f495fd322",
+      "parent": "progressivequests:default/ftb/76443b28ebb09ae9",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:archevoker_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/51/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/013f515bd5bf96ed",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 490,
+        "y": -196
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/52"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/770046d9d0a5c7f6"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/770046d9d0a5c7f6",
+      "parent": "progressivequests:default/ftb/013f515bd5bf96ed",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/52/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:archevoker_chestplate",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/470a111d928d1433",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 490,
+        "y": -168
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/53"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/508859ab29031916"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/508859ab29031916",
+      "parent": "progressivequests:default/ftb/470a111d928d1433",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:archevoker_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/53/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/7db0b7a0aeb7a6b9",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 490,
+        "y": -140
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/54"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/6e5b21ea966cb0ec"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/6e5b21ea966cb0ec",
+      "parent": "progressivequests:default/ftb/7db0b7a0aeb7a6b9",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:archevoker_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/54/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/241e1cd1e3351cea",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 518,
+        "y": -224
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/55"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3e53abfcdf2e6fb0"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3e53abfcdf2e6fb0",
+      "parent": "progressivequests:default/ftb/241e1cd1e3351cea",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:evocation_knight_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/55/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/11def911ec1506dd",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 518,
+        "y": -196
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/56"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/29e7df30626796b1"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/29e7df30626796b1",
+      "parent": "progressivequests:default/ftb/11def911ec1506dd",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:evocation_knight_chestplate"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/56/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/47a49186072d50ec",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 518,
+        "y": -168
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/57"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/476901fc16761ed2"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/476901fc16761ed2",
+      "parent": "progressivequests:default/ftb/47a49186072d50ec",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:evocation_knight_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/57/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/32c496fa11851ec4",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 518,
+        "y": -140
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/58"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/67843df2c725eaea"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/67843df2c725eaea",
+      "parent": "progressivequests:default/ftb/32c496fa11851ec4",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:evocation_knight_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/58/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/5f9db5b6f94664a6",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 546,
+        "y": -224
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/59"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2d85de5a4e69c284"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2d85de5a4e69c284",
+      "parent": "progressivequests:default/ftb/5f9db5b6f94664a6",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:evocation_upgrade_orb"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/59/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/42a112d0319594a2",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 560,
+        "y": -168
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/60"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2f81eb38a7219c52"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2f81eb38a7219c52",
+      "parent": "progressivequests:default/ftb/42a112d0319594a2",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:evocation_rune"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/60/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/3af971628d64d571",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 420,
+        "y": -224
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/61"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/64251bfb4d73a1ef"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/64251bfb4d73a1ef",
+      "parent": "progressivequests:default/ftb/3af971628d64d571",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/61/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:blaze_spell_book",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/5193fd7653a1a580",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 602,
+        "y": -70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/62"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0d04aac5bc7bf4bf"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/0d04aac5bc7bf4bf",
+      "parent": "progressivequests:default/ftb/5193fd7653a1a580",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:frostward_ring"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/62/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2b137bad8839c8aa",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 574,
+        "y": -56
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/63"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0cde5b4c71d03856"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/0cde5b4c71d03856",
+      "parent": "progressivequests:default/ftb/2b137bad8839c8aa",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/63/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:ice_spell_book",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/5e7f02507e94ebfe",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 518,
+        "y": -70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/64"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1dadf7815f0eab45"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1dadf7815f0eab45",
+      "parent": "progressivequests:default/ftb/5e7f02507e94ebfe",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:cryomancer_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/64/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/6a2d3de5ae51e1fa",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 518,
+        "y": -42
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/65"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/07d2059e0823c5bb"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/07d2059e0823c5bb",
+      "parent": "progressivequests:default/ftb/6a2d3de5ae51e1fa",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/65/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:cryomancer_chestplate",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/7a4c293b6c1bbb89",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 518,
+        "y": -14
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/66"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/026e1feac294e287"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/026e1feac294e287",
+      "parent": "progressivequests:default/ftb/7a4c293b6c1bbb89",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:cryomancer_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/66/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/3cbaf7b27e9ca7c1",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 518,
+        "y": 14
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/67"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/72b13de08d2e9d64"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/72b13de08d2e9d64",
+      "parent": "progressivequests:default/ftb/3cbaf7b27e9ca7c1",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:cryomancer_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/67/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/71668b8b1ced33f8",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 546,
+        "y": -70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/68"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/1ef0d57a30809ce5"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/1ef0d57a30809ce5",
+      "parent": "progressivequests:default/ftb/71668b8b1ced33f8",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:ice_knight_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/68/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/45b9c173c092b8fc",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 546,
+        "y": -42
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/69"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/727e51443e76ea4b"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/727e51443e76ea4b",
+      "parent": "progressivequests:default/ftb/45b9c173c092b8fc",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:ice_knight_chestplate"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/69/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/7c92303198df3e3b",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 546,
+        "y": -14
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/70"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/55ab9c46a9d51868"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/55ab9c46a9d51868",
+      "parent": "progressivequests:default/ftb/7c92303198df3e3b",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:ice_knight_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/70/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/59fd88eee1358b71",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 546,
+        "y": 14
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/71"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/29bc7895233eb8d6"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/29bc7895233eb8d6",
+      "parent": "progressivequests:default/ftb/59fd88eee1358b71",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:ice_knight_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/71/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/74ed9d45f06ba12b",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 588,
+        "y": -28
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/72"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/11a75ee8c83cb388"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/11a75ee8c83cb388",
+      "parent": "progressivequests:default/ftb/74ed9d45f06ba12b",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:ice_rune"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/72/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/07a86de1913049dd",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 588,
+        "y": 0
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/73"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/39c89ce53eb2e9c0"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/39c89ce53eb2e9c0",
+      "parent": "progressivequests:default/ftb/07a86de1913049dd",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:ice_venom_vial"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/73/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/17d790002839e851",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 616,
+        "y": -28
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/74"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2c4d25316e616630"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2c4d25316e616630",
+      "parent": "progressivequests:default/ftb/17d790002839e851",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:ice_staff"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/74/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/559a2ea82aacf30b",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 616,
+        "y": 14
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/75"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/02d12f7bc128e465"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/02d12f7bc128e465",
+      "parent": "progressivequests:default/ftb/559a2ea82aacf30b",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:ice_upgrade_orb"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/75/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2926bc55aa257a19",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 644,
+        "y": -224
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/76"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/044faaf8a5b92101"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/044faaf8a5b92101",
+      "parent": "progressivequests:default/ftb/2926bc55aa257a19",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:shadowwalker_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/76/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/5072645a865a8fd3",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 644,
+        "y": -196
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/77"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3bcc289965eda781"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3bcc289965eda781",
+      "parent": "progressivequests:default/ftb/5072645a865a8fd3",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/77/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:shadowwalker_chestplate",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/2e3001f47acb113f",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 644,
+        "y": -168
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/78"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0423f1bbe7fb9712"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/0423f1bbe7fb9712",
+      "parent": "progressivequests:default/ftb/2e3001f47acb113f",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:shadowwalker_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/78/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/4c929e4f5507e898",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 644,
+        "y": -140
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/79"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/67c8cc1cedccb2ee"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/67c8cc1cedccb2ee",
+      "parent": "progressivequests:default/ftb/4c929e4f5507e898",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:shadowwalker_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/79/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/5e6e22e8a2a20177",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 672,
+        "y": -224
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/80"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3860a2ff134faab2"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3860a2ff134faab2",
+      "parent": "progressivequests:default/ftb/5e6e22e8a2a20177",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:ender_mage_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/80/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/30f86d967ecf6ac9",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 672,
+        "y": -196
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/81"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2e9328ae319898ab"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2e9328ae319898ab",
+      "parent": "progressivequests:default/ftb/30f86d967ecf6ac9",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:ender_mage_chestplate"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/81/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/5366177e9b43d70d",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 672,
+        "y": -168
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/82"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/33659ba762426d2e"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/33659ba762426d2e",
+      "parent": "progressivequests:default/ftb/5366177e9b43d70d",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:ender_mage_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/82/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/4c029f84a935c19e",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 672,
+        "y": -140
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/83"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4a41a8b2f578526f"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4a41a8b2f578526f",
+      "parent": "progressivequests:default/ftb/4c029f84a935c19e",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:ender_mage_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/83/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2630a9f6dd8f202b",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 700,
+        "y": -224
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/84"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3e335b4f33df716c"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3e335b4f33df716c",
+      "parent": "progressivequests:default/ftb/2630a9f6dd8f202b",
+      "properties": {
+        "count": "1",
+        "item": "cataclysm_spellbooks:void_staff"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/84/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/5855feafff333345",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 630,
+        "y": -56
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/85"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/55f8c0812ddafa7e"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/55f8c0812ddafa7e",
+      "parent": "progressivequests:default/ftb/5855feafff333345",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/85/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "cataclysm_spellbooks:codex_of_malice_spell_book",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/24c8c2f67ad17c8d",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 364,
+        "y": -210
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/86"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/430aa144d896ac91"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/430aa144d896ac91",
+      "parent": "progressivequests:default/ftb/24c8c2f67ad17c8d",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/86/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "cataclysm_spellbooks:ignis_spell_book",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/6597b2c3782e771c",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 700,
+        "y": -154
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/87"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/22cc6a04f263dcd6"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/22cc6a04f263dcd6",
+      "parent": "progressivequests:default/ftb/6597b2c3782e771c",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/87/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:dragonskin_spell_book",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/3b0be4fc0b2479a5",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 728,
+        "y": -210
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/88"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4e3fee2f6ee25fc8"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4e3fee2f6ee25fc8",
+      "parent": "progressivequests:default/ftb/3b0be4fc0b2479a5",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:ender_upgrade_orb"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/88/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/1d98072d1b6a0e68",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 728,
+        "y": -154
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/89"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/6d015700c2933575"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/6d015700c2933575",
+      "parent": "progressivequests:default/ftb/1d98072d1b6a0e68",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:ender_rune"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/89/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/6ac2397ff8c515f8",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 700,
+        "y": -70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/90"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/476cbac6cad27a31"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/476cbac6cad27a31",
+      "parent": "progressivequests:default/ftb/6ac2397ff8c515f8",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:plagued_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/90/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/59abb3c3f0854abb",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 700,
+        "y": -42
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/91"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/302692bf416babda"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/302692bf416babda",
+      "parent": "progressivequests:default/ftb/59abb3c3f0854abb",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/91/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:plagued_chestplate",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/3a3378362acaaf82",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 700,
+        "y": -14
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/92"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0bb02a8b7441de66"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/0bb02a8b7441de66",
+      "parent": "progressivequests:default/ftb/3a3378362acaaf82",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:plagued_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/92/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/3cfd63ec53ad3e42",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 700,
+        "y": 14
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/93"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/19597c77e24417ca"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/19597c77e24417ca",
+      "parent": "progressivequests:default/ftb/3cfd63ec53ad3e42",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:plagued_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/93/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/1f0669fd6e4bfbe3",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 728,
+        "y": -70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/94"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/62299ae64a12acf5"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/62299ae64a12acf5",
+      "parent": "progressivequests:default/ftb/1f0669fd6e4bfbe3",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:nature_knight_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/94/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/520e8a22928594d4",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 728,
+        "y": -42
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/95"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/70c301ed28b98617"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/70c301ed28b98617",
+      "parent": "progressivequests:default/ftb/520e8a22928594d4",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:nature_knight_chestplate"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/95/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/117153203081d6a6",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 728,
+        "y": -14
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/96"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/5b24298f78fc0207"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/5b24298f78fc0207",
+      "parent": "progressivequests:default/ftb/117153203081d6a6",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:nature_knight_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/96/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/2c5544a6d5c55b1f",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 728,
+        "y": 14
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/97"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/642561a3c925b030"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/642561a3c925b030",
+      "parent": "progressivequests:default/ftb/2c5544a6d5c55b1f",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:nature_knight_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/97/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/33238764d33b87bb",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 756,
+        "y": -56
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/98"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/00e570db765d0179"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/00e570db765d0179",
+      "parent": "progressivequests:default/ftb/33238764d33b87bb",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/98/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:druidic_spell_book",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/485fbeeb12f49561",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 770,
+        "y": -28
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/99"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/367cf9a63fa252b8"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/367cf9a63fa252b8",
+      "parent": "progressivequests:default/ftb/485fbeeb12f49561",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:nature_upgrade_orb"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/99/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/492b1fd07749d050",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 756,
+        "y": 0
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/100"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/2f25ed242b1102a2"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/2f25ed242b1102a2",
+      "parent": "progressivequests:default/ftb/492b1fd07749d050",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:nature_rune"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/100/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/1f771f97e68996e4",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 546,
+        "y": -140
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/101"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/7514cbff33751ffb"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/7514cbff33751ffb",
+      "parent": "progressivequests:default/ftb/1f771f97e68996e4",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:evocation_twinblade"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/101/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/7cc6718e6388bbbd",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 574,
+        "y": 98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/102"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/30259544907ad544",
+        "progressivequests:default/ftb/07336612227f440c"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/30259544907ad544",
+      "parent": "progressivequests:default/ftb/7cc6718e6388bbbd",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/102/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "cataclysm_spellbooks:abyssal_warlock_helmet",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/07336612227f440c",
+      "parent": "progressivequests:default/ftb/7cc6718e6388bbbd",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/102/tasks/1"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "cataclysm_spellbooks:abyssal_warlock_mask",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/16602854f8c44e9a",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 574,
+        "y": 126
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/103"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/473cab2b7984b846"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/473cab2b7984b846",
+      "parent": "progressivequests:default/ftb/16602854f8c44e9a",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/103/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "cataclysm_spellbooks:abyssal_warlock_chestplate",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/0db3e29c9985d4f0",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 574,
+        "y": 154
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/104"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/639d2e5c4bddb06c"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/639d2e5c4bddb06c",
+      "parent": "progressivequests:default/ftb/0db3e29c9985d4f0",
+      "properties": {
+        "count": "1",
+        "item": "cataclysm_spellbooks:abyssal_warlock_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/104/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/4a51bad2d3ed19e3",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 574,
+        "y": 182
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/105"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/39a8c68e6d227453"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/39a8c68e6d227453",
+      "parent": "progressivequests:default/ftb/4a51bad2d3ed19e3",
+      "properties": {
+        "count": "1",
+        "item": "cataclysm_spellbooks:abyssal_warlock_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/105/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/7c1a7958b2252ce1",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 602,
+        "y": 98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/106"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/28f1965826292ab4"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/28f1965826292ab4",
+      "parent": "progressivequests:default/ftb/7c1a7958b2252ce1",
+      "properties": {
+        "count": "1",
+        "item": "cataclysm_spellbooks:abyssal_rune"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/106/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/0efccd28a56efbda",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 602,
+        "y": 140
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/107"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/3302702574b84cbc"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/3302702574b84cbc",
+      "parent": "progressivequests:default/ftb/0efccd28a56efbda",
+      "properties": {
+        "count": "1",
+        "item": "cataclysm_spellbooks:abyssal_upgrade_orb"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/107/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/77fc418a98f03bf5",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 616,
+        "y": 168
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/108"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/14b97fe3b2afc8f9"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/14b97fe3b2afc8f9",
+      "parent": "progressivequests:default/ftb/77fc418a98f03bf5",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/108/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "cataclysm_spellbooks:abyss_spell_book",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/02adfaee261186e0",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 630,
+        "y": 126
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/109"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/371f6be43d2ec812"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/371f6be43d2ec812",
+      "parent": "progressivequests:default/ftb/02adfaee261186e0",
+      "properties": {
+        "count": "1",
+        "item": "cataclysm_spellbooks:leviathans_blessing"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/109/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/65319fa078cefc33",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 784,
+        "y": -70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/110"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/03029887ef1f496c"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/03029887ef1f496c",
+      "parent": "progressivequests:default/ftb/65319fa078cefc33",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/110/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "cataclysm_spellbooks:desert_spell_book",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/7567bfe79b3bbd5d",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 644,
+        "y": 154
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/111"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/5f4a918cdfd1c151"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/5f4a918cdfd1c151",
+      "parent": "progressivequests:default/ftb/7567bfe79b3bbd5d",
+      "properties": {
+        "count": "1",
+        "item": "cataclysm_spellbooks:coral_staff"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/111/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/4b0123e344c9bc50",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 798,
+        "y": -28
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/112"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/28de5d79c979fd17"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/28de5d79c979fd17",
+      "parent": "progressivequests:default/ftb/4b0123e344c9bc50",
+      "properties": {
+        "count": "1",
+        "item": "cataclysm_spellbooks:bloom_stone_staff"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/112/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/29c864e142afb714",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 574,
+        "y": -84
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/113"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/058b97dcd2b506f0"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/058b97dcd2b506f0",
+      "parent": "progressivequests:default/ftb/29c864e142afb714",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:ice_hammer"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/113/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/561156071e7976d4",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 742,
+        "y": -182
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/114"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4b46f3e9535c1657"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4b46f3e9535c1657",
+      "parent": "progressivequests:default/ftb/561156071e7976d4",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:ender_sickle"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/114/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/180430b5fd4dc813",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 756,
+        "y": -224
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/115"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/40143aa522ababef"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/40143aa522ababef",
+      "parent": "progressivequests:default/ftb/180430b5fd4dc813",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:ender_staff"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/115/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/4281179bdd85b8ac",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 364,
+        "y": -154
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/116"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/4104e7339d75c458"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/4104e7339d75c458",
+      "parent": "progressivequests:default/ftb/4281179bdd85b8ac",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:fire_chakram"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/116/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/3435ae919078003c",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 770,
+        "y": 28
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/117"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/051dfc951d3e698c"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/051dfc951d3e698c",
+      "parent": "progressivequests:default/ftb/3435ae919078003c",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:nature_spear"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/117/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/55f28ffde46c8380",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 420,
+        "y": -98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/118"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/55e5e1e33db67969"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/55e5e1e33db67969",
+      "parent": "progressivequests:default/ftb/55f28ffde46c8380",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:lightning_bident"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/118/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/005c8ddd453a4323",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 406,
+        "y": 0
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/119"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/5dd34763c7fb6f95"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/5dd34763c7fb6f95",
+      "parent": "progressivequests:default/ftb/005c8ddd453a4323",
+      "properties": {
+        "count": "1",
+        "item": "crystal_chronicles:lightning_staff"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/119/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/436ce472a51b36ec",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 154,
+        "y": -154
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/120"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/11d848299dec8485"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/11d848299dec8485",
+      "parent": "progressivequests:default/ftb/436ce472a51b36ec",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:netherite_mage_helmet"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/120/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/37ac6cb46e569a56",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 154,
+        "y": -126
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/121"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0bc4e67a16581394"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/0bc4e67a16581394",
+      "parent": "progressivequests:default/ftb/37ac6cb46e569a56",
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/121/tasks/0"
+      },
+      "type": "progressivequests:task/item",
+      "properties": {
+        "item": "irons_spellbooks:netherite_mage_chestplate",
+        "count": "1"
+      }
+    },
+    {
+      "id": "progressivequests:default/ftb/7ffaef1a489511a1",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 154,
+        "y": -98
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/122"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/0513d35af9b1bff4"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/0513d35af9b1bff4",
+      "parent": "progressivequests:default/ftb/7ffaef1a489511a1",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:netherite_mage_leggings"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/122/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/14dc987cd30a3b60",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 154,
+        "y": -70
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/123"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/7054ff154c91617e"
+      ],
+      "type": "progressivequests:quest"
+    },
+    {
+      "id": "progressivequests:default/ftb/7054ff154c91617e",
+      "parent": "progressivequests:default/ftb/14dc987cd30a3b60",
+      "properties": {
+        "count": "1",
+        "item": "irons_spellbooks:netherite_mage_boots"
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/123/tasks/0"
+      },
+      "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ftb/0163679d2e1b5863",
+      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "properties": {
+        "x": 182,
+        "y": -154
+      },
+      "source": {
+        "column": 0,
+        "file": "chapters/ways_of_the_mage.snbt",
+        "line": 0,
+        "pointer": "/quests/124"
+      },
+      "tasks": [
+        "progressivequests:default/ftb/51d0ca959cef8dc7"
+      ],
+      "type": "progressivequests:quest"
+    }
+  ],
+  "packId": "progressivequests:default",
+  "schemaVersion": 1
+}
