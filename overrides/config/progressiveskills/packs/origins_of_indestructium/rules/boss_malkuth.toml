@@ -1,0 +1,30 @@
+schema_version = 2
+
+[rule]
+id = "ooi:boss_malkuth"
+enabled = true
+trigger = "progressiveskills:entity_kill"
+priority = 200
+stack_group = "ooi:boss_malkuth"
+stack_rule = "first"
+credit = "actor"
+match = ["fdbosses:malkuth"]
+base = 250
+rounding = "floor"
+
+[rule.anti_exploit]
+fake_players = "deny"
+first_time = true
+cooldown_ticks = 0
+per_tick_cap = 250
+per_minute_cap = 250
+per_day_cap = 250
+repeat_window_ticks = 0
+repeat_decay = 1.0
+minimum_multiplier = 1.0
+
+[[rule.outputs]]
+id = "ooi:boss_malkuth/xp"
+type = "xp"
+skill = "ooi:shared_vitality"
+amount_formula = "rule_amount"

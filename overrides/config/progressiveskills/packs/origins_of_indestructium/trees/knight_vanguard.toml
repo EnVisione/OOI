@@ -1,0 +1,166 @@
+schema_version = 2
+
+[tree]
+id = "ooi:knight_vanguard"
+display = { key = "tree.ooi.knight_vanguard", fallback = "Knight Vanguard" }
+description = { key = "tree.ooi.knight_vanguard.desc", fallback = "Epic Fight stamina, parry poise, armor negation, and martial Curios capacity." }
+icon = { type = "item", value = "simplyswords:runic_katana", fallback = "minecraft:iron_sword", alt = "Knight Vanguard" }
+enabled = true
+scope = "skill"
+bind = "ooi:knight_mastery"
+currency = "ooi:skill_points"
+dependency_policy = "cascade_refund"
+
+[[nodes]]
+id = "ooi:knight_vanguard/root"
+display = { key = "node.ooi.knight_vanguard.root", fallback = "Samurai Stance" }
+description = { key = "node.ooi.knight_vanguard.root.desc", fallback = "Increases Epic Fight max stamina (+2) and melee damage (+1)." }
+icon = { type = "item", value = "minecraft:iron_sword", fallback = "minecraft:stone_sword", alt = "Stance" }
+cost = 1
+row = 0
+col = 0
+requires = []
+requires_any = []
+min_level = { "ooi:knight_mastery" = 1 }
+
+[[nodes.grants]]
+id = "ooi:knight_vanguard/root/stamina"
+type = "attribute"
+attribute = "epicfight:stamina"
+operation = "add_value"
+value = 2.0
+
+[[nodes.grants]]
+id = "ooi:knight_vanguard/root/damage"
+type = "attribute"
+attribute = "minecraft:generic.attack_damage"
+operation = "add_value"
+value = 1.0
+
+[[nodes]]
+id = "ooi:knight_vanguard/steel_guard"
+display = { key = "node.ooi.knight_vanguard.steel_guard", fallback = "Steel Guard" }
+description = { key = "node.ooi.knight_vanguard.steel_guard.desc", fallback = "Reinforces armor toughness (+2) and stun armor (+2)." }
+icon = { type = "item", value = "minecraft:shield", fallback = "minecraft:iron_chestplate", alt = "Guard" }
+cost = 2
+row = 1
+col = -1
+requires = ["ooi:knight_vanguard/root"]
+requires_any = []
+min_level = { "ooi:knight_mastery" = 4 }
+
+[[nodes.grants]]
+id = "ooi:knight_vanguard/steel_guard/toughness"
+type = "attribute"
+attribute = "minecraft:generic.armor_toughness"
+operation = "add_value"
+value = 2.0
+
+[[nodes.grants]]
+id = "ooi:knight_vanguard/steel_guard/stun"
+type = "attribute"
+attribute = "epicfight:stun_armor"
+operation = "add_value"
+value = 2.0
+
+[[nodes]]
+id = "ooi:knight_vanguard/champion_gauntlet"
+display = { key = "node.ooi.knight_vanguard.champion_gauntlet", fallback = "Champion's Gauntlet" }
+description = { key = "node.ooi.knight_vanguard.champion_gauntlet.desc", fallback = "Unlocks +1 Curios hands slot and +3 armor." }
+icon = { type = "item", value = "minecraft:netherite_ingot", fallback = "minecraft:iron_ingot", alt = "Hands Slot" }
+cost = 3
+row = 2
+col = -1
+requires = ["ooi:knight_vanguard/steel_guard"]
+requires_any = []
+min_level = { "ooi:knight_mastery" = 10 }
+
+[[nodes.grants]]
+id = "ooi:knight_vanguard/champion_gauntlet/slot"
+type = "curios_slot_modifier"
+slot = "hands"
+amount = 1.0
+
+[[nodes.grants]]
+id = "ooi:knight_vanguard/champion_gauntlet/armor"
+type = "attribute"
+attribute = "minecraft:generic.armor"
+operation = "add_value"
+value = 3.0
+
+[[nodes]]
+id = "ooi:knight_vanguard/fluid_footwork"
+display = { key = "node.ooi.knight_vanguard.fluid_footwork", fallback = "Fluid Footwork" }
+description = { key = "node.ooi.knight_vanguard.fluid_footwork.desc", fallback = "Accelerates Epic Fight stamina regeneration (+0.15) and attack speed (+8%)." }
+icon = { type = "item", value = "minecraft:feather", fallback = "minecraft:sugar", alt = "Footwork" }
+cost = 2
+row = 1
+col = 1
+requires = ["ooi:knight_vanguard/root"]
+requires_any = []
+min_level = { "ooi:knight_mastery" = 5 }
+
+[[nodes.grants]]
+id = "ooi:knight_vanguard/fluid_footwork/regen"
+type = "attribute"
+attribute = "epicfight:stamina_regen"
+operation = "add_value"
+value = 0.15
+
+[[nodes.grants]]
+id = "ooi:knight_vanguard/fluid_footwork/speed"
+type = "attribute"
+attribute = "minecraft:generic.attack_speed"
+operation = "add_multiplied_base"
+value = 0.08
+
+[[nodes]]
+id = "ooi:knight_vanguard/armor_piercer"
+display = { key = "node.ooi.knight_vanguard.armor_piercer", fallback = "Blade Piercer" }
+description = { key = "node.ooi.knight_vanguard.armor_piercer.desc", fallback = "Boosts Epic Fight armor negation (+8%) and weapon impact (+1.0)." }
+icon = { type = "item", value = "armageddon_mod:elvenite_sword", fallback = "minecraft:diamond_sword", alt = "Piercer" }
+cost = 3
+row = 2
+col = 1
+requires = ["ooi:knight_vanguard/fluid_footwork"]
+requires_any = []
+min_level = { "ooi:knight_mastery" = 11 }
+
+[[nodes.grants]]
+id = "ooi:knight_vanguard/armor_piercer/negation"
+type = "attribute"
+attribute = "epicfight:armor_negation"
+operation = "add_value"
+value = 8.0
+
+[[nodes.grants]]
+id = "ooi:knight_vanguard/armor_piercer/impact"
+type = "attribute"
+attribute = "epicfight:impact"
+operation = "add_value"
+value = 1.0
+
+[[nodes]]
+id = "ooi:knight_vanguard/armageddon_vanguard"
+display = { key = "node.ooi.knight_vanguard.armageddon_vanguard", fallback = "Armageddon Vanguard" }
+description = { key = "node.ooi.knight_vanguard.armageddon_vanguard.desc", fallback = "Adds +3 melee damage and +1 Curios bracelet slot." }
+icon = { type = "item", value = "over_stars_content:indestructium_sword", fallback = "minecraft:netherite_sword", alt = "Vanguard" }
+cost = 4
+row = 3
+col = 0
+requires = ["ooi:knight_vanguard/champion_gauntlet", "ooi:knight_vanguard/armor_piercer"]
+requires_any = []
+min_level = { "ooi:knight_mastery" = 16 }
+
+[[nodes.grants]]
+id = "ooi:knight_vanguard/armageddon_vanguard/damage"
+type = "attribute"
+attribute = "minecraft:generic.attack_damage"
+operation = "add_value"
+value = 3.0
+
+[[nodes.grants]]
+id = "ooi:knight_vanguard/armageddon_vanguard/slot"
+type = "curios_slot_modifier"
+slot = "bracelet"
+amount = 1.0

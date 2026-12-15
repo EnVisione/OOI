@@ -1,0 +1,9 @@
+[packs]
+	#When true (default), seeds the built-in dependency-free starter pack into config/progressiveskills/packs/progressiveskills-core on startup. Set to false for custom modpacks that supply their own progression packs.
+	install_starter_pack = false
+
+[combat]
+	#When true, party teammates within radius and players who dealt damage in the assist window receive entity_kill rule evaluation on boss kills.
+	boss_assist_share_rules = true
+	#Maximum block distance from a killed boss within the same dimension for online party assist rule credit.
+	boss_assist_radius_blocks = 96.0

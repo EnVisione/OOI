@@ -1,0 +1,143 @@
+schema_version = 2
+
+[tree]
+id = "ooi:shared_survival"
+display = { key = "tree.ooi.shared_survival", fallback = "Shared Survival & Relics" }
+description = { key = "tree.ooi.shared_survival.desc", fallback = "Universal health, mobility, and Curios capacity upgrades." }
+icon = { type = "item", value = "minecraft:golden_apple", fallback = "minecraft:apple", alt = "Shared Survival" }
+enabled = true
+scope = "skill"
+bind = "ooi:shared_vitality"
+currency = "ooi:skill_points"
+dependency_policy = "cascade_refund"
+
+[[nodes]]
+id = "ooi:shared_survival/root"
+display = { key = "node.ooi.shared_survival.root", fallback = "Snowbound Resilience" }
+description = { key = "node.ooi.shared_survival.root.desc", fallback = "Hardens your stride and vitality against the frozen wastes." }
+icon = { type = "item", value = "minecraft:leather_boots", fallback = "minecraft:apple", alt = "Resilience" }
+cost = 1
+row = 0
+col = 0
+requires = []
+requires_any = []
+min_level = { "ooi:shared_vitality" = 1 }
+
+[[nodes.grants]]
+id = "ooi:shared_survival/root/health"
+type = "attribute"
+attribute = "minecraft:generic.max_health"
+operation = "add_value"
+value = 2.0
+
+[[nodes.grants]]
+id = "ooi:shared_survival/root/speed"
+type = "attribute"
+attribute = "minecraft:generic.movement_speed"
+operation = "add_multiplied_base"
+value = 0.03
+
+[[nodes]]
+id = "ooi:shared_survival/packmule_belt"
+display = { key = "node.ooi.shared_survival.packmule_belt", fallback = "Expedition Belt" }
+description = { key = "node.ooi.shared_survival.packmule_belt.desc", fallback = "Unlocks +1 Curios belt slot for utility artifacts." }
+icon = { type = "item", value = "minecraft:leather", fallback = "minecraft:chest", alt = "Belt Slot" }
+cost = 2
+row = 1
+col = -1
+requires = ["ooi:shared_survival/root"]
+requires_any = []
+min_level = { "ooi:shared_vitality" = 4 }
+
+[[nodes.grants]]
+id = "ooi:shared_survival/packmule_belt/slot"
+type = "curios_slot_modifier"
+slot = "belt"
+amount = 1.0
+
+[[nodes]]
+id = "ooi:shared_survival/ring_bearer"
+display = { key = "node.ooi.shared_survival.ring_bearer", fallback = "Ring Bearer's Finger" }
+description = { key = "node.ooi.shared_survival.ring_bearer.desc", fallback = "Unlocks +1 Curios ring slot without displacing The One Ring." }
+icon = { type = "item", value = "over_stars_content:the_one_ring", fallback = "minecraft:gold_nugget", alt = "Ring Slot" }
+cost = 3
+row = 2
+col = -1
+requires = ["ooi:shared_survival/packmule_belt"]
+requires_any = []
+min_level = { "ooi:shared_vitality" = 9 }
+
+[[nodes.grants]]
+id = "ooi:shared_survival/ring_bearer/slot"
+type = "curios_slot_modifier"
+slot = "ring"
+amount = 1.0
+
+[[nodes]]
+id = "ooi:shared_survival/relic_custodian"
+display = { key = "node.ooi.shared_survival.relic_custodian", fallback = "Relic Custodian" }
+description = { key = "node.ooi.shared_survival.relic_custodian.desc", fallback = "Unlocks +1 Curios charm slot for late-game artifacts." }
+icon = { type = "item", value = "minecraft:totem_of_undying", fallback = "minecraft:emerald", alt = "Charm Slot" }
+cost = 4
+row = 3
+col = -1
+requires = ["ooi:shared_survival/ring_bearer"]
+requires_any = []
+min_level = { "ooi:shared_vitality" = 15 }
+
+[[nodes.grants]]
+id = "ooi:shared_survival/relic_custodian/slot"
+type = "curios_slot_modifier"
+slot = "charm"
+amount = 1.0
+
+[[nodes]]
+id = "ooi:shared_survival/ironclad"
+display = { key = "node.ooi.shared_survival.ironclad", fallback = "Ironclad Heart" }
+description = { key = "node.ooi.shared_survival.ironclad.desc", fallback = "Adds +4 max health and +2 base armor." }
+icon = { type = "item", value = "minecraft:iron_chestplate", fallback = "minecraft:shield", alt = "Ironclad" }
+cost = 2
+row = 1
+col = 1
+requires = ["ooi:shared_survival/root"]
+requires_any = []
+min_level = { "ooi:shared_vitality" = 5 }
+
+[[nodes.grants]]
+id = "ooi:shared_survival/ironclad/health"
+type = "attribute"
+attribute = "minecraft:generic.max_health"
+operation = "add_value"
+value = 4.0
+
+[[nodes.grants]]
+id = "ooi:shared_survival/ironclad/armor"
+type = "attribute"
+attribute = "minecraft:generic.armor"
+operation = "add_value"
+value = 2.0
+
+[[nodes]]
+id = "ooi:shared_survival/indestructium_vessel"
+display = { key = "node.ooi.shared_survival.indestructium_vessel", fallback = "Vessel of Indestructium" }
+description = { key = "node.ooi.shared_survival.indestructium_vessel.desc", fallback = "Unlocks +1 Curios necklace slot and +4 max health." }
+icon = { type = "item", value = "over_stars_content:indestructium_ingot", fallback = "minecraft:nether_star", alt = "Necklace Slot" }
+cost = 4
+row = 2
+col = 1
+requires = ["ooi:shared_survival/ironclad"]
+requires_any = []
+min_level = { "ooi:shared_vitality" = 14 }
+
+[[nodes.grants]]
+id = "ooi:shared_survival/indestructium_vessel/slot"
+type = "curios_slot_modifier"
+slot = "necklace"
+amount = 1.0
+
+[[nodes.grants]]
+id = "ooi:shared_survival/indestructium_vessel/health"
+type = "attribute"
+attribute = "minecraft:generic.max_health"
+operation = "add_value"
+value = 4.0

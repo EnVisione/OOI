@@ -1,0 +1,159 @@
+schema_version = 2
+
+[tree]
+id = "ooi:mage_conclave"
+display = { key = "tree.ooi.mage_conclave", fallback = "Mage Conclave" }
+description = { key = "tree.ooi.mage_conclave.desc", fallback = "Mana capacity, spell power, cooldown reduction, and arcane Curios slots." }
+icon = { type = "item", value = "irons_spellbooks:iron_spell_book", fallback = "minecraft:book", alt = "Mage Conclave" }
+enabled = true
+scope = "skill"
+bind = "ooi:mage_arcana"
+currency = "ooi:skill_points"
+dependency_policy = "cascade_refund"
+
+[[nodes]]
+id = "ooi:mage_conclave/root"
+display = { key = "node.ooi.mage_conclave.root", fallback = "Initiate's Conduit" }
+description = { key = "node.ooi.mage_conclave.root.desc", fallback = "Expands max mana (+40) and mana regeneration (+0.10)." }
+icon = { type = "item", value = "irons_spellbooks:arcane_essence", fallback = "minecraft:amethyst_shard", alt = "Conduit" }
+cost = 1
+row = 0
+col = 0
+requires = []
+requires_any = []
+min_level = { "ooi:mage_arcana" = 1 }
+
+[[nodes.grants]]
+id = "ooi:mage_conclave/root/mana"
+type = "attribute"
+attribute = "irons_spellbooks:max_mana"
+operation = "add_value"
+value = 40.0
+
+[[nodes.grants]]
+id = "ooi:mage_conclave/root/regen"
+type = "attribute"
+attribute = "irons_spellbooks:mana_regen"
+operation = "add_value"
+value = 0.1
+
+[[nodes]]
+id = "ooi:mage_conclave/quickened_incantations"
+display = { key = "node.ooi.mage_conclave.quickened_incantations", fallback = "Quickened Incantations" }
+description = { key = "node.ooi.mage_conclave.quickened_incantations.desc", fallback = "Reduces spell cast time (+8%) and spell cooldowns (+8%)." }
+icon = { type = "item", value = "irons_spellbooks:cooldown_rune", fallback = "minecraft:clock", alt = "Incantations" }
+cost = 2
+row = 1
+col = -1
+requires = ["ooi:mage_conclave/root"]
+requires_any = []
+min_level = { "ooi:mage_arcana" = 4 }
+
+[[nodes.grants]]
+id = "ooi:mage_conclave/quickened_incantations/cast_time"
+type = "attribute"
+attribute = "irons_spellbooks:cast_time_reduction"
+operation = "add_value"
+value = 0.08
+
+[[nodes.grants]]
+id = "ooi:mage_conclave/quickened_incantations/cooldown"
+type = "attribute"
+attribute = "irons_spellbooks:cooldown_reduction"
+operation = "add_value"
+value = 0.08
+
+[[nodes]]
+id = "ooi:mage_conclave/arcane_ring"
+display = { key = "node.ooi.mage_conclave.arcane_ring", fallback = "Signet of the Conclave" }
+description = { key = "node.ooi.mage_conclave.arcane_ring.desc", fallback = "Unlocks +1 Curios ring slot and +60 max mana." }
+icon = { type = "item", value = "irons_spellbooks:mana_ring", fallback = "minecraft:gold_ingot", alt = "Arcane Ring" }
+cost = 3
+row = 2
+col = -1
+requires = ["ooi:mage_conclave/quickened_incantations"]
+requires_any = []
+min_level = { "ooi:mage_arcana" = 10 }
+
+[[nodes.grants]]
+id = "ooi:mage_conclave/arcane_ring/slot"
+type = "curios_slot_modifier"
+slot = "ring"
+amount = 1.0
+
+[[nodes.grants]]
+id = "ooi:mage_conclave/arcane_ring/mana"
+type = "attribute"
+attribute = "irons_spellbooks:max_mana"
+operation = "add_value"
+value = 60.0
+
+[[nodes]]
+id = "ooi:mage_conclave/resonant_surge"
+display = { key = "node.ooi.mage_conclave.resonant_surge", fallback = "Resonant Surge" }
+description = { key = "node.ooi.mage_conclave.resonant_surge.desc", fallback = "Amplifies overall spell power (+10%)." }
+icon = { type = "item", value = "irons_spellbooks:arcane_ingot", fallback = "minecraft:blaze_powder", alt = "Surge" }
+cost = 2
+row = 1
+col = 1
+requires = ["ooi:mage_conclave/root"]
+requires_any = []
+min_level = { "ooi:mage_arcana" = 5 }
+
+[[nodes.grants]]
+id = "ooi:mage_conclave/resonant_surge/power"
+type = "attribute"
+attribute = "irons_spellbooks:spell_power"
+operation = "add_value"
+value = 0.1
+
+[[nodes]]
+id = "ooi:mage_conclave/void_scholar"
+display = { key = "node.ooi.mage_conclave.void_scholar", fallback = "Void-Touched Scholar" }
+description = { key = "node.ooi.mage_conclave.void_scholar.desc", fallback = "Boosts spell resistance (+12%) and Ender spell power (+15%)." }
+icon = { type = "item", value = "irons_spellbooks:ender_rune", fallback = "minecraft:ender_pearl", alt = "Void Scholar" }
+cost = 3
+row = 2
+col = 1
+requires = ["ooi:mage_conclave/resonant_surge"]
+requires_any = []
+min_level = { "ooi:mage_arcana" = 11 }
+
+[[nodes.grants]]
+id = "ooi:mage_conclave/void_scholar/resist"
+type = "attribute"
+attribute = "irons_spellbooks:spell_resist"
+operation = "add_value"
+value = 0.12
+
+[[nodes.grants]]
+id = "ooi:mage_conclave/void_scholar/ender"
+type = "attribute"
+attribute = "irons_spellbooks:ender_spell_power"
+operation = "add_value"
+value = 0.15
+
+[[nodes]]
+id = "ooi:mage_conclave/grand_conclave"
+display = { key = "node.ooi.mage_conclave.grand_conclave", fallback = "Archmage of Indestructium" }
+description = { key = "node.ooi.mage_conclave.grand_conclave.desc", fallback = "Grants +15% spell power and +1 Curios charm slot." }
+icon = { type = "item", value = "irons_spellbooks:netherite_spell_book", fallback = "minecraft:nether_star", alt = "Grand Conclave" }
+cost = 4
+row = 3
+col = 0
+requires = ["ooi:mage_conclave/arcane_ring", "ooi:mage_conclave/void_scholar"]
+requires_any = []
+min_level = { "ooi:mage_arcana" = 16 }
+
+[[nodes.grants]]
+id = "ooi:mage_conclave/grand_conclave/power"
+type = "attribute"
+attribute = "irons_spellbooks:spell_power"
+operation = "add_value"
+value = 0.15
+
+[[nodes.grants]]
+id = "ooi:mage_conclave/grand_conclave/slot"
+type = "curios_slot_modifier"
+slot = "charm"
+amount = 1.0

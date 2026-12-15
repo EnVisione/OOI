@@ -1,0 +1,35 @@
+schema_version = 2
+
+[rule]
+id = "ooi:boss_void_blossom_mage"
+enabled = true
+trigger = "progressiveskills:entity_kill"
+priority = 200
+stack_group = "ooi:boss_void_blossom_mage"
+stack_rule = "first"
+credit = "actor"
+match = ["bosses_of_mass_destruction:void_blossom"]
+base = 450
+rounding = "floor"
+
+[[rule.requirements]]
+subject = "actor"
+type = "has_stage"
+stage = "progressivestages:mage"
+
+[rule.anti_exploit]
+fake_players = "deny"
+first_time = true
+cooldown_ticks = 0
+per_tick_cap = 450
+per_minute_cap = 450
+per_day_cap = 450
+repeat_window_ticks = 0
+repeat_decay = 1.0
+minimum_multiplier = 1.0
+
+[[rule.outputs]]
+id = "ooi:boss_void_blossom_mage/xp"
+type = "xp"
+skill = "ooi:mage_arcana"
+amount_formula = "rule_amount"

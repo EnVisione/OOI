@@ -1,0 +1,31 @@
+schema_version = 2
+
+[rule]
+id = "ooi:shared_mining_ores"
+enabled = true
+trigger = "progressiveskills:block_break"
+priority = 100
+stack_group = "ooi:shared_mining_ores"
+stack_rule = "sum"
+credit = "actor"
+match = ["tag:c:ores"]
+base = 12
+rounding = "floor"
+
+[rule.anti_exploit]
+fake_players = "deny"
+allowed_block_origins = ["natural"]
+first_time = false
+cooldown_ticks = 5
+per_tick_cap = 30
+per_minute_cap = 300
+per_day_cap = 2000
+repeat_window_ticks = 0
+repeat_decay = 1.0
+minimum_multiplier = 1.0
+
+[[rule.outputs]]
+id = "ooi:shared_mining_ores/xp"
+type = "xp"
+skill = "ooi:shared_vitality"
+amount_formula = "rule_amount"

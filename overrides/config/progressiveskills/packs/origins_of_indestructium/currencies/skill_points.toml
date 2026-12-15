@@ -1,0 +1,11 @@
+schema_version = 2
+
+[currency]
+id = "ooi:skill_points"
+display = { key = "currency.ooi.skill_points", fallback = "Skill Points" }
+description = { key = "currency.ooi.skill_points.desc", fallback = "Mastery points earned by leveling Shared, Knight, and Mage skills." }
+icon = { type = "item", value = "over_stars_content:dungeon_token", fallback = "minecraft:emerald", alt = "Skill Point" }
+minimum = 0
+maximum = 1000000000
+initial = 0
+scope = "character"

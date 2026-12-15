@@ -1,0 +1,35 @@
+schema_version = 2
+
+[rule]
+id = "ooi:mage_spell_cast"
+enabled = true
+trigger = "progressiveskills:spell_cast"
+priority = 100
+stack_group = "ooi:mage_spell_cast"
+stack_rule = "sum"
+credit = "actor"
+match = ["mod:irons_spellbooks", "mod:cataclysm_spellbooks"]
+base = 20
+rounding = "floor"
+
+[[rule.requirements]]
+subject = "actor"
+type = "has_stage"
+stage = "progressivestages:mage"
+
+[rule.anti_exploit]
+fake_players = "deny"
+first_time = false
+cooldown_ticks = 20
+per_tick_cap = 20
+per_minute_cap = 300
+per_day_cap = 2500
+repeat_window_ticks = 0
+repeat_decay = 1.0
+minimum_multiplier = 1.0
+
+[[rule.outputs]]
+id = "ooi:mage_spell_cast/xp"
+type = "xp"
+skill = "ooi:mage_arcana"
+amount_formula = "rule_amount"
