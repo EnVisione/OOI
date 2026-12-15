@@ -157,6 +157,12 @@ ServerEvents.recipes(event => {
                 for (let idx = 0; idx < chars.length; idx += 3) {
                     rows.push(chars.slice(idx, idx + 3).join(''))
                 }
+                const width = rows[0].length
+                for (let r = 0; r < rows.length; r++) {
+                    while (rows[r].length < width) {
+                        rows[r] += ' '
+                    }
+                }
                 event.recipes.create.mechanical_crafting(result, rows, keys)
             }
         }
