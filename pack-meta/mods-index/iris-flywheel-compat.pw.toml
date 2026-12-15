@@ -1,6 +1,6 @@
 filename = 'iris-flywheel-compat-NeoForge-2.4.0.jar'
 name = 'Iris & Oculus Flywheel Compat'
-side = ''
+side = 'client'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.21.1' ]

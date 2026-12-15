@@ -1,6 +1,6 @@
 filename = 'polytone-1.21-5.3.8-neoforge.jar'
 name = 'Polytone'
-side = 'both'
+side = 'client'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.21.1' ]
