@@ -1,0 +1,8 @@
+[stage]
+id = "progressivestages:mage"
+display_name = "Path of the Mage"
+description = "Trained in the arcane arts of the Ancient Wizard."
+icon = "irons_spellbooks:iron_spell_book"
+category = "Identity"
+hidden = false
+dependencies = ["progressivestages:villageaccept"]

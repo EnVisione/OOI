@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:fletcher2"
+display_name = "Contract: Projectile Weaponry"
+description = "Active Snow Island Village contract."
+icon = "minecraft:arrow"
+category = "Village Contracts"
+hidden = true

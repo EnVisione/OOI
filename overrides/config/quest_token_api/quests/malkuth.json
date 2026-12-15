@@ -1,14 +1,15 @@
 {
   "structure": "fdbosses:malkuth_arena",
-  "access_stage": "malkuth",
-  "in_progress_stage": "your_pack:structure_in_progress",
+  "access_stage": "progressivestages:malkuth",
   "default": true,
   "search_radius_chunks": 512,
+  "exact_instance_gating": true,
   "reset_enabled": true,
   "reset_delay_ticks": 2400,
   "completion": {
     "type": "kill",
-    "entity": "minecraft:evoker",
+    "entity": "fdbosses:malkuth",
     "must_be_inside": true
-  }
+  },
+  "in_progress_stage": "progressivestages:malkuth_in_progress"
 }

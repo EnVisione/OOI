@@ -1,0 +1,71 @@
+[stage]
+id = "progressivestages:challenge4"
+display_name = "Engineering Challenge 4"
+description = "Heavy Immersive Engineering unlocks."
+icon = "immersiveengineering:transformer_hv"
+category = "Tech Pioneering"
+hidden = true
+unlock_message = "&6&lIndustrial Age Unlocked!"
+
+[items]
+locked = [
+    "mod:immersiveengineering",
+]
+always_unlocked = [
+    "id:immersivepetroleum:projector",
+]
+
+[blocks]
+locked = [
+    "mod:immersiveengineering",
+]
+
+[[blocks.overrides]]
+target = "immersiveengineering:ore_aluminum"
+display_as = "minecraft:stone"
+drop_as = "minecraft:cobblestone"
+
+[[blocks.overrides]]
+target = "immersiveengineering:deepslate_ore_aluminum"
+display_as = "minecraft:deepslate"
+drop_as = "minecraft:cobbled_deepslate"
+
+[[blocks.overrides]]
+target = "immersiveengineering:ore_lead"
+display_as = "minecraft:stone"
+drop_as = "minecraft:cobblestone"
+
+[[blocks.overrides]]
+target = "immersiveengineering:deepslate_ore_lead"
+display_as = "minecraft:deepslate"
+drop_as = "minecraft:cobbled_deepslate"
+
+[[blocks.overrides]]
+target = "immersiveengineering:ore_silver"
+display_as = "minecraft:stone"
+drop_as = "minecraft:cobblestone"
+
+[[blocks.overrides]]
+target = "immersiveengineering:deepslate_ore_silver"
+display_as = "minecraft:deepslate"
+drop_as = "minecraft:cobbled_deepslate"
+
+[[blocks.overrides]]
+target = "immersiveengineering:ore_nickel"
+display_as = "minecraft:stone"
+drop_as = "minecraft:cobblestone"
+
+[[blocks.overrides]]
+target = "immersiveengineering:deepslate_ore_nickel"
+display_as = "minecraft:deepslate"
+drop_as = "minecraft:cobbled_deepslate"
+
+[[blocks.overrides]]
+target = "immersiveengineering:ore_uranium"
+display_as = "minecraft:stone"
+drop_as = "minecraft:cobblestone"
+
+[[blocks.overrides]]
+target = "immersiveengineering:deepslate_ore_uranium"
+display_as = "minecraft:deepslate"
+drop_as = "minecraft:cobbled_deepslate"

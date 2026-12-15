@@ -1,0 +1,15 @@
+{
+  "structure": "cataclysm:sunken_city",
+  "access_stage": "progressivestages:leviathan",
+  "default": true,
+  "search_radius_chunks": 768,
+  "exact_instance_gating": true,
+  "reset_enabled": true,
+  "reset_delay_ticks": 2400,
+  "completion": {
+    "type": "kill",
+    "entity": "cataclysm:the_leviathan",
+    "must_be_inside": true
+  },
+  "in_progress_stage": "progressivestages:leviathan_in_progress"
+}

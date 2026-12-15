@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:chesed_in_progress"
+display_name = "Chesed Arena Session"
+description = "Active boss encounter inside Chesed's arena."
+icon = "minecraft:compass"
+category = "Sessions"
+hidden = true

@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:farmer1"
+display_name = "Contract: Wheat Gather"
+description = "Active Snow Island Village contract."
+icon = "minecraft:wheat"
+category = "Village Contracts"
+hidden = true

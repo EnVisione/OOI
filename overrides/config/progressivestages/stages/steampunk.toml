@@ -1,0 +1,47 @@
+[stage]
+id = "progressivestages:steampunk"
+display_name = "Steampunk Foundation"
+description = "Basic Create and Create Deco machinery."
+icon = "create:cogwheel"
+category = "Tech Pioneering"
+hidden = true
+unlock_message = "&6&lSteampunk Age Unlocked!"
+
+[items]
+locked = [
+    "mod:create",
+    "mod:createdeco",
+]
+always_unlocked = [
+    "id:create:shaft",
+    "id:create:large_cogwheel",
+    "id:create:cogwheel",
+    "id:create:andesite_casing",
+    "id:create:gearbox",
+    "id:create:depot",
+    "id:create:belt_connector",
+    "id:create:water_wheel",
+    "id:create:large_water_wheel",
+    "id:create:hand_crank",
+    "id:create:mechanical_press",
+    "id:create:mechanical_mixer",
+    "id:create:wrench",
+    "id:create:basin",
+    "id:create:andesite_alloy",
+]
+
+[blocks]
+locked = [
+    "mod:create",
+    "mod:createdeco",
+]
+
+[[blocks.overrides]]
+target = "create:zinc_ore"
+display_as = "minecraft:stone"
+drop_as = "minecraft:cobblestone"
+
+[[blocks.overrides]]
+target = "create:deepslate_zinc_ore"
+display_as = "minecraft:deepslate"
+drop_as = "minecraft:cobbled_deepslate"

@@ -1,0 +1,14 @@
+{
+  "structure": "cataclysm:burning_arena",
+  "access_stage": "progressivestages:raidwin",
+  "default": true,
+  "search_radius_chunks": 512,
+  "exact_instance_gating": true,
+  "reset_enabled": true,
+  "reset_delay_ticks": 2400,
+  "completion": {
+    "type": "kill",
+    "entity": "cataclysm:ignis",
+    "must_be_inside": true
+  }
+}

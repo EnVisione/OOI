@@ -1,0 +1,8 @@
+[stage]
+id = "progressivestages:malkuth"
+display_name = "General Malkuth"
+description = "Access to General Malkuth's ocean arena."
+icon = "cataclysm:flame_eye"
+category = "Act II: Nomadic Era"
+hidden = true
+dependencies = ["progressivestages:raidwin"]

@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:leviathan"
+display_name = "The Leviathan"
+description = "Access to the Sunken City Leviathan confrontation."
+icon = "cataclysm:abyss_eye"
+category = "Act III: Origins"
+hidden = true

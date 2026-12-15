@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:mason2"
+display_name = "Contract: Mason Hoard"
+description = "Active Snow Island Village contract."
+icon = "minecraft:stone_bricks"
+category = "Village Contracts"
+hidden = true

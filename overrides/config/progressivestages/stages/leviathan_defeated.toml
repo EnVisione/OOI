@@ -1,0 +1,8 @@
+[stage]
+id = "progressivestages:leviathan_defeated"
+display_name = "Leviathan Vanquished"
+description = "Defeated the Leviathan and completed the campaign."
+icon = "over_stars_content:the_one_ring"
+category = "Act III: Origins"
+hidden = false
+dependencies = ["progressivestages:indestructium_forged"]

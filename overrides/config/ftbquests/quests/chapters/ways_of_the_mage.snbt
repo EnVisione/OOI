@@ -370,7 +370,7 @@
 			id: "1CAAA51858835244"
 			tasks: [{
 				id: "4ACD073FF1F4D20D"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:fire_knight_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:fire_knight_helmet" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -380,7 +380,7 @@
 			id: "1DD7F4B494B7B461"
 			tasks: [{
 				id: "3D7D8F0CFF89E663"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:fire_knight_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:fire_knight_chestplate" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -390,7 +390,7 @@
 			id: "2F08FAD691A71037"
 			tasks: [{
 				id: "52632F30CEB8D761"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:fire_knight_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:fire_knight_leggings" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -400,7 +400,7 @@
 			id: "6720F74830914A4E"
 			tasks: [{
 				id: "4834438070232C36"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:fire_knight_boots" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:fire_knight_boots" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -450,7 +450,7 @@
 			id: "03E6B4E01C7D7007"
 			tasks: [{
 				id: "18B804A547A66D15"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:lightning_knight_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:lightning_knight_helmet" }
 				type: "item"
 			}]
 			x: 12.0d
@@ -460,7 +460,7 @@
 			id: "2A0AD8ECC44809AE"
 			tasks: [{
 				id: "35180C947CDCB678"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:lightning_knight_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:lightning_knight_chestplate" }
 				type: "item"
 			}]
 			x: 12.0d
@@ -470,7 +470,7 @@
 			id: "2CEFB59958EC164E"
 			tasks: [{
 				id: "3F7FEDAB49DAF055"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:lightning_knight_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:lightning_knight_leggings" }
 				type: "item"
 			}]
 			x: 12.0d
@@ -480,7 +480,7 @@
 			id: "1ECCB5C165CD4E70"
 			tasks: [{
 				id: "71C041AB52817CEE"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:lightning_knight_boots" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:lightning_knight_boots" }
 				type: "item"
 			}]
 			x: 12.0d
@@ -580,7 +580,7 @@
 			id: "241E1CD1E3351CEA"
 			tasks: [{
 				id: "3E53ABFCDF2E6FB0"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:evocation_knight_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:evocation_knight_helmet" }
 				type: "item"
 			}]
 			x: 18.5d
@@ -590,7 +590,7 @@
 			id: "11DEF911EC1506DD"
 			tasks: [{
 				id: "29E7DF30626796B1"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:evocation_knight_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:evocation_knight_chestplate" }
 				type: "item"
 			}]
 			x: 18.5d
@@ -600,7 +600,7 @@
 			id: "47A49186072D50EC"
 			tasks: [{
 				id: "476901FC16761ED2"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:evocation_knight_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:evocation_knight_leggings" }
 				type: "item"
 			}]
 			x: 18.5d
@@ -610,7 +610,7 @@
 			id: "32C496FA11851EC4"
 			tasks: [{
 				id: "67843DF2C725EAEA"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:evocation_knight_boots" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:evocation_knight_boots" }
 				type: "item"
 			}]
 			x: 18.5d
@@ -710,7 +710,7 @@
 			id: "71668B8B1CED33F8"
 			tasks: [{
 				id: "1EF0D57A30809CE5"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ice_knight_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:ice_knight_helmet" }
 				type: "item"
 			}]
 			x: 19.5d
@@ -720,7 +720,7 @@
 			id: "45B9C173C092B8FC"
 			tasks: [{
 				id: "727E51443E76EA4B"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ice_knight_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:ice_knight_chestplate" }
 				type: "item"
 			}]
 			x: 19.5d
@@ -730,7 +730,7 @@
 			id: "7C92303198DF3E3B"
 			tasks: [{
 				id: "55AB9C46A9D51868"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ice_knight_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:ice_knight_leggings" }
 				type: "item"
 			}]
 			x: 19.5d
@@ -740,7 +740,7 @@
 			id: "59FD88EEE1358B71"
 			tasks: [{
 				id: "29BC7895233EB8D6"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ice_knight_boots" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:ice_knight_boots" }
 				type: "item"
 			}]
 			x: 19.5d
@@ -830,7 +830,7 @@
 			id: "5E6E22E8A2A20177"
 			tasks: [{
 				id: "3860A2FF134FAAB2"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ender_mage_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:ender_mage_helmet" }
 				type: "item"
 			}]
 			x: 24.0d
@@ -840,7 +840,7 @@
 			id: "30F86D967ECF6AC9"
 			tasks: [{
 				id: "2E9328AE319898AB"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ender_mage_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:ender_mage_chestplate" }
 				type: "item"
 			}]
 			x: 24.0d
@@ -850,7 +850,7 @@
 			id: "5366177E9B43D70D"
 			tasks: [{
 				id: "33659BA762426D2E"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ender_mage_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:ender_mage_leggings" }
 				type: "item"
 			}]
 			x: 24.0d
@@ -860,7 +860,7 @@
 			id: "4C029F84A935C19E"
 			tasks: [{
 				id: "4A41A8B2F578526F"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ender_mage_boots" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:ender_mage_boots" }
 				type: "item"
 			}]
 			x: 24.0d
@@ -970,7 +970,7 @@
 			id: "1F0669FD6E4BFBE3"
 			tasks: [{
 				id: "62299AE64A12ACF5"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:nature_knight_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:nature_knight_helmet" }
 				type: "item"
 			}]
 			x: 26.0d
@@ -980,7 +980,7 @@
 			id: "520E8A22928594D4"
 			tasks: [{
 				id: "70C301ED28B98617"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:nature_knight_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:nature_knight_chestplate" }
 				type: "item"
 			}]
 			x: 26.0d
@@ -990,7 +990,7 @@
 			id: "117153203081D6A6"
 			tasks: [{
 				id: "5B24298F78FC0207"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:nature_knight_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:nature_knight_leggings" }
 				type: "item"
 			}]
 			x: 26.0d
@@ -1000,7 +1000,7 @@
 			id: "2C5544A6D5C55B1F"
 			tasks: [{
 				id: "642561A3C925B030"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:nature_knight_boots" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:nature_knight_boots" }
 				type: "item"
 			}]
 			x: 26.0d
@@ -1040,7 +1040,7 @@
 			id: "1F771F97E68996E4"
 			tasks: [{
 				id: "7514CBFF33751FFB"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:evocation_twinblade" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:evocation_twinblade" }
 				type: "item"
 			}]
 			x: 19.5d
@@ -1169,7 +1169,7 @@
 			id: "29C864E142AFB714"
 			tasks: [{
 				id: "058B97DCD2B506F0"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ice_hammer" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:ice_hammer" }
 				type: "item"
 			}]
 			x: 20.5d
@@ -1179,7 +1179,7 @@
 			id: "561156071E7976D4"
 			tasks: [{
 				id: "4B46F3E9535C1657"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ender_sickle" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:ender_sickle" }
 				type: "item"
 			}]
 			x: 26.5d
@@ -1189,7 +1189,7 @@
 			id: "180430B5FD4DC813"
 			tasks: [{
 				id: "40143AA522ABABEF"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ender_staff" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:ender_staff" }
 				type: "item"
 			}]
 			x: 27.0d
@@ -1199,7 +1199,7 @@
 			id: "4281179BDD85B8AC"
 			tasks: [{
 				id: "4104E7339D75C458"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:fire_chakram" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:fire_chakram" }
 				type: "item"
 			}]
 			x: 13.0d
@@ -1209,7 +1209,7 @@
 			id: "3435AE919078003C"
 			tasks: [{
 				id: "051DFC951D3E698C"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:nature_spear" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:nature_spear" }
 				type: "item"
 			}]
 			x: 27.5d
@@ -1219,7 +1219,7 @@
 			id: "55F28FFDE46C8380"
 			tasks: [{
 				id: "55E5E1E33DB67969"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:lightning_bident" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:lightning_bident" }
 				type: "item"
 			}]
 			x: 15.0d
@@ -1229,7 +1229,7 @@
 			id: "005C8DDD453A4323"
 			tasks: [{
 				id: "5DD34763C7FB6F95"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:lightning_staff" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:lightning_staff" }
 				type: "item"
 			}]
 			x: 14.5d
@@ -1279,7 +1279,7 @@
 			id: "0163679D2E1B5863"
 			tasks: [{
 				id: "51D0CA959CEF8DC7"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:prismatic_knight_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:prismatic_knight_helmet" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -1289,7 +1289,7 @@
 			id: "62AAF019E35BB45E"
 			tasks: [{
 				id: "163A3E69424AB754"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:prismatic_knight_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:prismatic_knight_chestplate" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -1299,7 +1299,7 @@
 			id: "2A6A3A61408C46C2"
 			tasks: [{
 				id: "395D29F6A73BD51D"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:prismatic_knight_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:prismatic_knight_leggings" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -1309,7 +1309,7 @@
 			id: "680069D3624511FE"
 			tasks: [{
 				id: "221733DEE0C30643"
-				item: { components: { "ftbquests:missing_item": "crystal_chronicles:prismatic_knight_boots" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "crystal_chronicles:prismatic_knight_boots" }
 				type: "item"
 			}]
 			x: 6.5d

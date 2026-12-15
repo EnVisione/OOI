@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:armorer1"
+display_name = "Contract: Armor Help"
+description = "Active Snow Island Village contract."
+icon = "minecraft:iron_chestplate"
+category = "Village Contracts"
+hidden = true

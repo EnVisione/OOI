@@ -1,0 +1,8 @@
+[stage]
+id = "progressivestages:indestructium_forged"
+display_name = "Indestructium Forged"
+description = "Forged Indestructium in the Arc Furnace."
+icon = "over_stars_content:indestructium_ingot"
+category = "Act III: Origins"
+hidden = false
+dependencies = ["progressivestages:void_unlocked"]

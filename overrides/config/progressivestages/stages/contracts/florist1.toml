@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:florist1"
+display_name = "Contract: Flower Hunt"
+description = "Active Snow Island Village contract."
+icon = "minecraft:poppy"
+category = "Village Contracts"
+hidden = true

@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:armorer2"
+display_name = "Contract: Guards Equipment"
+description = "Active Snow Island Village contract."
+icon = "minecraft:iron_helmet"
+category = "Village Contracts"
+hidden = true

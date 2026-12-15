@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:mason1"
+display_name = "Contract: Masons Equipment"
+description = "Active Snow Island Village contract."
+icon = "minecraft:stonecutter"
+category = "Village Contracts"
+hidden = true

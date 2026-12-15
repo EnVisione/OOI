@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "villager_quest"
-	group: ""
+	group: "1F4A8B9C0D2E3F41"
 	hide_quest_details_until_startable: true
 	hide_quest_until_deps_visible: true
 	id: "1411396F4FF835D7"
@@ -17,7 +17,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/gamestage remove @p farmer1 true"
+					command: "/stage revoke @p farmer1"
 					id: "464FF3C64E88A4C7"
 					permission_level: 2
 					silent: true
@@ -42,13 +42,7 @@
 					auto: "enabled"
 					count: 3
 					id: "027ABCEDEDCCE9D7"
-					item: {
-						components: {
-							"ftbquests:missing_item": "quest_token_api:quest_token"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:dungeon_token" }
 					type: "item"
 				}
 				{

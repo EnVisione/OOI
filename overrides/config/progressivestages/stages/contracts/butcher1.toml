@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:butcher1"
+display_name = "Contract: Butchers Equipment"
+description = "Active Snow Island Village contract."
+icon = "minecraft:iron_axe"
+category = "Village Contracts"
+hidden = true

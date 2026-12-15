@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:librarian1"
+display_name = "Contract: Library Restock"
+description = "Active Snow Island Village contract."
+icon = "minecraft:bookshelf"
+category = "Village Contracts"
+hidden = true

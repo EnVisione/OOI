@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:geburah"
+display_name = "Arbiter Geburah"
+description = "Access to Geburah's arena."
+icon = "over_stars_content:charged_eye"
+category = "Act III: Origins"
+hidden = true

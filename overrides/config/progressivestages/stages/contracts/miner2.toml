@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:miner2"
+display_name = "Contract: Mining Trip"
+description = "Active Snow Island Village contract."
+icon = "minecraft:raw_iron"
+category = "Village Contracts"
+hidden = true

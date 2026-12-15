@@ -1,4 +1,0 @@
-[[interactions]]
-type = "item_on_entity"
-held_item = "minecraft:spectral_arrow"
-target_entity = "all:*"

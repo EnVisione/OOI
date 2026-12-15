@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:hunter1"
+display_name = "Contract: Basic Hunting"
+description = "Active Snow Island Village contract."
+icon = "minecraft:bow"
+category = "Village Contracts"
+hidden = true

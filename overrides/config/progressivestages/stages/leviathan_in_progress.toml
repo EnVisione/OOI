@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:leviathan_in_progress"
+display_name = "Leviathan Arena Session"
+description = "Active boss encounter inside the Sunken City."
+icon = "minecraft:compass"
+category = "Sessions"
+hidden = true

@@ -28,7 +28,8 @@ OVERRIDE_JARS = {
     "over_stars_content-1.0.jar",
     "progressivequests-1.0.0.jar",
     "progressiveskills-1.0-SNAPSHOT.jar",
-    "quest_token_api-1.0-SNAPSHOT.jar",
+    "quest_token_api-1.0.0.jar",
+    "progressivestages-3.2.1.jar",
 }
 
 BUILTIN_PROVIDERS = {

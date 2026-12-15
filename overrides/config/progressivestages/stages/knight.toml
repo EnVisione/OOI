@@ -1,0 +1,8 @@
+[stage]
+id = "progressivestages:knight"
+display_name = "Path of the Knight"
+description = "Trained in the martial ways of the Ancient Samurai."
+icon = "armageddon_mod:colossal_shield"
+category = "Identity"
+hidden = false
+dependencies = ["progressivestages:villageaccept"]

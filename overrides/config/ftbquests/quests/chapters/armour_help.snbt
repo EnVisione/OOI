@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "armour_help"
-	group: ""
+	group: "1F4A8B9C0D2E3F41"
 	hide_quest_details_until_startable: true
 	hide_quest_until_deps_visible: true
 	id: "1E58BDF05D8F18CC"
@@ -19,7 +19,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/gamestage remove @p armorer1 true"
+					command: "/stage revoke @p armorer1"
 					id: "3BC0AF9A024E3974"
 					permission_level: 2
 					silent: true
@@ -35,7 +35,7 @@
 				}
 				{
 					auto: "invisible"
-					command: "/tellraw @r {\"text\":\"Thanks alot! Here's your rewards.\",\"color\":\"white\",\"bold\":true}"
+					command: "/tellraw @p {\"text\":\"Thanks alot! Here's your rewards.\",\"color\":\"white\",\"bold\":true}"
 					id: "61B50F9A6E18325E"
 					permission_level: 2
 					type: "command"
@@ -44,13 +44,7 @@
 					auto: "enabled"
 					count: 7
 					id: "294FBF9CDE9B008D"
-					item: {
-						components: {
-							"ftbquests:missing_item": "quest_token_api:quest_token"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:dungeon_token" }
 					type: "item"
 				}
 				{

@@ -3,7 +3,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "butchers_order"
-	group: ""
+	group: "1F4A8B9C0D2E3F41"
 	id: "6F76154BB734A21F"
 	images: [ ]
 	order_index: 10
@@ -18,7 +18,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/gamestage remove @p butcher2 true"
+					command: "/stage revoke @p butcher2"
 					id: "2D527DE9F817C1DC"
 					permission_level: 2
 					silent: true
@@ -43,13 +43,7 @@
 					auto: "enabled"
 					count: 4
 					id: "11B211824773C43B"
-					item: {
-						components: {
-							"ftbquests:missing_item": "quest_token_api:quest_token"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:dungeon_token" }
 					type: "item"
 				}
 				{

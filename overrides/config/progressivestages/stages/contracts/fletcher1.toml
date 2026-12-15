@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:fletcher1"
+display_name = "Contract: Fletcher Resources"
+description = "Active Snow Island Village contract."
+icon = "minecraft:fletching_table"
+category = "Village Contracts"
+hidden = true

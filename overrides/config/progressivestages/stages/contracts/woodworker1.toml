@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:woodworker1"
+display_name = "Contract: Wood Harvest"
+description = "Active Snow Island Village contract."
+icon = "minecraft:oak_log"
+category = "Village Contracts"
+hidden = true

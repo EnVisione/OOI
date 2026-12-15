@@ -1,0 +1,8 @@
+[stage]
+id = "progressivestages:advancedsteampunk"
+display_name = "Inventive Age"
+description = "Unlocked brass automation and aerial propulsion."
+icon = "create:precision_mechanism"
+category = "Tech Pioneering"
+hidden = false
+dependencies = ["progressivestages:steampunk1"]

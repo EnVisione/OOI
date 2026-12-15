@@ -3,7 +3,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "massive_harvest"
-	group: ""
+	group: "1F4A8B9C0D2E3F41"
 	id: "199A43A3AAC25840"
 	images: [ ]
 	order_index: 6
@@ -18,7 +18,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/gamestage remove @p farmer4 true"
+					command: "/stage revoke @p farmer4"
 					id: "54C5F9315FB5DFBE"
 					permission_level: 2
 					silent: true
@@ -43,13 +43,7 @@
 					auto: "enabled"
 					count: 9
 					id: "0A62A124686E360A"
-					item: {
-						components: {
-							"ftbquests:missing_item": "quest_token_api:quest_token"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:dungeon_token" }
 					type: "item"
 				}
 				{

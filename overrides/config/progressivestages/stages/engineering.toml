@@ -1,0 +1,8 @@
+[stage]
+id = "progressivestages:engineering"
+display_name = "Industrial Age"
+description = "Unlocked heavy Immersive Engineering machinery."
+icon = "immersiveengineering:transformer_hv"
+category = "Tech Pioneering"
+hidden = false
+dependencies = ["progressivestages:advancedsteampunk"]

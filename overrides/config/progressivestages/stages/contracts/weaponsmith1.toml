@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:weaponsmith1"
+display_name = "Contract: Guards Weapons"
+description = "Active Snow Island Village contract."
+icon = "minecraft:iron_sword"
+category = "Village Contracts"
+hidden = true

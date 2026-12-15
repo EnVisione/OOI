@@ -3,7 +3,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "guards_equipment"
-	group: ""
+	group: "1F4A8B9C0D2E3F41"
 	id: "0259B5F85C167569"
 	images: [ ]
 	order_index: 8
@@ -18,7 +18,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/gamestage remove @p armorer2 true"
+					command: "/stage revoke @p armorer2"
 					id: "7ECCE2941EA08E32"
 					permission_level: 2
 					silent: true
@@ -42,13 +42,7 @@
 					auto: "enabled"
 					count: 5
 					id: "65444E8F754D30B2"
-					item: {
-						components: {
-							"ftbquests:missing_item": "quest_token_api:quest_token"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:dungeon_token" }
 					type: "item"
 				}
 				{

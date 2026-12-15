@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:fisherman1"
+display_name = "Contract: Fishing Help"
+description = "Active Snow Island Village contract."
+icon = "minecraft:fishing_rod"
+category = "Village Contracts"
+hidden = true

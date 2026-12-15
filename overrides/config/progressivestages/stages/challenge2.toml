@@ -1,0 +1,53 @@
+[stage]
+id = "progressivestages:challenge2"
+display_name = "Engineering Challenge 2"
+description = "Brass automation and railway unlocks."
+icon = "create:mechanical_crafter"
+category = "Tech Pioneering"
+hidden = true
+
+[items]
+locked = [
+    "mod:create_sa",
+    "mod:create_connected",
+    "id:create:brass_tunnel",
+    "id:create:brass_funnel",
+    "id:create:flywheel",
+    "id:create:brass_hand",
+    "id:create:brass_sheet",
+    "id:create:deployer",
+    "id:create:precision_mechanism",
+    "id:create:rotation_speed_controller",
+    "id:create:mechanical_arm",
+    "id:create:brass_casing",
+    "id:create:railway_casing",
+    "tag:create:tracks",
+    "id:create:track_station",
+    "id:create:controls",
+    "id:create:track_signal",
+    "id:create:track_observer",
+    "id:create:mechanical_crafter",
+]
+
+[blocks]
+locked = [
+    "mod:create_sa",
+    "mod:create_connected",
+    "id:create:brass_tunnel",
+    "id:create:brass_funnel",
+    "id:create:flywheel",
+    "id:create:brass_hand",
+    "id:create:brass_sheet",
+    "id:create:deployer",
+    "id:create:precision_mechanism",
+    "id:create:rotation_speed_controller",
+    "id:create:mechanical_arm",
+    "id:create:brass_casing",
+    "id:create:railway_casing",
+    "tag:create:tracks",
+    "id:create:track_station",
+    "id:create:controls",
+    "id:create:track_signal",
+    "id:create:track_observer",
+    "id:create:mechanical_crafter",
+]

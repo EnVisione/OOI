@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:toolsmith1"
+display_name = "Contract: Tools Restock"
+description = "Active Snow Island Village contract."
+icon = "minecraft:iron_pickaxe"
+category = "Village Contracts"
+hidden = true

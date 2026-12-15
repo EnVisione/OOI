@@ -3,7 +3,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "masons_equipment"
-	group: ""
+	group: "1F4A8B9C0D2E3F41"
 	id: "4F17293073FFB85C"
 	images: [ ]
 	order_index: 15
@@ -18,7 +18,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/gamestage remove @p mason1 true"
+					command: "/stage revoke @p mason1"
 					id: "1F0E6D203D760BE6"
 					permission_level: 2
 					type: "command"
@@ -42,13 +42,7 @@
 					auto: "enabled"
 					count: 3
 					id: "5889915D13C679FC"
-					item: {
-						components: {
-							"ftbquests:missing_item": "quest_token_api:quest_token"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:dungeon_token" }
 					type: "item"
 				}
 				{

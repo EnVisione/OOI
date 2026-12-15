@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:woodworker2"
+display_name = "Contract: Forester Mission"
+description = "Active Snow Island Village contract."
+icon = "minecraft:spruce_log"
+category = "Village Contracts"
+hidden = true

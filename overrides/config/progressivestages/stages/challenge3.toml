@@ -1,0 +1,23 @@
+[stage]
+id = "progressivestages:challenge3"
+display_name = "Engineering Challenge 3"
+description = "Create Aeronautics, Simulated, Offroad, and Additions."
+icon = "create:propeller"
+category = "Tech Pioneering"
+hidden = true
+
+[items]
+locked = [
+    "mod:simulated",
+    "mod:aeronautics",
+    "mod:offroad",
+    "mod:createaddition",
+]
+
+[blocks]
+locked = [
+    "mod:simulated",
+    "mod:aeronautics",
+    "mod:offroad",
+    "mod:createaddition",
+]

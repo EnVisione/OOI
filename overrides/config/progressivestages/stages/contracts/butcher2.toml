@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:butcher2"
+display_name = "Contract: Butchers Order"
+description = "Active Snow Island Village contract."
+icon = "minecraft:cooked_beef"
+category = "Village Contracts"
+hidden = true

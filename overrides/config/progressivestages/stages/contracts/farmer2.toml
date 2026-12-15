@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:farmer2"
+display_name = "Contract: Vegetable Harvest"
+description = "Active Snow Island Village contract."
+icon = "minecraft:carrot"
+category = "Village Contracts"
+hidden = true

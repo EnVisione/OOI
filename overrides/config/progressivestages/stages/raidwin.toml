@@ -1,0 +1,8 @@
+[stage]
+id = "progressivestages:raidwin"
+display_name = "Village Defender"
+description = "Defended the Snow Island Village against the raid."
+icon = "minecraft:shield"
+category = "Act I: Village"
+hidden = false
+dependencies = ["progressivestages:villageaccept"]

@@ -3,7 +3,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "projectile_weaponary"
-	group: ""
+	group: "1F4A8B9C0D2E3F41"
 	id: "3E95F118B09D4176"
 	images: [ ]
 	order_index: 13
@@ -18,7 +18,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/gamestage remove @p fletcher2 true"
+					command: "/stage revoke @p fletcher2"
 					id: "0AE060FBC2CBDF7A"
 					permission_level: 2
 					type: "command"
@@ -42,13 +42,7 @@
 					auto: "enabled"
 					count: 5
 					id: "1DCBCCE4AD4F2067"
-					item: {
-						components: {
-							"ftbquests:missing_item": "quest_token_api:quest_token"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:dungeon_token" }
 					type: "item"
 				}
 				{

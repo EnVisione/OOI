@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:farmer4"
+display_name = "Contract: Massive Harvest"
+description = "Active Snow Island Village contract."
+icon = "minecraft:hay_block"
+category = "Village Contracts"
+hidden = true

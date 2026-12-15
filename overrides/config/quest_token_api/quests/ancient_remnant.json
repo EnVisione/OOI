@@ -1,0 +1,14 @@
+{
+  "structure": "cataclysm:cursed_pyramid",
+  "access_stage": "progressivestages:geburah",
+  "default": true,
+  "search_radius_chunks": 512,
+  "exact_instance_gating": true,
+  "reset_enabled": true,
+  "reset_delay_ticks": 2400,
+  "completion": {
+    "type": "kill",
+    "entity": "cataclysm:ancient_remnant",
+    "must_be_inside": true
+  }
+}

@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:steampunk1"
+display_name = "Steampunk Age"
+description = "Unlocked Create and Steampunk engineering."
+icon = "create:cogwheel"
+category = "Tech Pioneering"
+hidden = false

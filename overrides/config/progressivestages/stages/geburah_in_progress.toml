@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:geburah_in_progress"
+display_name = "Geburah Arena Session"
+description = "Active boss encounter inside Geburah's arena."
+icon = "minecraft:compass"
+category = "Sessions"
+hidden = true

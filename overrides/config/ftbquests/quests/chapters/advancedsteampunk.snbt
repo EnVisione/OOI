@@ -27,13 +27,7 @@
 			id: "35273910A108EE57"
 			rewards: [{
 				id: "47A41AFFF48D6E3A"
-				item: {
-					components: {
-						"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-					}
-					count: 1
-					id: "ftbquests:missing_item"
-				}
+				item: { count: 1, id: "over_stars_content:steampunk_token" }
 				type: "item"
 			}]
 			shape: "diamond"
@@ -50,13 +44,7 @@
 			id: "462F7AAC6CBBC240"
 			rewards: [{
 				id: "48BF8809D1ACFA43"
-				item: {
-					components: {
-						"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-					}
-					count: 1
-					id: "ftbquests:missing_item"
-				}
+				item: { count: 1, id: "over_stars_content:steampunk_token" }
 				type: "item"
 			}]
 			shape: "diamond"
@@ -91,13 +79,7 @@
 				}
 				{
 					id: "043FA30C0FA22345"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -120,13 +102,7 @@
 				}
 				{
 					id: "5B384E86EBD301B0"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -149,13 +125,7 @@
 				}
 				{
 					id: "310EE0E20386E019"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -178,13 +148,7 @@
 				}
 				{
 					id: "082BFFB97EEF5EFF"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -209,13 +173,7 @@
 				}
 				{
 					id: "10A6D0DAD96C1407"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -240,13 +198,7 @@
 				}
 				{
 					id: "263F3F23A08977D7"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -271,13 +223,7 @@
 				}
 				{
 					id: "6B1A37FA7DE7D715"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -296,13 +242,7 @@
 			id: "61F42461FD8A9B70"
 			rewards: [{
 				id: "63072FB390229069"
-				item: {
-					components: {
-						"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-					}
-					count: 1
-					id: "ftbquests:missing_item"
-				}
+				item: { count: 1, id: "over_stars_content:steampunk_token" }
 				type: "item"
 			}]
 			tasks: [{
@@ -337,13 +277,7 @@
 				}
 				{
 					id: "08B2A15B905445C6"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -366,13 +300,7 @@
 				}
 				{
 					id: "31A61BA45D3A1939"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -395,13 +323,7 @@
 				}
 				{
 					id: "7C300A3CFB8810BD"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -424,13 +346,7 @@
 				}
 				{
 					id: "29E09C1647C2FB04"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -454,13 +370,7 @@
 				}
 				{
 					id: "2BBC693287815C15"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -483,13 +393,7 @@
 				}
 				{
 					id: "4982AA463D25124E"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -512,13 +416,7 @@
 				}
 				{
 					id: "4D1F69636A5503BB"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -587,13 +485,7 @@
 			id: "681579AD7F5AC37C"
 			rewards: [{
 				id: "277A759AFDE6EB08"
-				item: {
-					components: {
-						"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-					}
-					count: 1
-					id: "ftbquests:missing_item"
-				}
+				item: { count: 1, id: "over_stars_content:steampunk_token" }
 				type: "item"
 			}]
 			shape: "diamond"
@@ -610,13 +502,7 @@
 			id: "1F02001A18D7EC0F"
 			rewards: [{
 				id: "420296EEBCD0F4D4"
-				item: {
-					components: {
-						"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-					}
-					count: 1
-					id: "ftbquests:missing_item"
-				}
+				item: { count: 1, id: "over_stars_content:steampunk_token" }
 				type: "item"
 			}]
 			shape: "diamond"
@@ -633,13 +519,7 @@
 			id: "719B9FC84F2236EB"
 			rewards: [{
 				id: "1A3B0AB3A0749E4B"
-				item: {
-					components: {
-						"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-					}
-					count: 1
-					id: "ftbquests:missing_item"
-				}
+				item: { count: 1, id: "over_stars_content:steampunk_token" }
 				type: "item"
 			}]
 			shape: "rsquare"
@@ -656,13 +536,7 @@
 			id: "6D9CA72CFD747468"
 			rewards: [{
 				id: "2283948870E4A98B"
-				item: {
-					components: {
-						"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-					}
-					count: 1
-					id: "ftbquests:missing_item"
-				}
+				item: { count: 1, id: "over_stars_content:steampunk_token" }
 				type: "item"
 			}]
 			shape: "diamond"
@@ -680,13 +554,7 @@
 			id: "71A14291AB15D7C0"
 			rewards: [{
 				id: "7C156BB475A32484"
-				item: {
-					components: {
-						"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-					}
-					count: 1
-					id: "ftbquests:missing_item"
-				}
+				item: { count: 1, id: "over_stars_content:steampunk_token" }
 				type: "item"
 			}]
 			shape: "rsquare"
@@ -711,13 +579,7 @@
 			id: "00E5292632D5ED21"
 			rewards: [{
 				id: "7C15A9DFF18150D5"
-				item: {
-					components: {
-						"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-					}
-					count: 1
-					id: "ftbquests:missing_item"
-				}
+				item: { count: 1, id: "over_stars_content:steampunk_token" }
 				type: "item"
 			}]
 			shape: "diamond"
@@ -734,13 +596,7 @@
 			id: "2DA9205BD2B692E0"
 			rewards: [{
 				id: "02960553AEFF11E9"
-				item: {
-					components: {
-						"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-					}
-					count: 1
-					id: "ftbquests:missing_item"
-				}
+				item: { count: 1, id: "over_stars_content:steampunk_token" }
 				type: "item"
 			}]
 			shape: "diamond"
@@ -757,13 +613,7 @@
 			id: "2CF528121A6B8B9D"
 			rewards: [{
 				id: "08BBF5EF259DBFF7"
-				item: {
-					components: {
-						"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-					}
-					count: 1
-					id: "ftbquests:missing_item"
-				}
+				item: { count: 1, id: "over_stars_content:steampunk_token" }
 				type: "item"
 			}]
 			shape: "rsquare"
@@ -780,13 +630,7 @@
 			id: "45AAB4C0442289FD"
 			rewards: [{
 				id: "60614C80AC0BAF2E"
-				item: {
-					components: {
-						"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-					}
-					count: 1
-					id: "ftbquests:missing_item"
-				}
+				item: { count: 1, id: "over_stars_content:steampunk_token" }
 				type: "item"
 			}]
 			shape: "hexagon"
@@ -810,13 +654,7 @@
 				}
 				{
 					id: "1877AB5AA8F132DC"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -847,13 +685,7 @@
 				}
 				{
 					id: "29389EAD6E461EAD"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -884,13 +716,7 @@
 				}
 				{
 					id: "26EECAA953D5E871"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -913,13 +739,7 @@
 				}
 				{
 					id: "24AC7690CC901D15"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -942,13 +762,7 @@
 				}
 				{
 					id: "0C4C267E3CC7E1CE"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -972,13 +786,7 @@
 				}
 				{
 					id: "6BEBD5CD60FBEB5B"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -1014,13 +822,7 @@
 				}
 				{
 					id: "0C45A27DCA2D2398"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -1056,13 +858,7 @@
 				}
 				{
 					id: "6179D4A6217633A7"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -1127,13 +923,7 @@
 				}
 				{
 					id: "482021FCD8EA4CF5"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -1157,13 +947,7 @@
 				}
 				{
 					id: "196252161FA62DF1"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -1187,13 +971,7 @@
 				}
 				{
 					id: "0663BE6DCA0C6A5E"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -1217,13 +995,7 @@
 				}
 				{
 					id: "4A42D9CF4A6C1C22"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -1247,13 +1019,7 @@
 				}
 				{
 					id: "4784D04C15BB6C89"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]
@@ -1284,13 +1050,7 @@
 				}
 				{
 					id: "6A628F4BBD6F5E7B"
-					item: {
-						components: {
-							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:steampunk_token" }
 					type: "item"
 				}
 			]

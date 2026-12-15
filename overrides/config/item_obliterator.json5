@@ -23,7 +23,6 @@
     "reliquified_irons_spells_and_spellbooks:bloody_voodoo_doll",
     "reliquified_irons_spells_and_spellbooks:cloak_of_the_bloody_feather",
     "reliquified_irons_spells_and_spellbooks:dragon_blood_vial",
-    "irons_spellbooks:blood_staff",
     "irons_spellbooks:cultist_helmet",
     "irons_spellbooks:cultist_chestplate",
     "irons_spellbooks:cultist_leggings",
@@ -41,19 +40,16 @@
   // Items here will not be able to be right-clicked (Interact)
   //    Example: minecraft:apple
   "only_disable_interactions": [
-    "examplemod:example_item"
   ],
   // -----------------------------------------------------------
   // Items here will not be able to be used to attack
   //    Example: minecraft:diamond_sword
   "only_disable_attacks": [
-    "examplemod:example_item"
   ],
   // -----------------------------------------------------------
   // Items here will get their recipes disabled
   // Keep in mind this already is applied to blacklisted items
   "only_disable_recipes": [
-    "examplemod:example_item"
   ],
   // -----------------------------------------------------------
   // If true, the mod will use a hashset to handle the blacklisted items

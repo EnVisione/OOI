@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:toolsmith2"
+display_name = "Contract: Expensive Tools"
+description = "Active Snow Island Village contract."
+icon = "minecraft:diamond_pickaxe"
+category = "Village Contracts"
+hidden = true

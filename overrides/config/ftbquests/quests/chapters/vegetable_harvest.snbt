@@ -3,7 +3,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "vegetable_harvest"
-	group: ""
+	group: "1F4A8B9C0D2E3F41"
 	hide_quest_details_until_startable: true
 	hide_quest_until_deps_visible: true
 	id: "47C2F9146C25D7E4"
@@ -18,7 +18,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/gamestage remove @p farmer2 true"
+					command: "/stage revoke @p farmer2"
 					id: "37391D3D78E381BA"
 					permission_level: 2
 					silent: true
@@ -43,13 +43,7 @@
 					auto: "enabled"
 					count: 5
 					id: "57B65BE733426383"
-					item: {
-						components: {
-							"ftbquests:missing_item": "quest_token_api:quest_token"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
+					item: { count: 1, id: "over_stars_content:dungeon_token" }
 					type: "item"
 				}
 				{

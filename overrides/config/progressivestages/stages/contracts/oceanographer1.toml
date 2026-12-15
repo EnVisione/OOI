@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:oceanographer1"
+display_name = "Contract: Aquatic Gather"
+description = "Active Snow Island Village contract."
+icon = "minecraft:prismarine_shard"
+category = "Village Contracts"
+hidden = true

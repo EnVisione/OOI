@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:void_unlocked"
+display_name = "Voidscape Access"
+description = "Defeated Void Blossom and unlocked the Void."
+icon = "over_stars_content:activated_obsidianite"
+category = "Act III: Origins"
+hidden = false

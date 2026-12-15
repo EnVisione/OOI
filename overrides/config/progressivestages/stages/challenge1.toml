@@ -1,0 +1,57 @@
+[stage]
+id = "progressivestages:challenge1"
+display_name = "Engineering Challenge 1"
+description = "Steam power and copper processing unlocks."
+icon = "create:steam_engine"
+category = "Tech Pioneering"
+hidden = true
+
+[items]
+locked = [
+    "mod:copycats",
+    "mod:create_dragons_plus",
+    "mod:create_enchantment_industry",
+    "id:create:copper_casing",
+    "id:create:copper_sheet",
+    "id:create:package_frogport",
+    "id:create:item_vault",
+    "id:create:packager",
+    "id:create:repackager",
+    "id:create:schematicannon",
+    "id:create:empty_schematic",
+    "id:create:schematic_table",
+    "id:create:steam_engine",
+    "id:create:steam_whistle",
+    "id:create:weighted_ejector",
+    "id:create:rope_pulley",
+    "id:create:speedometer",
+    "id:create:cart_assembler",
+    "id:create:stressometer",
+    "id:create:mechanical_piston",
+    "id:create:sticky_mechanical_piston",
+]
+
+[blocks]
+locked = [
+    "mod:copycats",
+    "mod:create_dragons_plus",
+    "mod:create_enchantment_industry",
+    "id:create:copper_casing",
+    "id:create:copper_sheet",
+    "id:create:package_frogport",
+    "id:create:item_vault",
+    "id:create:packager",
+    "id:create:repackager",
+    "id:create:schematicannon",
+    "id:create:empty_schematic",
+    "id:create:schematic_table",
+    "id:create:steam_engine",
+    "id:create:steam_whistle",
+    "id:create:weighted_ejector",
+    "id:create:rope_pulley",
+    "id:create:speedometer",
+    "id:create:cart_assembler",
+    "id:create:stressometer",
+    "id:create:mechanical_piston",
+    "id:create:sticky_mechanical_piston",
+]

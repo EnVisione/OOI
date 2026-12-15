@@ -1,1 +1,0 @@
-{"transactionId":"20260719005636076_5ed0bc75","actor":"5ed0bc75-0369-4358-b5fc-f5f64068fb23","timestamp":1784422596213,"beforeRevision":1,"afterRevision":2,"changedFiles":["stages/pack_test/progression.toml","stages/pack_test/rules.toml","stages/pack_test/stage.toml"],"committed":true,"explanation":"Committed"}

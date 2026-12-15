@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:chesed"
+display_name = "General Chesed"
+description = "Access to Chesed's arena."
+icon = "cataclysm:abyss_eye"
+category = "Act III: Origins"
+hidden = true

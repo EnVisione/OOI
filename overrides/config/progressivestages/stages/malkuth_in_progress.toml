@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:malkuth_in_progress"
+display_name = "Malkuth Arena Session"
+description = "Active boss encounter inside Malkuth's arena."
+icon = "minecraft:compass"
+category = "Sessions"
+hidden = true
