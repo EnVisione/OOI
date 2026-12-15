@@ -1,0 +1,16 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:ice_spikes",
+  "features": [
+    "minecraft:ore_copper",
+    "minecraft:ore_gold",
+    "minecraft:ore_diamond",
+    "create:zinc_ore",
+    "immersiveengineering:bauxite",
+    "immersiveengineering:lead",
+    "immersiveengineering:nickel",
+    "immersiveengineering:silver",
+    "immersiveengineering:uranium"
+  ],
+  "step": "underground_ores"
+}

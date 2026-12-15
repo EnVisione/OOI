@@ -6,3 +6,8 @@ icon = "over_stars_content:indestructium_ingot"
 category = "Act III: Origins"
 hidden = false
 dependencies = ["progressivestages:void_unlocked"]
+
+[[triggers]]
+type = "has_item"
+item = "over_stars_content:indestructium_ingot"
+count = 1
