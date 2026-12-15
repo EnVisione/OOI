@@ -1,22 +1,18 @@
-filename = 'Quest-Kill-Task-neoforge-0.3.1+1.21.1.jar'
+filename = 'Quest-Kill-Task-neoforge-0.4.2-1.21.1.jar'
 name = 'Quests Kill Task Tweaks'
 side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'Neoforge-0.3.1+1.21.1'
+x-prismlauncher-version-number = 'Neoforge-0.4.2+1.21.1'
 
 [download]
-hash = 'a8d9ccce4f1c893fa61d4984ccf09620924d074e'
+hash = 'dcf1e03d7f06b414b39ccd374f80ef4394f83424'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 6692790
+file-id = 9824033
 project-id = 1161828
-
-[[x-prismlauncher-dependencies]]
-addonId = '289412'
-type = 'REQUIRED'

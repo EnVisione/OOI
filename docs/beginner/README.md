@@ -1,3 +1,28 @@
 # Origins of Indestructium — Beginner Guide
 
-Step-by-step installation and launch guide for Prism Launcher on Minecraft `1.21.1` (NeoForge `21.1.264`).
+Welcome to **Origins of Indestructium** (Minecraft `1.21.1`, NeoForge `21.1.264`), the successor modpack to Over Stars. This guide walks you through installing and launching the modpack in Prism Launcher step by step.
+
+## 1. Installing in Prism Launcher
+
+1. Open **Prism Launcher**.
+2. Click **Add Instance** -> **Import** and select the exported modpack archive (or check out `beta/neoforge-1.21.1/1.0.0` and sync `manifest.json` + `overrides/`).
+3. Wait for Prism Launcher to finish downloading all `241` CurseForge mods, `6` resource packs, and shaders, and ensure the `4` custom pack JARs (`over_stars_content-1.0.jar`, `progressivequests-1.0.0.jar`, `progressiveskills-1.0-SNAPSHOT.jar`, `quest_token_api-1.0-SNAPSHOT.jar`) are present in `minecraft/mods/`.
+
+## 2. Setting Up Java & Memory (RAM)
+
+1. Right-click the **Origins of Indestructium** instance and click **Edit**.
+2. Under **Version**, confirm **Minecraft `1.21.1`** and **NeoForge `21.1.264`** are selected.
+3. Open **Settings** -> **Java** and select **Java `21`** (tested with Microsoft OpenJDK `21.0.7`).
+4. Open **Settings** -> **Memory** and set:
+   - **Minimum memory allocation:** `1024 MiB`
+   - **Maximum memory allocation:** `7136 MiB` minimum (`10240 MiB` recommended if you enable shaders such as `ComplementaryReimagined_r5.10.1.zip` + Euphoria Patches).
+5. Click **Close** and press **Launch**.
+
+## 3. Do Not Blindly Auto-Update Pinned Mods
+
+Several mods in this pack are intentionally pinned to specific `1.21.1` NeoForge builds so custom video cutscenes, UI layouts, Curios slots, Sodium rendering, and Sable physics work together without crashes. See [`docs/general/README.md`](../general/README.md) before manually updating any mod inside Prism Launcher.
+
+## 4. Starting Progression
+
+- Open **FTB Quests** (`39` chapters, `758` quests across `4` chapter groups) or **Progressive Quests** to begin.
+- Tech, magic, and combat progression are gated by **ProgressiveStages** and **ProgressiveSkills** alongside **KubeJS** recipes (`config/ProgressiveStages/stages/` and `kubejs/server_scripts/`).

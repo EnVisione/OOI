@@ -1,7 +1,6 @@
 filename = 'curios-neoforge-9.5.1+1.21.1.jar'
 name = 'Curios API'
 side = ''
-x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.21.1' ]

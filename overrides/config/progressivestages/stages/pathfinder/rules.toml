@@ -1,0 +1,6 @@
+[[rules]]
+id = "showcase:lock_structures_1686881087"
+effect = "lock"
+action = "enter"
+priority = 328
+targets.structures = ["minecraft:ancient_city"]

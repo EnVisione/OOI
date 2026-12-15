@@ -1,19 +1,18 @@
-filename = 'c2me-neoforge-mc1.21.1-0.4.0-alpha.0.123.jar'
+filename = 'c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar'
 name = 'Concurrent Chunk Management Engine'
 side = 'both'
-x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Alpha'
-x-prismlauncher-version-number = '0.4.0-alpha.0.123 backport devbuild for 1.21.1'
+x-prismlauncher-version-number = '0.4.0-alpha.0.124 backport devbuild for 1.21.1'
 
 [download]
-hash = '50fe2e38c6369b51e4dee1106d0295185e6251c4'
+hash = '469497c209e77742a85020845a361851f14d99e2'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9131675
+file-id = 9344813
 project-id = 533097

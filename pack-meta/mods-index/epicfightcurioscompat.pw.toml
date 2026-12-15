@@ -1,78 +1,18 @@
-filename = 'EpicFight x Curios Compat 3.0.jar'
+filename = 'EpicFight x Curios Compat [NeoForge] 4.0.jar'
 name = 'Epic Fight: Curios Compat 4.0'
 side = 'client'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'EpicFight x Curios Compat 3.0.jar'
+x-prismlauncher-version-number = 'EpicFight x Curios Compat [NeoForge] 4.0.jar'
 
 [download]
-hash = 'fe38fab11d62f6751a00f0bc360685724460ab48'
+hash = 'be6647c9679e4d367aea8e5cc39a103eaf1049ad'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9248354
+file-id = 9296370
 project-id = 1389133
-
-[[x-prismlauncher-dependencies]]
-addonId = '838411'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '977855'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '321117'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '405076'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = '309927'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = '1046916'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '959303'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '1286233'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '1152648'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '602199'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '1110803'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '422301'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '855414'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '620229'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '621377'
-type = 'OPTIONAL'

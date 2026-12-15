@@ -1,22 +1,18 @@
-filename = 'distraction_free_recipes-neoforge-1.2.2-1.21.1.jar'
+filename = 'distraction_free_recipes-2.0.0-1.21.1-neoforge.jar'
 name = 'Distraction Free Recipes (EMI / REI / JEI)'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'DistractionFreeRecipes Neoforge 1.2.2 for 1.21.1'
+x-prismlauncher-version-number = 'Distraction Free Recipes 2.0.0 (NeoForge 1.21.1)'
 
 [download]
-hash = 'b36e8e58018aae4b79bf86aaac452ec11170cb11'
+hash = 'cac9e37cbc625de9e622618c9e637aa9acd8c7b2'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 7411492
+file-id = 10148828
 project-id = 1167848
-
-[[x-prismlauncher-dependencies]]
-addonId = '1104882'
-type = 'REQUIRED'

@@ -1,19 +1,18 @@
-filename = 'cloth-config-15.0.140-neoforge.jar'
+filename = 'cloth-config-15.0.166-neoforge.jar'
 name = 'Cloth Config API (Fabric/Forge/NeoForge)'
 side = ''
-x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
-x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = '[NeoForge 1.21] v15.0.140'
+x-prismlauncher-version-number = '[NeoForge 1.21] v15.0.166'
 
 [download]
-hash = 'c3e5733ba4503b102589a026000fd5ce0212f6f2'
+hash = 'f884a24fd4ff2f6ad94bc6524e5a03611f4eeb28'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 5729127
+file-id = 10271212
 project-id = 348521

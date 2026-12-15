@@ -16,7 +16,3 @@ url = ''
 [update.curseforge]
 file-id = 8462029
 project-id = 931925
-
-[[x-prismlauncher-dependencies]]
-addonId = '394468'
-type = 'REQUIRED'

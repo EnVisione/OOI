@@ -1,7 +1,6 @@
 filename = 'sodium-neoforge-0.8.13+mc1.21.1.jar'
 name = 'Sodium'
 side = 'client'
-x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.21.1' ]

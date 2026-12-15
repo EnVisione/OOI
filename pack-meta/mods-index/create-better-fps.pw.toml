@@ -1,7 +1,6 @@
 filename = 'createbetterfps-1.21.1-1.1.5.jar'
 name = 'Create Better FPS'
 side = 'client'
-x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.21.1' ]

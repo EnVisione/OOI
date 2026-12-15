@@ -1,30 +1,18 @@
-filename = 'gravestonecurioscompat-1.21.1-NeoForge-3.0.1.jar'
+filename = 'gravestonecurioscompat-1.21.1-NeoForge-4.2.1.jar'
 name = 'Gravestone x Curios API Compat'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'gravestonecurioscompat-1.21.1-NeoForge-3.0.1.jar'
+x-prismlauncher-version-number = 'gravestonecurioscompat-1.21.1-NeoForge-4.2.1.jar'
 
 [download]
-hash = '6af464b8bc270c8d21fca7022051d42b6f736484'
+hash = '51c52fa60bb9cdcd5af05a501d3edceec5168b0a'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 6555981
+file-id = 9541637
 project-id = 1139062
-
-[[x-prismlauncher-dependencies]]
-addonId = '309927'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = '238551'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = '1264423'
-type = 'REQUIRED'

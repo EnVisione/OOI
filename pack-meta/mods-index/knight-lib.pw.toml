@@ -1,19 +1,18 @@
-filename = 'knightlib-neoforge-1.21.1-2.0.5.jar'
+filename = 'knightlib-neoforge-1.21.1-2.1.1.jar'
 name = 'Knight Lib'
 side = 'both'
-x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
-x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = '[NEOFORGE] Knight Lib 2.0.5-1.21.1'
+x-prismlauncher-version-number = '[NEOFORGE] Knight Lib 2.1.1-1.21.1'
 
 [download]
-hash = '8afd733e7fc49db40686f411e0e2a41ac7619256'
+hash = 'bea1432e60654c999d6fb08ebd4d19d9eb773f7e'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9190296
+file-id = 10058217
 project-id = 1105855

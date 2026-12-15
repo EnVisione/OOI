@@ -1,19 +1,18 @@
-filename = 'geckolib-neoforge-1.21.1-4.9.3.jar'
+filename = 'geckolib-neoforge-1.21.1-4.9.6.jar'
 name = 'GeckoLib'
 side = 'both'
-x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'NeoForge 1.21.1 4.9.3'
+x-prismlauncher-version-number = 'NeoForge 1.21.1 4.9.6'
 
 [download]
-hash = '5cfe835472a5c5457ae9ac192d9d7b317454d5ac'
+hash = '56a92ca535021e7ebcc55c51617500d708416ca0'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 8893490
+file-id = 9939003
 project-id = 388172

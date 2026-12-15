@@ -63,6 +63,7 @@
     "reviveItemCount": 1,
     "needReviveItem": false,
     "consumeReviveItem": false,
+    "reviveItemSpeedMultiplier": 1,
     "teammatesOnly": false,
     "maxDistance": 3,
     "healthAfter": 2,

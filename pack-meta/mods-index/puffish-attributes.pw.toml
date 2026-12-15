@@ -1,19 +1,18 @@
-filename = 'puffish_attributes-0.8.3-1.21-neoforge.jar'
+filename = 'puffish_attributes-0.8.4-1.21-neoforge.jar'
 name = "Pufferfish's Attributes [Fabric & Forge & NeoForge]"
 side = 'both'
-x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
-x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'puffish_attributes-0.8.3-1.21-neoforge.jar'
+x-prismlauncher-version-number = 'puffish_attributes-0.8.4-1.21-neoforge.jar'
 
 [download]
-hash = '9e6a87f790fc9281ea2685f8d4f6435d0d7c6d1f'
+hash = '73d9a053e2644a8a9ded88376599771777673dc5'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 8610466
+file-id = 9780058
 project-id = 991341

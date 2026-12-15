@@ -1,30 +1,18 @@
-filename = 'emi_loot-0.7.9+1.21+neoforge.jar'
+filename = 'emi_loot-0.7.10-1.21-neoforge.jar'
 name = 'EMI Loot'
 side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'emi_loot-0.7.9+1.21+neoforge.jar'
+x-prismlauncher-version-number = 'emi_loot-0.7.10+1.21+neoforge.jar'
 
 [download]
-hash = 'bd0326eeda721c87a29efd78f9a52f46d572392c'
+hash = 'cbf4d9c414835fcb9b33b41bcac2044a14d41372'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 7417271
+file-id = 9429011
 project-id = 681783
-
-[[x-prismlauncher-dependencies]]
-addonId = '1091274'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '1005914'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = '580555'
-type = 'REQUIRED'

@@ -21,7 +21,8 @@
 		"soundEvent": "minecraft:block.note_block.chime"
 	},
 	"mentionKeywords": [
-		"@NitroRiced"
+		"@NitroRiced",
+		"@EnVyOnMyMind"
 	],
 	"ignoreSystemChats": false,
 	"enableChatSoundCooldown": false,

@@ -1,19 +1,18 @@
-filename = 'Abandoned Watchtowers 7.0.1 NeoForge 1.21.1.jar'
+filename = 'watchtower_building-7.2-neoforge-1.21.1.jar'
 name = 'Abandoned Watchtowers'
 side = ''
-x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'Abandoned Watchtowers 7.0.1 NeoForge 1.21.1'
+x-prismlauncher-version-number = 'Abandoned Watchtowers 7.2 NeoForge 1.21.1'
 
 [download]
-hash = '833b3e6bd0a0868833610678c7d76affa9c5e991'
+hash = 'ba780adc17d73d1dda4c682f730cf1d783afa671'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 7776832
+file-id = 9628023
 project-id = 1274025

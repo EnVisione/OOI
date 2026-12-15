@@ -27,6 +27,7 @@ rhino.local.properties
 servers.dat
 options.txt
 *.bak
+*.bak.*
 *.log
 *.tmp
 .DS_Store

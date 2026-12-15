@@ -1,19 +1,18 @@
-filename = 'polytone-1.21-5.2.0-neoforge.jar'
+filename = 'polytone-1.21-5.3.8-neoforge.jar'
 name = 'Polytone'
 side = 'both'
-x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'polytone-1.21-5.2.0-neoforge'
+x-prismlauncher-version-number = 'polytone-1.21-5.3.8-neoforge'
 
 [download]
-hash = '8ddbcbc80d89f8d5de9cb4e92d2cbe1c67db78e6'
+hash = 'e9814fe5f81b66e1017a74ba5f8df1669b9ac2b4'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9269714
+file-id = 9519538
 project-id = 958094

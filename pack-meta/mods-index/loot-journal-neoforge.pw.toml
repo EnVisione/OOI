@@ -1,22 +1,18 @@
-filename = 'loot_journal-neoforge-1.21.1-6.2.2.jar'
+filename = 'loot_journal-7.1.0-1.21.1-neoforge.jar'
 name = 'Loot Journal: Pickup Notifier 🧩 NeoForge'
 side = 'client'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'Loot Journal 6.2.2'
+x-prismlauncher-version-number = 'Loot Journal 7.1.0'
 
 [download]
-hash = '9f6030dd1f081bc71f24e5c50ff83d58ce8e4cc4'
+hash = '9ee50167f4b99054a14f56ec15a44064e98ab2a2'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 8922056
+file-id = 10174440
 project-id = 1120395
-
-[[x-prismlauncher-dependencies]]
-addonId = '1123977'
-type = 'REQUIRED'

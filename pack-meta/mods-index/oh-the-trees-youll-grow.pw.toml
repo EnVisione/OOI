@@ -1,19 +1,18 @@
-filename = 'Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.5.jar'
+filename = 'Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.6.jar'
 name = "Oh The Trees You'll Grow"
 side = 'server'
-x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = "Oh-The-Trees-You'll-Grow-NeoForge-1.21.1-5.3.5"
+x-prismlauncher-version-number = "Oh-The-Trees-You'll-Grow-NeoForge-1.21.1-5.3.6"
 
 [download]
-hash = '19e8cf3c1bd7abbcbb9f6e5152e2824723fa25ce'
+hash = '634fb85dd22dea5d2d5dc358ffc776ccc4a581a7'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9113653
+file-id = 9467823
 project-id = 962544
