@@ -145,12 +145,20 @@ ServerEvents.recipes(event => {
 
         if (json.has('ingredients')) {
             const ingredients = JSON.parse(json.get('ingredients').toString())
-
-            event.recipes.create.mechanical_crafting(
-            result,
-            ['I'.repeat(ingredients.length)],
-            { I: ingredients }
-            )
+            if (ingredients.length > 0 && ingredients.length <= 9) {
+                const keys = {}
+                const chars = []
+                for (let idx = 0; idx < ingredients.length; idx++) {
+                    const sym = String.fromCharCode(65 + idx)
+                    keys[sym] = ingredients[idx]
+                    chars.push(sym)
+                }
+                const rows = []
+                for (let idx = 0; idx < chars.length; idx += 3) {
+                    rows.push(chars.slice(idx, idx + 3).join(''))
+                }
+                event.recipes.create.mechanical_crafting(result, rows, keys)
+            }
         }
         })
 

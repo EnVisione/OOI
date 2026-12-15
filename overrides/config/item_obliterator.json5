@@ -26,7 +26,8 @@
     "irons_spellbooks:cultist_helmet",
     "irons_spellbooks:cultist_chestplate",
     "irons_spellbooks:cultist_leggings",
-    "irons_spellbooks:cultist_boots"
+    "irons_spellbooks:cultist_boots",
+    "!epicfight:(bokken|uchigatana|glove|(wooden_|stone_|iron_|golden_|diamond_|netherite_)?(dagger|greatsword|longsword|spear|tachi))$"
   ],
   // -----------------------------------------------------------
   // Removes an item if it contains certain nbt tag. If the whole entry (or expression) is present, the item gets removed.

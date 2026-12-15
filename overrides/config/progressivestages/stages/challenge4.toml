@@ -1,11 +1,27 @@
 [stage]
 id = "progressivestages:challenge4"
 display_name = "Engineering Challenge 4"
-description = "Heavy Immersive Engineering unlocks."
+description = "Reach 0% atmospheric pressure altitude and claim the Monstrosity Power Cell for heavy Industrial Engineering."
 icon = "immersiveengineering:transformer_hv"
 category = "Tech Pioneering"
 hidden = true
 unlock_message = "&6&lIndustrial Age Unlocked!"
+dependencies = ["progressivestages:challenge3"]
+
+[[triggers]]
+mode = "all_of"
+
+  [[triggers.conditions]]
+  type = "reach_y"
+  count = 310
+
+  [[triggers.conditions]]
+  type = "kill"
+  entity = "cataclysm:netherite_monstrosity"
+  count = 1
+
+[rewards]
+commands = ["stage grant {player} progressivestages:engineering"]
 
 [items]
 locked = [

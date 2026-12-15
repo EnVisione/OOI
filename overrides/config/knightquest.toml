@@ -2,7 +2,7 @@
 	#The amount of armor pieces required to apply a set effect, which means that if this value is set to 1, you can equip 4 different armors pieces and receive the passive effects of each set.
 	# Default: 4
 	# Range: 1 ~ 4
-	"Required armor pieces to apply a full-set bonus effect" = 4
+	"Required armor pieces to apply a full-set bonus effect" = 1
 
 ["Weapon Configuration"]
 	#The following cooldowns and timings, per se, are measured in ticks (1 second = 20 ticks)

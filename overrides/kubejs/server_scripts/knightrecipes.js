@@ -1,4 +1,10 @@
 ServerEvents.recipes(event => {
+    // 0. Remove native Epic Fight weapon recipes (combat relies on Simply Swords / Knight Quest / Over Stars)
+    event.remove({
+        mod: 'epicfight',
+        output: /^epicfight:(bokken|uchigatana|glove|(wooden_|stone_|iron_|golden_|diamond_|netherite_)?(dagger|greatsword|longsword|spear|tachi))$/
+    });
+
     // 1. Knight Quest Converted Mixing (Exclusive to Knight Quest)
     const targetMod = 'knightquest';
 
@@ -320,4 +326,12 @@ ServerEvents.recipes(event => {
             time: 400
         }).id(`kubejs:arc_furnace/${piece.output.split(':')[1]}`);
     });
+
+    // Astral -> Helionite progression (OOI-204)
+    event.recipes.create.mixing('armageddon_mod:helionite_ingot', [
+        'voidscape:astral_crystal',
+        'armageddon_mod:bloody_ingot',
+        'armageddon_mod:elvenite_ingot',
+        Fluid.of('over_stars_content:atomic_synthesiser', 250)
+    ]).superheated().id('kubejs:mixing/astral_to_helionite');
 });

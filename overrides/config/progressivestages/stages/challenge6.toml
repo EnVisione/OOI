@@ -1,0 +1,13 @@
+[stage]
+id = "progressivestages:challenge6"
+display_name = "Engineering Challenge 6"
+description = "Synthesize the Protonic Catalyst to bridge modern industry into Indestructium forging."
+icon = "over_stars_content:protonic_catalyst"
+category = "Tech Pioneering"
+hidden = true
+dependencies = ["progressivestages:challenge5"]
+
+[[triggers]]
+type = "has_item"
+item = "over_stars_content:protonic_catalyst"
+count = 1

@@ -1,10 +1,27 @@
 [stage]
 id = "progressivestages:challenge1"
 display_name = "Engineering Challenge 1"
-description = "Steam power and copper processing unlocks."
+description = "Wind-powered wheat processing and Steam Engine / copper unlocks."
 icon = "create:steam_engine"
 category = "Tech Pioneering"
 hidden = true
+dependencies = ["progressivestages:steampunk1"]
+
+[[temporary_locks]]
+id = "challenge1_wheat_anti_cheese"
+priority = 200
+stage_state = "missing"
+
+[temporary_locks.when]
+stages = ["progressivestages:steampunk1"]
+
+[temporary_locks.targets]
+items = ["minecraft:wheat"]
+
+[[triggers]]
+type = "has_item"
+item = "over_stars_content:energised_bread"
+count = 1
 
 [items]
 locked = [

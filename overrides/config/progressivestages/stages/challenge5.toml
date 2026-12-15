@@ -1,0 +1,13 @@
+[stage]
+id = "progressivestages:challenge5"
+display_name = "Engineering Challenge 5"
+description = "Refine Energised Bread, Plant Oil, and Levitite into Atomic Synthesiser fluid."
+icon = "over_stars_content:atomic_synthesiser_bucket"
+category = "Tech Pioneering"
+hidden = true
+dependencies = ["progressivestages:challenge4"]
+
+[[triggers]]
+type = "has_item"
+item = "over_stars_content:atomic_synthesiser_bucket"
+count = 1

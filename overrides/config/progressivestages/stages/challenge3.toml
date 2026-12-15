@@ -1,10 +1,11 @@
 [stage]
 id = "progressivestages:challenge3"
 display_name = "Engineering Challenge 3"
-description = "Create Aeronautics, Simulated, Offroad, and Additions."
+description = "Train drills, Tuffanite processing, and full Aeronautics unlocks."
 icon = "create:propeller"
 category = "Tech Pioneering"
 hidden = true
+dependencies = ["progressivestages:challenge2"]
 
 [items]
 locked = [
@@ -12,6 +13,18 @@ locked = [
     "mod:aeronautics",
     "mod:offroad",
     "mod:createaddition",
+]
+always_unlocked = [
+    "id:simulated:physics_assembler",
+    "id:simulated:white_portable_engine",
+    "id:simulated:steering_wheel",
+    "id:simulated:white_symmetric_sail",
+    "id:simulated:engine_assembly",
+    "id:simulated:incomplete_engine_assembly",
+    "id:aeronautics:andesite_propeller",
+    "id:aeronautics:wooden_propeller",
+    "id:aeronautics:white_envelope",
+    "id:aeronautics:adjustable_burner",
 ]
 
 [blocks]
@@ -21,3 +34,30 @@ locked = [
     "mod:offroad",
     "mod:createaddition",
 ]
+always_unlocked = [
+    "id:simulated:physics_assembler",
+    "id:simulated:white_portable_engine",
+    "id:simulated:steering_wheel",
+    "id:simulated:white_symmetric_sail",
+    "id:aeronautics:andesite_propeller",
+    "id:aeronautics:wooden_propeller",
+    "id:aeronautics:white_envelope",
+    "id:aeronautics:adjustable_burner",
+]
+
+[[temporary_locks]]
+id = "challenge3_stone_anti_cheese"
+priority = 200
+stage_state = "missing"
+
+[temporary_locks.when]
+stages = ["progressivestages:challenge2"]
+
+[temporary_locks.targets]
+items = ["minecraft:granite", "minecraft:diorite", "minecraft:tuff"]
+blocks = ["minecraft:granite", "minecraft:diorite", "minecraft:tuff"]
+
+[[triggers]]
+type = "has_item"
+item = "over_stars_content:tuffanite"
+count = 1

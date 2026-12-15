@@ -1,0 +1,7 @@
+[stage]
+id = "progressivestages:burning_coliseum_attempted"
+display_name = "Altar of Fire Twist"
+description = "Attempted to destroy the Ring at the Burning Coliseum and awakened Telperion."
+icon = "over_stars_content:the_one_ring"
+category = "Act II: Nomadic Era"
+hidden = true

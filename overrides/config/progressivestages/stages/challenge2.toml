@@ -1,10 +1,19 @@
 [stage]
 id = "progressivestages:challenge2"
 display_name = "Engineering Challenge 2"
-description = "Brass automation and railway unlocks."
+description = "Steam-engine brass alloy automation and railway unlocks."
 icon = "create:mechanical_crafter"
 category = "Tech Pioneering"
 hidden = true
+dependencies = ["progressivestages:challenge1"]
+
+[[triggers]]
+type = "has_item"
+item = "create:brass_ingot"
+count = 3
+
+[rewards]
+commands = ["stage grant {player} progressivestages:advancedsteampunk"]
 
 [items]
 locked = [

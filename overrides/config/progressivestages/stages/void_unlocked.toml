@@ -5,3 +5,11 @@ description = "Defeated Void Blossom and unlocked the Void."
 icon = "over_stars_content:activated_obsidianite"
 category = "Act III: Origins"
 hidden = false
+
+[dimensions]
+locked = ["voidscape:void"]
+
+[[triggers]]
+type = "kill"
+entity = "bosses_of_mass_destruction:void_blossom"
+count = 1
