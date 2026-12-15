@@ -1,0 +1,33 @@
+# Agent / workspace private files
+AGENTS.md
+.claude/
+.codex/
+.gemini/
+.codegraph/
+
+# Mod binaries and large archives
+*.jar
+*.jar.disabled
+overrides/resourcepacks/*.zip
+overrides/shaderpacks/*.zip
+
+# Runtime & launcher state
+logs/
+crash-reports/
+saves/
+screenshots/
+local/
+xaero/
+.mixin.out/
+telemetry/
+server-resource-packs/
+patchouli_books/
+patchouli_data.json
+rhino.local.properties
+servers.dat
+options.txt
+*.bak
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
