@@ -30,8 +30,14 @@ Verify:
    - `EMI` completes recipe reload cleanly.
    - `ProgressiveStages`, `ProgressiveQuests`, `ProgressiveSkills`, `Quest Token API`, `Over Stars Content`, and `FTB Quests` initialize cleanly.
 
-## 3. Phase 1 Recorded Verification Results (2026-12-15)
+## 3. Recorded Verification Results (2026-12-15)
 
+### Phase 2 (WaterMedia 3.0.4 + FancyMenu 3.11.2 + Drippy 3.2.1 + Rebuilt `over_stars_content`)
+- **Static Audit (`tools/audit_pack.py`):** `0` hard errors across `244` JARs (`242` top-level `modId`s, `352` total providers including Jar-in-Jar, `240` `.pw.toml` indices + `4` custom pack overrides).
+- **Live Client Boot:** Reached main menu in `31.735s` (`ModernFix`), `0` new crash reports; WaterMedia `3.0.4` + `watermedia_binaries 3.0.4` loaded all `5` modules (FFmpeg `9.0.3`), `FancyMenu 3.11.2`, `Drippy Loading Screen 3.2.1`, `Chloride 1.8.1`, and `over_stars_content 1.0` initialized cleanly.
+- **Live Singleplayer World Join (`ooi_verify_test`):** Booted in `36.586s` (`ModernFix`), `EnVyOnMyMind` joined cleanly (`0` new crash reports), `EMI` baked `56,689` recipes (`9,154 ms` reload), `KubeJS` loaded `1/1` startup + `1/1` client + `9/9` server scripts (`0` errors, `0` failed recipes), `ProgressiveStages 3.2.0` aligned player team stages cleanly, and `FTB Quests 2101.1.41` loaded cleanly.
+
+### Phase 1 Baseline (Prior WaterMedia 2.1.37 Stack)
 - **Static Audit (`tools/audit_pack.py`):** `0` hard errors across `245` JARs (`243` top-level `modId`s, `352` total providers including Jar-in-Jar, `241` `.pw.toml` indices + `4` custom pack overrides).
 - **Live Client Boot:** Reached main menu in `41.026s` (`ModernFix`), `0` new crash reports.
 - **Live Singleplayer World Join (`ooi_verify_test`):** Booted in `47.266s` (`ModernFix`), `EnVyOnMyMind` joined cleanly (`0` new crash reports), `EMI` baked `56,689` recipes (`9,628 ms` reload), `KubeJS` loaded `1/1` startup + `1/1` client + `9/9` server scripts (`0` errors, `0` failed recipes), `ProgressiveStages 3.2.0` loaded `50` stage definitions, and `FTB Quests 2101.1.41` loaded `4` groups / `39` chapters / `758` quests / `4` reward tables.

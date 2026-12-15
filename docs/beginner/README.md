@@ -6,7 +6,7 @@ Welcome to **Origins of Indestructium** (Minecraft `1.21.1`, NeoForge `21.1.264`
 
 1. Open **Prism Launcher**.
 2. Click **Add Instance** -> **Import** and select the exported modpack archive (or check out `beta/neoforge-1.21.1/1.0.0` and sync `manifest.json` + `overrides/`).
-3. Wait for Prism Launcher to finish downloading all `241` CurseForge mods, `6` resource packs, and shaders, and ensure the `4` custom pack JARs (`over_stars_content-1.0.jar`, `progressivequests-1.0.0.jar`, `progressiveskills-1.0-SNAPSHOT.jar`, `quest_token_api-1.0-SNAPSHOT.jar`) are present in `minecraft/mods/`.
+3. Wait for Prism Launcher to finish downloading all `240` indexed mods (`254` `manifest.json` entries incl. resource packs/shaders), `6` resource packs, and shaders, and ensure the `4` custom pack JARs (`over_stars_content-1.0.jar`, `progressivequests-1.0.0.jar`, `progressiveskills-1.0-SNAPSHOT.jar`, `quest_token_api-1.0-SNAPSHOT.jar`) are present in `minecraft/mods/`.
 
 ## 2. Setting Up Java & Memory (RAM)
 

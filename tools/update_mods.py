@@ -33,26 +33,6 @@ NEOFORGE_VERSION = "21.1.264"
 # CurseForge project-id -> pinned target (file_id, reason).
 # If file_id differs from currently installed file-id, updater will install that exact pinned file.
 PINNED_CF_PROJECTS: dict[int, tuple[int, str]] = {
-    869524: (
-        7281929,
-        "Pinned at WaterMedia 2.1.37: watervision requires [2.1.30, 2.2) and over_stars_content requires watervision.",
-    ),
-    1167473: (
-        7043267,
-        "Pinned at WaterVision 0.1.0-alpha: latest NeoForge 1.21.1 release (requires WaterMedia 2.1.x).",
-    ),
-    1395870: (
-        7543999,
-        "Pinned at WaterMedia YouTube Plugin 2.1.2: requires WaterMedia [2.1.37, 2.2).",
-    ),
-    367706: (
-        8089432,
-        "Pinned at FancyMenu 3.9.1: newest 1.21.1 NeoForge build without optional watermedia >= 3.0.0.19 constraint.",
-    ),
-    511770: (
-        8032784,
-        "Pinned at Drippy Loading Screen 3.1.2: 3.1.5+ requires FancyMenu >= 3.9.9 (FancyMenu pinned at 3.9.1).",
-    ),
     931925: (
         8462029,
         "Pinned at Chloride 1.8.1: Chloride 2.0.x declares reeses_sodium_options, distraction_free_recipes, and toastcontrol incompatible.",

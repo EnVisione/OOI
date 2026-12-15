@@ -1,0 +1,18 @@
+filename = 'watermedia_binaries-3.0.4.jar'
+name = 'WATERMeDIA: Binaries'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.18.2', '1.19.2', '1.20.1', '1.21.1', '1.21.11' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '3.0.4'
+
+[download]
+hash = '351b4a0af4f304da9607ad8fa8a1421dd6047536'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9982052
+project-id = 1029438

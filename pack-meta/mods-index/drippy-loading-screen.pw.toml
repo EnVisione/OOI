@@ -1,18 +1,18 @@
-filename = 'drippyloadingscreen_neoforge_3.1.2_MC_1.21.1.jar'
+filename = 'drippyloadingscreen_neoforge_3.2.1_MC_1.21.1.jar'
 name = 'Drippy Loading Screen'
 side = 'client'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = '[NeoForge] v3.1.2 MC 1.21.1'
+x-prismlauncher-version-number = '[NeoForge] v3.2.1 MC 1.21.1'
 
 [download]
-hash = 'b47a59369a55f818cadd9e0eeb9352b4028a5e9b'
+hash = '4f1c245300e6c267fc0f6876d6a7c523fbece091'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 8032784
+file-id = 10238421
 project-id = 511770

@@ -1,22 +1,18 @@
-filename = 'watermedia-2.1.37.jar'
+filename = 'watermedia-3.0.4.jar'
 name = 'WATERMeDIA: Multimedia API'
 side = 'client'
-x-prismlauncher-loaders = [ 'neoforge', 'forge', 'fabric' ]
-x-prismlauncher-lock-update = false
-x-prismlauncher-mc-versions = [ '1.16.5', '1.18.2', '1.19.2', '1.20.1', '1.21.1', '1.21.5' ]
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'WM/2.1.37'
+x-prismlauncher-version-number = '3.0.4'
 
 [download]
-hash = '4a91d20d9a3aa8d66e01f7962d77c974ad538f4f'
+hash = '0103c0d7e272b733026d44be0a43e4d8f2d8dc27'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 7281929
+file-id = 9982138
 project-id = 869524
-
-[[x-prismlauncher-dependencies]]
-addonId = '1395870'
-type = 'REQUIRED'

@@ -1,18 +1,17 @@
-filename = 'totw_modded-neoforge-1.21-1.1.2.jar'
+filename = 'totw_modded-neoforge-1.21-1.1.3.jar'
 name = 'Towers of the Wild Modded'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'totw_modded-neoforge-1.21-1.1.2.jar'
+x-prismlauncher-version-number = '1.1.3+1.21-neoforge'
 
 [download]
-hash = 'eb9f75d4ad2f2ff8347748f27c02d342d49b1d6b'
+hash = '751ab1929774f70aa42ed898e647af76124f8813'
 hash-format = 'sha1'
-mode = 'metadata:curseforge'
-url = ''
+url = 'https://cdn.modrinth.com/data/54eqfZSC/versions/3XBeMgVM/totw_modded-neoforge-1.21-1.1.3.jar'
 
-[update.curseforge]
-file-id = 10297123
-project-id = 859365
+[update.modrinth]
+mod-id = '54eqfZSC'
+version = '3XBeMgVM'
