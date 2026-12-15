@@ -1,0 +1,26 @@
+filename = 'reliquified_irons_spells_and_spellbooks-1.21.1-0.2.8.jar'
+name = "Reliquified Iron's Spells 'n Spellbooks"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'reliquified_irons_spells_and_spellbooks-1.21.1-0.2.8.jar'
+
+[download]
+hash = '3681e6c817b6710950a3bbacc81dfd7b3c0b8169'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9241204
+project-id = 1216851
+
+[[x-prismlauncher-dependencies]]
+addonId = '445274'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '855414'
+type = 'REQUIRED'

@@ -1,0 +1,19 @@
+filename = 'waystonessable-1.0.7.jar'
+name = 'Waystones: Sable (Create Aeronautics Addon)'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'waystonessable-1.0.7'
+
+[download]
+hash = 'cebbc2cf9a7a8b2255caff04f2109d9611b28091'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8632751
+project-id = 1524471

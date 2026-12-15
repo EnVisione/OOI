@@ -1,0 +1,19 @@
+filename = 'legendarysurvivaloverhaul-1.21.1-2.4.7.2.jar'
+name = 'Legendary Survival Overhaul'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'legendarysurvivaloverhaul-1.21.1-2.4.7.2.jar'
+
+[download]
+hash = '4b81bd13ba47f378d43829565cd0418165a15e7f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8597620
+project-id = 840254

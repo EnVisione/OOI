@@ -1,0 +1,22 @@
+filename = 'irons_restrictions-1.21.1-5.2.0.jar'
+name = "Irons Spells 'n Spellbooks Restrictions"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'irons_restrictions-1.21.1-5.2.0.jar'
+
+[download]
+hash = '041d4742fbd941751391f7b3cd0a589b1fcffb99'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8448221
+project-id = 1330168
+
+[[x-prismlauncher-dependencies]]
+addonId = '855414'
+type = 'REQUIRED'

@@ -1,0 +1,9 @@
+[schema]
+version = 4
+
+[stage]
+id = "pack:test"
+display_name = "Test"
+description = "Describe this stage"
+
+icon = "minecraft:stone"

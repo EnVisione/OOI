@@ -1,0 +1,60 @@
+[stage]
+id = "challenge1"
+display_name = "Steampunk Age"
+hidden = true
+description = "Steampunk items, blocks and machinery"
+icon = "create:cogwheel"
+unlock_message = "&6&lSteampunk Age Unlocked!"
+dependency = ""       # optional — list of stages required first
+
+[items]
+locked = [
+    "mod:copycats",
+    "mod:create_dragons_plus",
+    "mod:create_enchantment_industry",
+    "create:copper_casing",
+    "create:copper_sheet",
+    "create:package_frogport",
+    "create:item_vault",
+    "create:packager",
+    "create:repackager",
+    "create:schematicannon",
+    "create:empty_schematic",
+    "create:schematic_table",
+    "create:steam_engine",
+    "create:steam_whistle",
+    "create:weighted_ejector",
+    "create:rope_pulley",
+    "create:speedometer",
+    "create:cart_assembler",
+    "create:stressometer",
+    "create:mechanical_piston",
+    "create:sticky_mechanical_piston"
+]
+always_unlocked = [
+]
+
+[blocks]
+locked = [
+    "mod:copycats",
+    "mod:create_dragons_plus",
+    "mod:create_enchantment_industry",
+    "create:copper_casing",
+    "create:copper_sheet",
+    "create:package_frogport",
+    "create:item_vault",
+    "create:packager",
+    "create:repackager",
+    "create:schematicannon",
+    "create:empty_schematic",
+    "create:schematic_table",
+    "create:steam_engine",
+    "create:steam_whistle",
+    "create:weighted_ejector",
+    "create:rope_pulley",
+    "create:speedometer",
+    "create:cart_assembler",
+    "create:stressometer",
+    "create:mechanical_piston",
+    "create:sticky_mechanical_piston"
+]

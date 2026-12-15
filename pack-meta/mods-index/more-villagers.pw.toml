@@ -1,0 +1,19 @@
+filename = 'morevillagers-neoforge-1.21.1-6.0.0.jar'
+name = 'More Villagers'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'morevillagers-neoforge-1.21.1-6.0.0.jar'
+
+[download]
+hash = '508d859b023ba2056c9845c4087db0177bb7825a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7526601
+project-id = 484954

@@ -1,0 +1,56 @@
+[stage]
+id = "challenge2"
+display_name = "Steampunk Age"
+hidden = true
+description = "Steampunk items, blocks and machinery"
+icon = "create:cogwheel"
+unlock_message = "&6&lSteampunk Age Unlocked!"
+dependency = ""       # optional — list of stages required first
+
+[items]
+locked = [
+    "mod:create_sa",
+    "mod:create_connected",
+    "create:brass_tunnel",
+    "create:brass_funnel",
+    "create:flywheel",
+    "create:brass_hand",
+    "create:brass_sheet",
+    "create:deployer",
+    "create:precision_mechanism",
+    "create:rotation_speed_controller",
+    "create:mechanical_arm",
+    "create:brass_casing",
+    "create:railway_casing",
+    "tag:create:tracks",
+    "create:track_station",
+    "create:controls",
+    "create:track_signal",
+    "create:track_observer",
+    "create:mechanical_crafter"
+]
+always_unlocked = [
+]
+
+[blocks]
+locked = [
+    "create:brass_tunnel",
+    "create:brass_funnel",
+    "create:flywheel",
+    "create:brass_hand",
+    "create:brass_sheet",
+    "create:deployer",
+    "create:precision_mechanism",
+    "create:rotation_speed_controller",
+    "create:mechanical_arm",
+    "create:brass_casing",
+    "create:railway_casing",
+    "tag:create:tracks",
+    "create:track_station",
+    "create:controls",
+    "create:track_signal",
+    "create:track_observer",
+    "create:mechanical_crafter",
+    "mod:create_connected",
+    "mod:create_sa"
+]

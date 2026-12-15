@@ -1,0 +1,14 @@
+#Optional integration switches. Disabled integrations do not call their provider APIs.
+#FTB Teams availability does not migrate progress or change membership authority.
+[adapters]
+	ftbteams = true
+	jei = true
+	roughlyenoughitems = true
+	ftbfiltersystem = true
+	itemfilters = true
+	jade = true
+	guideme = true
+	patchouli = true
+	ftbranks = true
+	luckperms = true
+	sg_economy = true

@@ -1,0 +1,19 @@
+filename = 'whisperers_jungle_temple-2.0.0-neoforge-1.21.1.jar'
+name = "Whisperer's Jungle Temple"
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'whisperers_jungle_temple-2.0.0-neoforge-1.21.1.jar'
+
+[download]
+hash = 'c99e73fbbb82cd636a91bbc7eda53355bb3e7cfb'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5849619
+project-id = 978752

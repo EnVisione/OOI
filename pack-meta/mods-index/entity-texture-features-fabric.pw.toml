@@ -1,0 +1,19 @@
+filename = 'entity_texture_features-7.2.6-1.21-neoforge.jar'
+name = '[ETF] Entity Texture Features - [Fabric & Forge]'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '7.2.6-neoforge-1.21'
+
+[download]
+hash = '1a77ddb156daa4125c205424f05f0fa861517d9c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9188408
+project-id = 568563

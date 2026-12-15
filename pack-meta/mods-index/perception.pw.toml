@@ -1,0 +1,26 @@
+filename = 'Perception-NEOFORGE-0.2.1+1.21.1.jar'
+name = 'Perception'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Perception-NEOFORGE-0.2.1+1.21.1.jar'
+
+[download]
+hash = 'ea6d1403c8bc5cdda2727c1a90b29284c0ed653a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7761238
+project-id = 1112793
+
+[[x-prismlauncher-dependencies]]
+addonId = '916747'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '419699'
+type = 'REQUIRED'

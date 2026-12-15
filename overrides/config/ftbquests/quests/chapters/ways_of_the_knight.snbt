@@ -1,0 +1,469 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ways_of_the_knight"
+	group: "0852356BA522C1EB"
+	id: "61FAA6598DD00AD6"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "51B6ED7869F8F80D"
+			tasks: [
+				{
+					id: "09F2533184FF837F"
+					item: { count: 1, id: "simplyswords:iron_warglaive" }
+					type: "item"
+				}
+				{
+					id: "3D0E62ACD442B972"
+					item: { count: 1, id: "simplyswords:iron_greataxe" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "7EADA462B32668DD"
+			tasks: [{
+				id: "1DA310357921CEA5"
+				item: { count: 1, id: "minecraft:diamond_helmet" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			id: "3CF39DBCADF0CCCB"
+			tasks: [{
+				id: "5B86FA6D8B64EA19"
+				item: { count: 1, id: "minecraft:diamond_chestplate" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			id: "2D664C2184E2CD0B"
+			tasks: [{
+				id: "1F3A13B4E36C4B8E"
+				item: { count: 1, id: "minecraft:diamond_leggings" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			id: "2B6AB37E6F3D8C1A"
+			tasks: [{
+				id: "388BB2F9AA694C86"
+				item: { count: 1, id: "minecraft:diamond_boots" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			id: "2B17D03731256D52"
+			tasks: [{
+				id: "280D02494F0B914E"
+				item: { count: 1, id: "minecraft:netherite_helmet" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			id: "40249AC4F89DED67"
+			tasks: [{
+				id: "75FFB14257DA1587"
+				item: { count: 1, id: "minecraft:netherite_chestplate" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			id: "0CF84969B01D9C67"
+			tasks: [{
+				id: "6AF03A9FF784E310"
+				item: { count: 1, id: "minecraft:netherite_boots" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			id: "41BF6F0FF6A53DEF"
+			tasks: [{
+				id: "4BFE2D5049145E88"
+				item: { count: 1, id: "minecraft:netherite_leggings" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			id: "271D3D5F0B3E4220"
+			tasks: [{
+				id: "3112823500210366"
+				item: { count: 1, id: "knightlib:great_chalice" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			id: "503D94CCD7858BB6"
+			tasks: [{
+				id: "5EE3C94068990912"
+				item: { count: 1, id: "knightlib:filled_grail" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.5d
+		}
+		{
+			id: "1172AA4E8A272B68"
+			tasks: [
+				{
+					id: "45273D7AE2DEBC5B"
+					item: { count: 1, id: "knightlib:small_essence" }
+					type: "item"
+				}
+				{
+					id: "0F35CFEDC375A496"
+					item: { count: 1, id: "knightlib:great_essence" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			id: "42518930D8EC98A8"
+			tasks: [
+				{
+					id: "3948F2570F9D0857"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(simplyswords:diamond_gear)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "1114B4237605EE4B"
+					item: { count: 1, id: "minecraft:diamond_sword" }
+					type: "item"
+				}
+				{
+					id: "2B07BE49A5A3683B"
+					item: { count: 1, id: "minecraft:diamond_axe" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 3.5d
+		}
+		{
+			id: "03D0E9F88DED3CC8"
+			tasks: [
+				{
+					id: "1A4C0F1D467F501B"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(simplyswords:netherite_gear)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "23B17B0138EA6747"
+					item: { count: 1, id: "minecraft:netherite_sword" }
+					type: "item"
+				}
+				{
+					id: "48056076175D9777"
+					item: { count: 1, id: "minecraft:netherite_axe" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 3.5d
+		}
+		{
+			id: "6D46AA4F5F34536B"
+			tasks: [{
+				id: "21A48A6589A74F8C"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			id: "540AC4DA5893A833"
+			tasks: [{
+				id: "3E0AF627A47EB894"
+				item: { components: { "epicfight:skill": "epicfight:roll" }, count: 1, id: "epicfight:skillbook" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			id: "7C824548616CE9F8"
+			tasks: [{
+				id: "0BA6B19D0CCAD5D0"
+				item: { count: 1, id: "armageddon_mod:elvenite_armor_helmet" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -4.5d
+		}
+		{
+			id: "6A304819F7B8ECAD"
+			tasks: [{
+				id: "25A95A8695E9AF53"
+				item: { count: 1, id: "armageddon_mod:elvenite_armor_chestplate" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -3.5d
+		}
+		{
+			id: "066FD856280E1E7E"
+			tasks: [{
+				id: "55F293D376B4DBF8"
+				item: { count: 1, id: "armageddon_mod:elvenite_armor_leggings" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -2.5d
+		}
+		{
+			id: "741E63371D72B71C"
+			tasks: [{
+				id: "7E2C89B5328E1CB7"
+				item: { count: 1, id: "armageddon_mod:elvenite_armor_boots" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -1.5d
+		}
+		{
+			id: "7F9EAFF5F50CC69C"
+			tasks: [{
+				id: "19EA14117F49D939"
+				item: { count: 1, id: "armageddon_mod:voiderite_armor_helmet" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -4.5d
+		}
+		{
+			id: "20B003ED256D4BA7"
+			tasks: [{
+				id: "769A1B1BC36C51AD"
+				item: { count: 1, id: "armageddon_mod:voiderite_armor_chestplate" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -3.5d
+		}
+		{
+			id: "09D0E20B7C9BD830"
+			tasks: [{
+				id: "453A22434A2799DC"
+				item: { count: 1, id: "armageddon_mod:voiderite_armor_leggings" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -2.5d
+		}
+		{
+			id: "17E14C39AB177128"
+			tasks: [{
+				id: "63EC1D4B6AD5B17B"
+				item: { count: 1, id: "armageddon_mod:voiderite_armor_boots" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -1.5d
+		}
+		{
+			id: "602EF7318A166019"
+			tasks: [{
+				id: "3931F3B8B18B4DBF"
+				item: { count: 1, id: "armageddon_mod:calamitous_armor_helmet" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -4.5d
+		}
+		{
+			id: "1B577691C4F86F42"
+			tasks: [{
+				id: "162CA98C84EAD7C9"
+				item: { count: 1, id: "armageddon_mod:calamitous_armor_chestplate" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -3.5d
+		}
+		{
+			id: "5A297B7ADC733169"
+			tasks: [{
+				id: "2B98CBA6697AE6D5"
+				item: { count: 1, id: "armageddon_mod:calamitous_armor_leggings" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -2.5d
+		}
+		{
+			id: "79ABE954C2109999"
+			tasks: [{
+				id: "4BAEEB161BC00EB3"
+				item: { count: 1, id: "armageddon_mod:calamitous_armor_boots" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -1.5d
+		}
+		{
+			id: "6C832963BC5E2F24"
+			tasks: [{
+				id: "1BBBAC5B9DB4385E"
+				item: { count: 1, id: "armageddon_mod:bloody_armor_helmet" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -4.5d
+		}
+		{
+			id: "541023DCD2E54F1F"
+			tasks: [{
+				id: "70757053C8175204"
+				item: { count: 1, id: "armageddon_mod:bloody_armor_chestplate" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -3.5d
+		}
+		{
+			id: "42F152C2CDA3F8A3"
+			tasks: [{
+				id: "270E7BD2251F3E41"
+				item: { count: 1, id: "armageddon_mod:bloody_armor_leggings" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -2.5d
+		}
+		{
+			id: "76BE9DFF4DDD686E"
+			tasks: [{
+				id: "3577D6D51EAECBDA"
+				item: { count: 1, id: "armageddon_mod:bloody_armor_boots" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			id: "0E9FC13557CC43B3"
+			tasks: [{
+				id: "68DDE2DB7BC69BA4"
+				item: { count: 1, id: "armageddon_mod:helionite_armor_helmet" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -4.5d
+		}
+		{
+			id: "72FD2F9405C2F0FA"
+			tasks: [{
+				id: "44AFABD81F1BC4B4"
+				item: { count: 1, id: "armageddon_mod:helionite_armor_chestplate" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -3.5d
+		}
+		{
+			id: "2B499567C4CD48ED"
+			tasks: [{
+				id: "1DFF51B40ED36547"
+				item: { count: 1, id: "armageddon_mod:helionite_armor_leggings" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -2.5d
+		}
+		{
+			id: "74DB141C2EACB2D2"
+			tasks: [{
+				id: "22D6DB8AD0C3760F"
+				item: { count: 1, id: "armageddon_mod:helionite_armor_boots" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -1.5d
+		}
+		{
+			id: "2F31358F0D7094F9"
+			tasks: [{
+				id: "457E3D3D8EA93F4E"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(forge:elvenite_tools)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -6.0d
+		}
+		{
+			id: "35E74B88F9EFD5B2"
+			tasks: [{
+				id: "123BCE018861358E"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(forge:voiderite_tools)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -6.0d
+		}
+		{
+			id: "7E942AB10812231E"
+			tasks: [{
+				id: "25418B9968DEA6B8"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(forge:bloody_tools)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -6.0d
+		}
+		{
+			id: "7CE7BDCE773A3A19"
+			tasks: [{
+				id: "7C83899AD64B516D"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(forge:helionite_tools)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -6.0d
+		}
+		{
+			id: "42222BB1EEBBE158"
+			tasks: [{
+				id: "6FBFEAC5F30251FD"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(simplyswords:runic_weapons)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			id: "42ED03F1AADA1D03"
+			tasks: [{
+				id: "30B92A8302F34988"
+				item: { count: 1, id: "minecraft:shield" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -2.5d
+		}
+	]
+}

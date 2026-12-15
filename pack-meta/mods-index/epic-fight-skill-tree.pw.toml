@@ -1,0 +1,22 @@
+filename = 'epicfight-skilltree-neoforge-21.3.3-1.21.1.jar'
+name = 'Epic Fight: Skill Tree'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'epicskills-neoforge-21.3.3-1.21.1'
+
+[download]
+hash = 'b188dec317d4ae1feb5d40e5edad1629e05b7673'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7916859
+project-id = 1295882
+
+[[x-prismlauncher-dependencies]]
+addonId = '405076'
+type = 'REQUIRED'

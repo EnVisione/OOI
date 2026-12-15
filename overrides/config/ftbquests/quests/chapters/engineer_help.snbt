@@ -1,0 +1,21 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "engineer_help"
+	group: ""
+	id: "41AC3B17547F0A1E"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [{
+		id: "57E26430D7F222EA"
+		tasks: [{
+			count: 10L
+			id: "07ECB066A22FA5F3"
+			item: { count: 1, id: "create:copper_sheet" }
+			type: "item"
+		}]
+		x: -4.5d
+		y: -2.5d
+	}]
+}

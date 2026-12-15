@@ -1,0 +1,1358 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create"
+	group: "6B2535B944010482"
+	hide_quest_details_until_startable: true
+	hide_quest_until_deps_complete: true
+	id: "2F793C074F0F4597"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["06C764BFEC06B2B5"]
+			id: "751845922FB17E4E"
+			tasks: [{
+				id: "7B030882E0A374B5"
+				item: { count: 1, id: "create:super_glue" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["06C764BFEC06B2B5"]
+			id: "3786FCFCDA1E5AE1"
+			tasks: [{
+				id: "2D7B902A1B026374"
+				item: { count: 1, id: "create:goggles" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["06C764BFEC06B2B5"]
+			id: "34D861207DFEAD3B"
+			tasks: [{
+				id: "6365F7A3E4E66C7F"
+				item: { count: 1, id: "create:brown_toolbox" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7C7CEF42B9B8A5FC"]
+			id: "6278ACE1246B9C87"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "46FAF4386B59022E"
+					type: "random"
+				}
+				{
+					id: "6C76898D5EAC3A9E"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "7C1F374E82CC2624"
+				item: { count: 1, id: "create:gearbox" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["225530817B4D943D"]
+			id: "03909F6CD542706C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5ED2CBE8E2617844"
+					type: "random"
+				}
+				{
+					id: "14C8B8DA03F3E8DB"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4E55968722D0B35C"
+				item: { count: 1, id: "create:millstone" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["225530817B4D943D"]
+			id: "23646D16E123416D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "70193E6582B1FCA9"
+					type: "random"
+				}
+				{
+					id: "6CA86D2B12896378"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "create:mechanical_press"
+				criterion: ""
+				id: "78DBF315AEFED13B"
+				type: "advancement"
+			}]
+			x: -8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6278ACE1246B9C87"]
+			id: "58D032A21457EC8A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3050D1055C87B7E7"
+					type: "random"
+				}
+				{
+					id: "0879852DBE2C477E"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "create:encased_fan"
+				criterion: ""
+				id: "3ADC85412D294CE7"
+				type: "advancement"
+			}]
+			x: -8.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7C7CEF42B9B8A5FC"]
+			id: "126EEA42C3EDDE1A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "255C897C000BECA3"
+					type: "random"
+				}
+				{
+					id: "6DA6CA9870BC69C0"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1B7BEE2E8E62A4F6"
+				item: { count: 1, id: "create:clutch" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7C7CEF42B9B8A5FC"]
+			id: "2C52CC8B8C5B2633"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "174B24FEB79B124E"
+					type: "random"
+				}
+				{
+					id: "3E3E7C6EF1AD9013"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5B222A80E1B780C9"
+				item: { count: 1, id: "create:gearshift" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7C7CEF42B9B8A5FC"]
+			id: "225530817B4D943D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4C408F5C9A5F7A60"
+					type: "random"
+				}
+				{
+					id: "5F046CBE75B99679"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "6BBB0829C2332102"
+				item: { count: 1, id: "create:depot" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7C7CEF42B9B8A5FC"]
+			id: "3CB188C93856DE3A"
+			tasks: [{
+				id: "5AC71092DCB80361"
+				item: { count: 1, id: "create:andesite_funnel" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["7C7CEF42B9B8A5FC"]
+			id: "0E632514ABBD749C"
+			tasks: [{
+				id: "4D40C82BB566A0BA"
+				item: { count: 1, id: "create:andesite_tunnel" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0CFDC9A38D5CD094"]
+			id: "70C2A25CE4A08D63"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0DB93E392A12722E"
+					type: "random"
+				}
+				{
+					id: "6F9A699F4621C844"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "1A09BC55F1959904"
+				item: { count: 1, id: "create:copper_sheet" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["70C2A25CE4A08D63"]
+			id: "163DE5E3B9D4007C"
+			shape: "rsquare"
+			tasks: [{
+				id: "1BE7D9C92BF32E38"
+				item: { count: 1, id: "create:fluid_pipe" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["70C2A25CE4A08D63"]
+			id: "141F39541511BD89"
+			shape: "rsquare"
+			tasks: [{
+				advancement: "create:mechanical_pump_0"
+				criterion: ""
+				id: "327BB046A8B24F82"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["70C2A25CE4A08D63"]
+			id: "69E0652B114D0C52"
+			shape: "rsquare"
+			tasks: [{
+				id: "6F507F6A26895FE2"
+				item: { count: 1, id: "create:fluid_valve" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["70C2A25CE4A08D63"]
+			id: "5A034849B8CF0559"
+			shape: "rsquare"
+			tasks: [{
+				id: "3F7C2FBAFE700FF8"
+				item: { count: 1, id: "create:smart_fluid_pipe" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["70C2A25CE4A08D63"]
+			id: "5B6651216D134F22"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2BE003C7C6136C38"
+					type: "random"
+				}
+				{
+					id: "6F91DC6938098C2A"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "5B56C3F443664CE5"
+				item: { count: 1, id: "create:copper_casing" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["5B6651216D134F22"]
+			id: "13B8C39502A38312"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "47AFF87AB763D8A2"
+					type: "random"
+				}
+				{
+					id: "7AE4710A3FBA92F4"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "1DD26667C9178807"
+				item: { count: 1, id: "create:fluid_tank" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5B6651216D134F22"]
+			id: "3DE83504D26EAD3C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "60EA145CB0C7161D"
+					type: "random"
+				}
+				{
+					id: "4CD49D06D69944C3"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "060D0773F3DA74B6"
+				item: { count: 1, id: "create:hose_pulley" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5B6651216D134F22"]
+			id: "595453FCA9BBF5BE"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4810C9F4382F3CAB"
+					type: "random"
+				}
+				{
+					id: "58A64863726B7C60"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "687656C3E42DCEC6"
+				item: { count: 1, id: "create:item_drain" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5B6651216D134F22"]
+			id: "5C04AD2C90361D2B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0E70BD05EF276847"
+					type: "random"
+				}
+				{
+					id: "696E5C665F6725AE"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "1F145D5713614483"
+				item: { count: 1, id: "create:spout" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["5B6651216D134F22"]
+			id: "26B7022BDAA19E53"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7082E5895F5A11D2"
+					type: "random"
+				}
+				{
+					id: "5ADF46573C25F3C8"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "1A9697B25AA73AF9"
+				item: { count: 1, id: "create:portable_fluid_interface" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5B6651216D134F22"]
+			id: "61423F6744AD4873"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2082FF2512D38166"
+					type: "random"
+				}
+				{
+					id: "67ACF6435B824A3D"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "create:diving_suit"
+				criterion: ""
+				id: "0EF17206AA4CC577"
+				type: "advancement"
+			}]
+			x: 3.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5B6651216D134F22"]
+			id: "53BDD1239D3BE96C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "05C9C6E9F1C637AF"
+					type: "random"
+				}
+				{
+					id: "3A8CC0F4768AB46E"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "create:backtank"
+				criterion: ""
+				id: "2DC22D32BD3930C7"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["28F86E74507D169A"]
+			id: "1C39A92CD2174B89"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7183D067450A2B52"
+					type: "random"
+				}
+				{
+					id: "4422BF5A31D1E56C"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "16CDC0033EB25CB9"
+				item: { count: 1, id: "create_enchantment_industry:printer" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["28F86E74507D169A"]
+			id: "272C0D6633770A36"
+			rewards: [{
+				id: "2DD66DC1D30D734F"
+				item: {
+					components: {
+						"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2214DA24038FC0F1"
+				item: { count: 1, id: "create:experience_nugget" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["06C764BFEC06B2B5"]
+			id: "089A551F72A61419"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "508FB8DC6F7E6F30"
+					type: "random"
+				}
+				{
+					id: "09CFB1FFD787AD24"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "3CA0AB5E9F535E01"
+				item: { count: 1, id: "create:windmill_bearing" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["089A551F72A61419"]
+			id: "5226A19F39DDC1F4"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6F0754FD47BB2538"
+					type: "random"
+				}
+				{
+					id: "4072B20EC43DB94C"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5F1E4756A875E26E"
+				item: { count: 1, id: "create:linear_chassis" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["089A551F72A61419"]
+			id: "5757413FE90E1081"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3E923685DB03A7B5"
+					type: "random"
+				}
+				{
+					id: "45E79DE0F8C967BA"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1B1D45DEAE05D79C"
+				item: { count: 1, id: "create:radial_chassis" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["089A551F72A61419"]
+			id: "402402A9EA7BDA7A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1CEF1251B8DD9F34"
+					type: "random"
+				}
+				{
+					id: "69D1E37251E99877"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "49B37D56F991F318"
+				item: { count: 1, id: "create:mechanical_piston" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["089A551F72A61419"]
+			id: "2DC63FB8BC344B06"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7697F86C4C4E77DA"
+					type: "random"
+				}
+				{
+					id: "1B4A5237CD253BD8"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "743535080E36D710"
+				item: { count: 1, id: "create:mechanical_bearing" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["089A551F72A61419"]
+			id: "618D8BFCFB6B8E1A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1B72D3D4C7B7B0D5"
+					type: "random"
+				}
+				{
+					id: "18C82D528FB184D4"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "064F96A5F89A3897"
+				item: { count: 1, id: "create:sail_frame" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["089A551F72A61419"]
+			id: "16D443535472D5AB"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1EFF4C5990AC93A5"
+					type: "random"
+				}
+				{
+					id: "49F03210ED9FCBE2"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0900F0A84CFED646"
+				item: { count: 1, id: "create:mechanical_drill" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["089A551F72A61419"]
+			id: "6959388766498BD7"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4865F70C74A6936D"
+					type: "random"
+				}
+				{
+					id: "7543E5F6CA1CAAE8"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "create:saw_processing"
+				criterion: ""
+				id: "6A27D30CC919D433"
+				type: "advancement"
+			}]
+			x: -2.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["089A551F72A61419"]
+			id: "26A1E9FB69351712"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "53DB7513890ABBC8"
+					type: "random"
+				}
+				{
+					id: "07CE2A58F6C6DB8B"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1EF22867C072BFD1"
+				item: { count: 1, id: "create:mechanical_harvester" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["089A551F72A61419"]
+			id: "14F0B261C1002159"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6434BBEDFFCC67AE"
+					type: "random"
+				}
+				{
+					id: "7EC39C1D94ABE19E"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7FEAF8CC24DB5A11"
+				item: { count: 1, id: "create:mechanical_plough" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["089A551F72A61419"]
+			id: "51E554FDB97A662E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5E5B20CE0B52AA95"
+					type: "random"
+				}
+				{
+					id: "349DE1FC4CD6F6AA"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "13FD62B956EB17C0"
+				item: { count: 1, id: "create:portable_storage_interface" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["70C2A25CE4A08D63"]
+			id: "6DD886411DAC6D77"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6C578B2EAC374283"
+					type: "random"
+				}
+				{
+					id: "7E329FB6B401B4B3"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "14D2C817664B88E1"
+				item: { count: 1, id: "create:iron_sheet" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6DD886411DAC6D77"]
+			id: "48E67E135B6CB376"
+			shape: "diamond"
+			tasks: [{
+				id: "165238F84AD18341"
+				item: { count: 1, id: "create:schematic_table" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6DD886411DAC6D77"]
+			id: "0F5F50CAB73BEC8A"
+			shape: "diamond"
+			tasks: [{
+				id: "42DEA157765038DB"
+				item: { count: 1, id: "create:schematicannon" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6DD886411DAC6D77"]
+			id: "18AE3D84E7FCCA04"
+			shape: "diamond"
+			tasks: [{
+				id: "17EA5990D024D761"
+				item: { count: 1, id: "create:empty_schematic" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6278ACE1246B9C87"]
+			id: "07BC585A93C06003"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2D8A15FE4FA10216"
+					type: "random"
+				}
+				{
+					id: "1ECF6D05DDCBC1CC"
+					item: {
+						components: {
+							"ftbquests:missing_item": "steampunkrpg_content:steampunk_experience_gem"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "78C1C3E9A58F4A42"
+					item: { count: 1, id: "create:gantry_carriage" }
+					type: "item"
+				}
+				{
+					id: "5C9C08CB85770275"
+					item: { count: 1, id: "create:gantry_shaft" }
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5C04AD2C90361D2B"]
+			id: "28F86E74507D169A"
+			shape: "rsquare"
+			tasks: [{
+				id: "53A4164B445F0B49"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 8.5d
+		}
+		{
+			id: "06C764BFEC06B2B5"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "2B3D63DC8A96C505"
+				stage: "steampunk1"
+				type: "gamestage"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06C764BFEC06B2B5"]
+			id: "1617A0115A67E5D7"
+			tasks: [{
+				id: "23E806CFC5A4CA89"
+				item: { count: 1, id: "create:wrench" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["06C764BFEC06B2B5"]
+			id: "7C7CEF42B9B8A5FC"
+			tasks: [{
+				id: "7A6A535507FD9A28"
+				type: "checkmark"
+			}]
+			x: -5.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["06C764BFEC06B2B5"]
+			id: "0CFDC9A38D5CD094"
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					advancement: "create:windmill"
+					criterion: ""
+					id: "55266DF2547A3D94"
+					type: "advancement"
+				}
+				{
+					advancement: "create:portable_storage_interface"
+					criterion: ""
+					id: "3D07BB616A969C99"
+					type: "advancement"
+				}
+				{
+					advancement: "create:contraption_actors"
+					criterion: ""
+					id: "3F3845554341BB6C"
+					type: "advancement"
+				}
+				{
+					count: 100L
+					id: "0F1F3EC996531756"
+					item: { count: 1, id: "over_stars_content:energised_bread" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6DD886411DAC6D77"]
+			id: "69CAB090FB28F5DF"
+			tasks: [{
+				id: "60F4583B83CBA272"
+				item: { count: 1, id: "create:steam_engine" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6DD886411DAC6D77"]
+			id: "66E3F61FB9373CF4"
+			tasks: [{
+				id: "1497857B866EB84F"
+				item: { count: 1, id: "create:steam_whistle" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6DD886411DAC6D77"]
+			id: "1406825AD29C44BA"
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					count: 100L
+					id: "4B47C82524CB64EB"
+					item: { count: 1, id: "create:brass_ingot" }
+					type: "item"
+				}
+				{
+					advancement: "create:steam_engine_maxed"
+					criterion: ""
+					id: "3408B1912D34F075"
+					type: "advancement"
+				}
+				{
+					advancement: "create:steam_engine"
+					criterion: ""
+					id: "1B332A64F6F84D62"
+					type: "advancement"
+				}
+			]
+			x: 6.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6DD886411DAC6D77"]
+			id: "67C9622DE179F994"
+			shape: "square"
+			tasks: [{
+				id: "23634C73C7275C66"
+				item: { count: 1, id: "create:mechanical_piston" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6DD886411DAC6D77"]
+			id: "085BEAC3205764E4"
+			shape: "square"
+			tasks: [{
+				id: "5E6DB8F854D4D54A"
+				item: { count: 1, id: "create:sticky_mechanical_piston" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6DD886411DAC6D77"]
+			id: "195C1F67841BEA63"
+			shape: "square"
+			tasks: [{
+				id: "0112D6F45AC38476"
+				item: { count: 1, id: "create:cart_assembler" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6DD886411DAC6D77"]
+			id: "73A4D302BA1120C7"
+			shape: "square"
+			tasks: [{
+				id: "6ECF6F9B0FE2B930"
+				item: { count: 1, id: "create:rope_pulley" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6DD886411DAC6D77"]
+			id: "7BBF7AE180563CB3"
+			shape: "square"
+			tasks: [{
+				id: "1728F5589DD477AE"
+				item: { count: 1, id: "create:speedometer" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6DD886411DAC6D77"]
+			id: "5D0F95094BC26DD5"
+			shape: "square"
+			tasks: [{
+				id: "7B67EAEC5A67C0E0"
+				item: { count: 1, id: "create:stressometer" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6DD886411DAC6D77"]
+			id: "6C89E81A9F8E9D8F"
+			shape: "square"
+			tasks: [{
+				id: "0EC630FC2839AFDB"
+				item: { count: 1, id: "create:weighted_ejector" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["089A551F72A61419"]
+			id: "446DDDAF3A022EAD"
+			tasks: [{
+				id: "3D8E6276C6917690"
+				item: { count: 1, id: "create:redstone_contact" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7375C2550F367FF1"]
+			id: "7B64009111977EA6"
+			shape: "diamond"
+			tasks: [{
+				id: "1AA79D7EE30EB8E1"
+				item: { count: 1, id: "create:item_vault" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7375C2550F367FF1"]
+			id: "1E390E2C3EEB8616"
+			shape: "diamond"
+			tasks: [{
+				id: "61547BDD19ABC334"
+				item: { count: 1, id: "create:packager" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7375C2550F367FF1"]
+			id: "6BEC9713ABEC2FAE"
+			shape: "diamond"
+			tasks: [{
+				id: "6D6855587F3A289D"
+				item: { count: 1, id: "create:repackager" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7375C2550F367FF1"]
+			id: "393C255E3D8362D9"
+			shape: "diamond"
+			tasks: [{
+				id: "374DD651E43F8F54"
+				item: { count: 1, id: "create:package_frogport" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6DD886411DAC6D77"]
+			id: "7375C2550F367FF1"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "3EAD26CA220B4D36"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 0.5d
+		}
+	]
+}

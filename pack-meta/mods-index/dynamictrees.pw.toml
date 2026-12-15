@@ -1,0 +1,22 @@
+filename = 'dynamictrees-neoforge-1.21.1-1.7.2.jar'
+name = 'Dynamic Trees'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'DynamicTrees-NeoForge-1.21.1 1.7.2'
+
+[download]
+hash = 'c16fae939c0f305af46ad585150a33565a06129e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8227322
+project-id = 252818
+
+[[x-prismlauncher-dependencies]]
+addonId = '478155'
+type = 'OPTIONAL'

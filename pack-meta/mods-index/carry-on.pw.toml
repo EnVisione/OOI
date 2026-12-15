@@ -1,0 +1,19 @@
+filename = 'carryon-neoforge-1.21.1-2.2.6.13.jar'
+name = 'Carry On'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'carryon-neoforge-1.21.1-2.2.6.13'
+
+[download]
+hash = '2ceb0d9284525b6cb2a214c88cf6511cab91f601'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8512888
+project-id = 274259

@@ -1,0 +1,19 @@
+filename = 'nebulus_giant_jungle_tree-2.1-neoforge-1.21.1.jar'
+name = "Nebulus' Jungle Tree"
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'nebulus_giant_jungle_tree-2.1-neoforge-1.21.1.jar'
+
+[download]
+hash = '680035f96a666447659428ca36582166a0ec6124'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6410329
+project-id = 1035265

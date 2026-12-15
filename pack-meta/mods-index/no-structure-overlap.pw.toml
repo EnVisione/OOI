@@ -1,0 +1,19 @@
+filename = 'nostructureoverlap-3.0.1.jar'
+name = 'No Structure Overlap'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'nostructureoverlap-3.0.1.jar'
+
+[download]
+hash = '08303e450b05c2169106a9817427f15fe4d3ed88'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9243805
+project-id = 1345407

@@ -1,0 +1,150 @@
+{
+	id: "74F0EBF4EA0225B1"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{
+			count: 3
+			id: "07950E8AB94147C4"
+			item: {
+				count: 1
+				id: "immersiveengineering:component_iron"
+			}
+		}
+		{
+			count: 2
+			id: "1B6C345ADAF5A816"
+			item: {
+				count: 1
+				id: "immersiveengineering:component_steel"
+			}
+		}
+		{
+			count: 8
+			id: "5B6546EB295748D0"
+			item: {
+				count: 1
+				id: "immersiveengineering:stick_treated"
+			}
+		}
+		{
+			count: 3
+			id: "28D85581312F1C0C"
+			item: {
+				count: 1
+				id: "immersiveengineering:stick_iron"
+			}
+		}
+		{
+			count: 15
+			id: "0DBBE5FD68D3F029"
+			item: {
+				count: 1
+				id: "immersiveengineering:hemp_fiber"
+			}
+		}
+		{
+			count: 3
+			id: "32EBE3A488415F1C"
+			item: {
+				count: 1
+				id: "immersiveengineering:hemp_fabric"
+			}
+		}
+		{
+			count: 3
+			id: "5A52D8EB9721A146"
+			item: {
+				count: 1
+				id: "immersiveengineering:coal_coke"
+			}
+		}
+		{
+			count: 3
+			id: "3F886A9583ED543A"
+			item: {
+				count: 1
+				id: "immersiveengineering:wire_copper"
+			}
+		}
+		{
+			count: 2
+			id: "04A7977DC784A6E6"
+			item: {
+				count: 1
+				id: "immersiveengineering:wire_electrum"
+			}
+		}
+		{
+			count: 2
+			id: "135F273D7A0440EA"
+			item: {
+				count: 1
+				id: "immersiveengineering:wire_aluminum"
+			}
+		}
+		{
+			count: 2
+			id: "20564FE8E6FD5DB2"
+			item: {
+				count: 1
+				id: "immersiveengineering:ingot_aluminum"
+			}
+		}
+		{
+			count: 2
+			id: "25ECDD64BA922AB3"
+			item: {
+				count: 1
+				id: "immersiveengineering:ingot_lead"
+			}
+		}
+		{
+			count: 2
+			id: "5233C065ECD3AD66"
+			item: {
+				count: 1
+				id: "immersiveengineering:ingot_silver"
+			}
+		}
+		{
+			count: 2
+			id: "0964EF674C3EDB99"
+			item: {
+				count: 1
+				id: "immersiveengineering:ingot_nickel"
+			}
+		}
+		{ id: "28A5DDB9EBCC4159", item: { count: 1, id: "immersiveengineering:ingot_uranium" } }
+		{ id: "61FC4CDC15408DD2", item: { count: 1, id: "immersiveengineering:ingot_constantan" } }
+		{ id: "6A951577D7E4AACB", item: { count: 1, id: "immersiveengineering:ingot_electrum" } }
+		{ id: "175FBB6589DC8793", item: { count: 1, id: "immersiveengineering:ingot_steel" } }
+		{
+			count: 2
+			id: "0E1561E9BAA7354B"
+			item: {
+				count: 1
+				id: "immersiveengineering:hammer"
+			}
+		}
+		{ id: "6519223FD2518BC3", item: { count: 1, id: "immersiveengineering:wirecutter" } }
+		{ id: "59E0B33D24EC2C0A", item: { count: 1, id: "immersiveengineering:toolbox" } }
+		{
+			count: 3
+			id: "5A4FE939EE4F6BC3"
+			item: {
+				count: 1
+				id: "immersiveengineering:wirecoil_copper"
+			}
+		}
+		{
+			count: 2
+			id: "5835BFFC4DD630FD"
+			item: {
+				count: 1
+				id: "immersiveengineering:conveyor_basic"
+			}
+		}
+	]
+	use_title: true
+}

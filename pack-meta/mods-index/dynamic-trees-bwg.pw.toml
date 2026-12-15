@@ -1,0 +1,30 @@
+filename = 'dtbwg-1.1.0-BETA02.jar'
+name = "Dynamic Trees - Oh The Biomes We've Gone"
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'DynamicTreesBWG-NeoForge-1.21.1 1.1.0-BETA02'
+
+[download]
+hash = '70652596042c6a74d395288d01b7e3b564661792'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7208105
+project-id = 1269211
+
+[[x-prismlauncher-dependencies]]
+addonId = '478155'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1070751'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '252818'
+type = 'REQUIRED'

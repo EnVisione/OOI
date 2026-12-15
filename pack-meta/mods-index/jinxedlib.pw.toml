@@ -1,0 +1,19 @@
+filename = 'jinxedlib-neoforge-1.21.1-1.0.4.jar'
+name = 'JinxedLib'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'jinxedlib-neoforge-1.21.1-1.0.4.jar'
+
+[download]
+hash = '4fcb38e30b7654cf94bdf7b4e1511ed860c31aae'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6727693
+project-id = 1203401

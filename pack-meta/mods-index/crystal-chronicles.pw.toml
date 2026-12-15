@@ -1,0 +1,34 @@
+filename = 'crystal_chronicles-0.1.4-alpha.jar'
+name = "Crystal Chronicles - Iron's Spells 'n Spellbooks"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'crystal_chronicles-0.1.4-alpha.jar'
+
+[download]
+hash = 'b9627bd03ad4e8b5037905732b775bb20d9dcc1b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9144146
+project-id = 1153374
+
+[[x-prismlauncher-dependencies]]
+addonId = '852512'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '817423'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '855414'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '854949'
+type = 'REQUIRED'

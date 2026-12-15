@@ -1,0 +1,98 @@
+{
+	consume_items: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aquatic_gather"
+	group: ""
+	id: "7534C671BEED1DC4"
+	images: [ ]
+	order_index: 20
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			dependencies: ["5C2DE927929D5E00"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			id: "22E388753021BB7D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/gamestage remove @p oceanographer1 true"
+					id: "109104CCED96C346"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @p reset 6EF607DEA08322FA"
+					id: "0AC82B9BB48E9449"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/tellraw @p {\"text\":\"Thanks for helping us Sir! Your rewards have been granted!\",\"color\":\"white\",\"bold\":true}"
+					id: "457952B07574D3B5"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					count: 2
+					id: "5049FD28E57ADD18"
+					item: {
+						components: {
+							"ftbquests:missing_item": "quest_token_api:quest_token"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					id: "71142369611AC69C"
+					table_id: 5618260505225790032L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @p reset 5C2DE927929D5E00"
+					id: "25B33DE64DBFB4B8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				id: "354E0FFDAF106B6F"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			id: "5C2DE927929D5E00"
+			tasks: [
+				{
+					count: 150L
+					id: "4CE4159E6525C1FB"
+					item: { count: 1, id: "minecraft:kelp" }
+					type: "item"
+				}
+				{
+					count: 200L
+					id: "497EC1DCF1242CB8"
+					item: { count: 1, id: "minecraft:seagrass" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 1.5d
+		}
+	]
+}

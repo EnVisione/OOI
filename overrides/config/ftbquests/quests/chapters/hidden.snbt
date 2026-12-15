@@ -1,0 +1,32 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "hidden"
+	group: ""
+	id: "5CF54AA655D60FFC"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4A7075909CF0F93B"
+			tasks: [{
+				id: "1E1F0C1D7A43AB0E"
+				stage: "knight"
+				type: "gamestage"
+			}]
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			id: "477EBD7497314121"
+			tasks: [{
+				id: "1194A33CCDBC9B83"
+				stage: "mage"
+				type: "gamestage"
+			}]
+			x: -0.5d
+			y: -1.5d
+		}
+	]
+}

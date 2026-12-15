@@ -1,0 +1,26 @@
+filename = 'jei-1.21.1-neoforge-19.64.0.455.jar'
+name = 'Just Enough Items (JEI)'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '19.64.0.455 for NeoForge 1.21.1'
+
+[download]
+hash = 'f6d6fc08d54c40752926b570a2220471e8c45c1a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9205121
+project-id = 238222
+
+[[x-prismlauncher-dependencies]]
+addonId = '1689768'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1700987'
+type = 'OPTIONAL'

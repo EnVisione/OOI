@@ -1,0 +1,111 @@
+{
+	consume_items: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "guards_equipment"
+	group: ""
+	id: "0259B5F85C167569"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			dependencies: ["2737F159A5BC840C"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			id: "0E586DE4361B18CF"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/gamestage remove @p armorer2 true"
+					id: "7ECCE2941EA08E32"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @p reset 042F41D0F47DC1A3"
+					id: "13AB896E3126E108"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					command: "/tellraw @p {\"text\":\"Thanks for helping us Sir! Your rewards have been granted!\",\"color\":\"white\",\"bold\":true}"
+					id: "53B7EAE4013BFD52"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					count: 5
+					id: "65444E8F754D30B2"
+					item: {
+						components: {
+							"ftbquests:missing_item": "quest_token_api:quest_token"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					exclude_from_claim_all: true
+					id: "52E5E2416A68FD79"
+					table_id: 5618260505225790032L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @p reset 2737F159A5BC840C"
+					id: "382542C7B31F3526"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				id: "5BEA67FCEB8A166B"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			id: "2737F159A5BC840C"
+			tasks: [
+				{
+					count: 24L
+					id: "68D26AD96F600BDB"
+					item: { count: 1, id: "minecraft:arrow" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "30983FAE899227C0"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "796C1C3F957BF1E1"
+					item: { count: 1, id: "minecraft:flint" }
+					type: "item"
+				}
+				{
+					count: 30L
+					id: "7DEBC9F1D300139C"
+					item: { count: 1, id: "minecraft:stick" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 1.0d
+		}
+	]
+}

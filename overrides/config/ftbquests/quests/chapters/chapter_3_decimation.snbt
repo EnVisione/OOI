@@ -1,0 +1,180 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_3_decimation"
+	group: "284BBCFA674D5F8A"
+	id: "393E2F371DEB97A7"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4730C723FB4A5373"
+			tasks: [{
+				id: "4BA4C36D9A65072C"
+				item: { count: 1, id: "fdbosses:eye_of_malkuth" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4730C723FB4A5373"]
+			id: "373AEADC6C909EE4"
+			tasks: [{
+				id: "68D8DE530A8CE8A4"
+				structure: "fdbosses:malkuth_arena"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["373AEADC6C909EE4"]
+			id: "536BC18D84DDEFD0"
+			tasks: [{
+				id: "512BEE9B07230248"
+				item: { count: 1, id: "fdbosses:malkuth_trophy" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "29388EF803E5D5D7"
+			tasks: [{
+				id: "0C12001F7960EE65"
+				item: { count: 1, id: "cataclysm:flame_eye" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			id: "07D46EF1D845352A"
+			tasks: [{
+				id: "67A3468CDA1B2C1E"
+				item: { count: 1, id: "fdbosses:fire_and_ice_core" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["536BC18D84DDEFD0"]
+			id: "598E8BC4D0308044"
+			tasks: [{
+				id: "1C222C2D5DE1AF04"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["536BC18D84DDEFD0"]
+			id: "0397B58E3CA6C0A5"
+			tasks: [{
+				id: "0259B6BDE5C15674"
+				item: { count: 1, id: "irons_spellbooks:lightning_rune" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["536BC18D84DDEFD0"]
+			id: "22A0697F3C319AD8"
+			tasks: [{
+				id: "13166A1D180A79A7"
+				item: { count: 1, id: "minecraft:ender_eye" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["536BC18D84DDEFD0"]
+			id: "06B389D8B6C6BD4E"
+			tasks: [{
+				id: "085A317778D04A5C"
+				item: { count: 1, id: "biomeswevegone:firecracker_flower_bush" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			id: "440CFBD6767D4A28"
+			tasks: [{
+				id: "76487932BC7CBE2B"
+				item: { count: 1, id: "minecraft:blaze_powder" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			id: "1035BC5600CB567E"
+			tasks: [{
+				id: "4B9220D9AD10EC38"
+				item: { count: 1, id: "minecraft:netherite_scrap" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			id: "24D7643A41C2B483"
+			tasks: [{
+				id: "72DC8684D62DB321"
+				item: { count: 1, id: "biomeswevegone:skyris_log" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.5d
+		}
+		{
+			id: "68FF816161F1FADB"
+			tasks: [{
+				id: "556089DAE029AC0B"
+				item: { count: 1, id: "biomeswevegone:skyris_vine" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["29388EF803E5D5D7"]
+			id: "116392A6AA86093C"
+			tasks: [{
+				id: "17354C9D63338D7E"
+				structure: "cataclysm:burning_arena"
+				type: "structure"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			id: "46318FFD280ED03A"
+			tasks: [{
+				id: "46862A5E4C1258E2"
+				item: { count: 1, id: "over_stars_content:charged_eye" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["536BC18D84DDEFD0"]
+			id: "3852D88BFD09B22A"
+			tasks: [{
+				id: "54C5518DC69F04AF"
+				item: { count: 1, id: "knightlib:great_essence" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+	]
+}

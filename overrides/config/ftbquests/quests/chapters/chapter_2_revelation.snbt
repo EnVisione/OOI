@@ -1,0 +1,242 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_2_revelation"
+	group: "284BBCFA674D5F8A"
+	id: "2FA0E3D694BAB272"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5E531282139C29D3"
+			tasks: [{
+				id: "1B60442160E89ACC"
+				structure: "#integrated_villages:villages"
+				type: "structure"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "3F600D54029E2896"
+			tasks: [{
+				id: "0E1BAC7AB073E366"
+				stage: "villageaccept"
+				type: "gamestage"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "726F37025237BB5C"
+			tasks: [{
+				id: "7B177ABB34D4C6B9"
+				item: { count: 1, id: "minecraft:oak_log" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "785B702060A82AC6"
+			tasks: [{
+				id: "6ABC179125142E8C"
+				item: { count: 1, id: "armageddon_mod:iron_remote" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "2918A6AAFAC4CE2F"
+			tasks: [{
+				entity: "armageddon_mod:the_iron_colossus"
+				id: "72FF9CE3FBAC13EE"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			id: "30AFC5D6C0EBC81C"
+			tasks: [{
+				id: "1756158DCD7735C8"
+				item: { count: 1, id: "minecraft:oak_log" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			id: "47A32F215F548C1A"
+			tasks: [{
+				advancement: "minecraft:adventure/hero_of_the_village"
+				criterion: ""
+				id: "1169060E8C74AE81"
+				type: "advancement"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			id: "5708867F9E18C039"
+			tasks: [{
+				id: "6BAE841E7F26B642"
+				stage: "raidwin"
+				type: "gamestage"
+			}]
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			id: "0AA4702EB2BCBE6C"
+			tasks: [{
+				id: "5737EDC645A4A143"
+				item: { count: 1, id: "armageddon_mod:colossal_iron_ingot" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "254E03E2F4B33AC2"
+			tasks: [{
+				id: "2B6AD39DBC1C8FE6"
+				item: { count: 1, id: "armageddon_mod:colossal_shield" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			id: "5EF496EAF964A370"
+			tasks: [{
+				id: "693291ACAD40DA57"
+				item: { count: 1, id: "minecraft:raw_iron" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			id: "3508082CFC383DC8"
+			tasks: [
+				{
+					id: "776F56073BA8B6F5"
+					item: { count: 1, id: "create:mechanical_press" }
+					type: "item"
+				}
+				{
+					id: "23DAC36038E164D2"
+					item: { count: 1, id: "create:depot" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			id: "706A81CFC9566665"
+			tasks: [{
+				id: "1984D52AE44F2DF6"
+				item: { count: 1, id: "minecraft:iron_helmet" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			id: "05EA70CC297467CD"
+			tasks: [{
+				id: "12B5D66951491A12"
+				item: { count: 1, id: "minecraft:iron_chestplate" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 4.5d
+		}
+		{
+			id: "37CC1EB876D6D610"
+			tasks: [{
+				id: "178DC4F1571F28DA"
+				item: { count: 1, id: "minecraft:iron_leggings" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 4.5d
+		}
+		{
+			id: "4F5510E9651F88E1"
+			tasks: [{
+				id: "21022DA9E8A0FE7E"
+				item: { count: 1, id: "minecraft:iron_boots" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.5d
+		}
+		{
+			id: "182B9741B073A68E"
+			tasks: [{
+				id: "50E0F7C17EA61571"
+				item: { count: 1, id: "armageddon_mod:strange_coin" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			id: "700BC97D3CC27D5B"
+			tasks: [{
+				entity: "armageddon_mod:the_gobelin_lord"
+				id: "7685B8DE8CB10386"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			id: "00E29B2D8CD05FA1"
+			tasks: [{
+				id: "32F117BB0A8B4DD6"
+				item: { count: 1, id: "minecraft:oak_log" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			id: "4A3C9D31A60B0CB3"
+			tasks: [{
+				id: "064D277F08EDFD0B"
+				item: { count: 1, id: "minecraft:oak_log" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			id: "534116A9FE5100E7"
+			tasks: [{
+				id: "66760D1C58DED575"
+				item: { count: 1, id: "armageddon_mod:gilded_plate" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -1.5d
+		}
+		{
+			id: "253D6C3DBD29F899"
+			tasks: [{
+				id: "2E2AB38A26368CA2"
+				item: { count: 1, id: "armageddon_mod:gilded_shackles" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 1.5d
+		}
+	]
+}

@@ -1,0 +1,19 @@
+filename = 'balm-neoforge-1.21.1-21.0.66.jar'
+name = 'Balm'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'balm-neoforge-1.21.1-21.0.66.jar'
+
+[download]
+hash = 'dd3606a349f4a3c8fb5bd0ab22905675c02b0d74'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8969738
+project-id = 531761

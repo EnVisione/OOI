@@ -1,0 +1,123 @@
+{
+	consume_items: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mining_trip"
+	group: ""
+	id: "68F61A9C89B20670"
+	images: [ ]
+	order_index: 27
+	quest_links: [ ]
+	quests: [
+		{
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			id: "4D6E1E13D4B95687"
+			tasks: [
+				{
+					count: 10L
+					id: "4077F70056F3AF1A"
+					item: { count: 1, id: "minecraft:raw_iron" }
+					type: "item"
+				}
+				{
+					count: 15L
+					id: "4334EBEC9CA85792"
+					item: { count: 1, id: "minecraft:raw_copper" }
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "311EE33FCA74DDDC"
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "33B27339AED0DC05"
+					item: { count: 1, id: "minecraft:raw_gold" }
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "4572CBF8803C022B"
+					item: { count: 1, id: "minecraft:cobblestone" }
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "187DD7D6EA5D2614"
+					item: { count: 1, id: "minecraft:lapis_lazuli" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["4D6E1E13D4B95687"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			id: "6A562A8726BFA4AE"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/gamestage remove @p miner2 true"
+					id: "28AE4F43538F5E82"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @p reset 7E22DCCACF791CB6"
+					id: "27819CD120E8EA71"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/tellraw @p {\"text\":\"Thanks for helping us Sir! Your rewards have been granted!\",\"color\":\"white\",\"bold\":true}"
+					id: "30712F0A11749F57"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					count: 11
+					id: "0FEE26328F7BDA86"
+					item: {
+						components: {
+							"ftbquests:missing_item": "quest_token_api:quest_token"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					exclude_from_claim_all: true
+					id: "2815F876073F9A6E"
+					table_id: 5618260505225790032L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @p reset 4D6E1E13D4B95687"
+					id: "19869B32D989EFBE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				id: "195BE379DCDF7156"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.5d
+		}
+	]
+}

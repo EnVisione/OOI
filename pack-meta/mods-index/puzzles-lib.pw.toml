@@ -1,0 +1,19 @@
+filename = 'puzzleslib-v21.1.65-mc1.21.1+neoforge.jar'
+name = 'Puzzles Lib'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'v21.1.65-mc1.21.1+neoforge'
+
+[download]
+hash = 'cc24aa9f22a3c9e55f1ce461625bccb7b5fb09c7'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9276690
+project-id = 495476

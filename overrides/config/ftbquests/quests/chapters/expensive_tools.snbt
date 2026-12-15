@@ -1,0 +1,110 @@
+{
+	consume_items: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "expensive_tools"
+	group: ""
+	id: "47B3C976931F86E2"
+	images: [ ]
+	order_index: 18
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			dependencies: ["24F683E6FEA01467"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			id: "757B08636EC26E15"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/gamestage remove @p toolsmith2 true"
+					id: "542C34CCBFDDB494"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @p reset 4F0E8DC70F6BB428"
+					id: "2DB3BB5E07AB27F8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/tellraw @p {\"text\":\"Thanks for helping us Sir! Your rewards have been granted!\",\"color\":\"white\",\"bold\":true}"
+					id: "0985E5CE6415EAC0"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					count: 9
+					id: "3304D2A10C0E5AEB"
+					item: {
+						components: {
+							"ftbquests:missing_item": "quest_token_api:quest_token"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					exclude_from_claim_all: true
+					id: "33BA7EC864774FB7"
+					table_id: 5618260505225790032L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @p reset 24F683E6FEA01467"
+					id: "4E72E6E05AA2E4B5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				id: "0305FAEF976183D3"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			id: "24F683E6FEA01467"
+			tasks: [
+				{
+					id: "40EAA6400E9B45AD"
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					count: 15L
+					id: "2C428682F0B730F4"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					count: 50L
+					id: "41C81F47BE979C93"
+					item: { count: 1, id: "minecraft:stick" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "236EC0402076F256"
+					item: { count: 1, id: "minecraft:furnace" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 0.5d
+		}
+	]
+}

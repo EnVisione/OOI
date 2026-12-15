@@ -1,0 +1,22 @@
+filename = 'villagernames-1.21.1-8.9.jar'
+name = 'Villager Names'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[Fabric/Forge/Neo] 1.21.1-8.9 | Villager Names'
+
+[download]
+hash = '320bbb0903cfba836f07ee2dd10ae2df36cfd01a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9272144
+project-id = 345854
+
+[[x-prismlauncher-dependencies]]
+addonId = '342584'
+type = 'REQUIRED'

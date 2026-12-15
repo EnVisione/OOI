@@ -1,0 +1,19 @@
+filename = 'Ixeris-4.6.10+1.21.1-neoforge.jar'
+name = 'Ixeris'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Ixeris 4.6.10+1.21.1-neoforge'
+
+[download]
+hash = '0635de4635d2d5cd784eaba62a17d2544e1cf4dd'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9254050
+project-id = 1285307

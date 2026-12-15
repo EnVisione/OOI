@@ -1,0 +1,19 @@
+filename = 'bettersafebed-neoforge-1.21-16.jar'
+name = 'Better Safe Bed'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1', '1.21.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[NeoForge] v1.21-16'
+
+[download]
+hash = 'ae3ba4dd8616dfb235e0764e54f9b0eb2bd69f28'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5504769
+project-id = 484804

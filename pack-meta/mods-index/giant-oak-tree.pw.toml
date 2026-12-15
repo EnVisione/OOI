@@ -1,0 +1,19 @@
+filename = 'giant_oak_tree-1.0.0-neoforge-1.21.1.jar'
+name = 'Giant Oak Tree'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'giant_oak_tree-1.0.0-neoforge-1.21.1.jar'
+
+[download]
+hash = 'ddafc00db3c7f0a314828aadebd2315becf6da7f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7578078
+project-id = 1454374

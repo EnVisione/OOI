@@ -1,0 +1,105 @@
+{
+	consume_items: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "guards_weapons"
+	group: ""
+	id: "166D1C02B12131AF"
+	images: [ ]
+	order_index: 19
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			dependencies: ["539BEEB9A5417E86"]
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			id: "061B7E7431526F4B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/gamestage remove @p weaponsmith1 true"
+					id: "62C6A3694F1E3F60"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @p reset 746F364E74D8AD93"
+					id: "59B5D36B5FFBD4FE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/tellraw @p {\"text\":\"Thanks for helping us Sir! Your rewards have been granted!\",\"color\":\"white\",\"bold\":true}"
+					id: "7214428B188EAE84"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					count: 6
+					id: "437EC08A6C623AE7"
+					item: {
+						components: {
+							"ftbquests:missing_item": "quest_token_api:quest_token"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					exclude_from_claim_all: true
+					id: "4AF7E0299B0AA201"
+					table_id: 5618260505225790032L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/ftbquests change_progress @p reset 539BEEB9A5417E86"
+					id: "5004F3C0EE22E69B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				id: "4A6851F19EF8398E"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			hide_details_until_startable: true
+			hide_until_deps_visible: true
+			id: "539BEEB9A5417E86"
+			tasks: [
+				{
+					count: 15L
+					id: "6551422ADED56EA2"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					count: 30L
+					id: "72E6A098CF49C46E"
+					item: { count: 1, id: "minecraft:stick" }
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "6D5FA4A608CEF52B"
+					item: { count: 1, id: "minecraft:flint" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+	]
+}

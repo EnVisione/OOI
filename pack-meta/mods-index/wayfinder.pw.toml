@@ -1,0 +1,26 @@
+filename = 'Wayfinder-NeoForge-1.2.7-mc1.21.1.jar'
+name = 'Wayfinder'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Wayfinder-NeoForge-1.2.7'
+
+[download]
+hash = 'fb96ee0b54756f3c245cb0c780617f383b679fda'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9085779
+project-id = 1204282
+
+[[x-prismlauncher-dependencies]]
+addonId = '388172'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1070751'
+type = 'OPTIONAL'

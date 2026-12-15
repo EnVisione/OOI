@@ -1,0 +1,157 @@
+{
+	id: "15FC6F6FD8C9A43F"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			count: 4
+			id: "7D87B84D06EAA9F7"
+			item: {
+				count: 1
+				id: "create:shaft"
+			}
+		}
+		{
+			count: 5
+			id: "75470B8D4F63A589"
+			item: {
+				count: 1
+				id: "create:cogwheel"
+			}
+		}
+		{
+			count: 3
+			id: "08C4D4E4B98533A5"
+			item: {
+				count: 1
+				id: "create:large_cogwheel"
+			}
+		}
+		{
+			count: 7
+			id: "5F40E0FCC8D70653"
+			item: {
+				count: 1
+				id: "create:belt_connector"
+			}
+		}
+		{ id: "6F912F3A42CED491", item: { count: 1, id: "create:brown_toolbox" } }
+		{
+			count: 2
+			id: "31236F18DEE39B5F"
+			item: {
+				count: 1
+				id: "create:rose_quartz"
+			}
+		}
+		{
+			count: 2
+			id: "52215072F2B4E58B"
+			item: {
+				count: 1
+				id: "create:polished_rose_quartz"
+			}
+		}
+		{ id: "0AA39C934E723D75", item: { count: 1, id: "create:powdered_obsidian" } }
+		{
+			count: 2
+			id: "4794A78C4333A5E3"
+			item: {
+				count: 1
+				id: "create:electron_tube"
+			}
+		}
+		{ id: "0D82C121F75536B9", item: { count: 1, id: "create:blaze_cake" } }
+		{
+			count: 3
+			id: "6B14C70B5977D725"
+			item: {
+				count: 1
+				id: "create:bar_of_chocolate"
+			}
+		}
+		{
+			count: 4
+			id: "0297C6B06859627B"
+			item: {
+				count: 1
+				id: "create:sweet_roll"
+			}
+		}
+		{
+			count: 5
+			id: "32512BE9C22C2DCC"
+			item: {
+				count: 1
+				id: "create:chocolate_glazed_berries"
+			}
+		}
+		{
+			count: 3
+			id: "50A2EE3BCE231A42"
+			item: {
+				count: 1
+				id: "create:honeyed_apple"
+			}
+		}
+		{
+			count: 2
+			id: "3E6851916A57CF1A"
+			item: {
+				count: 1
+				id: "create:raw_zinc"
+			}
+		}
+		{
+			count: 5
+			id: "79237B3AB4BB1600"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+		}
+		{
+			count: 2
+			id: "2C1D81D53A17B3D9"
+			item: {
+				count: 1
+				id: "create:zinc_ingot"
+			}
+		}
+		{
+			count: 2
+			id: "2ECFB403E3892BE6"
+			item: {
+				count: 1
+				id: "create:experience_nugget"
+			}
+		}
+		{
+			count: 3
+			id: "35196A0466C5303C"
+			item: {
+				count: 1
+				id: "create:copper_sheet"
+			}
+		}
+		{
+			count: 3
+			id: "4299CA7D0B4C98BC"
+			item: {
+				count: 1
+				id: "create:iron_sheet"
+			}
+		}
+		{ id: "2945D6D4DA677F3F", item: { count: 1, id: "create:super_glue" } }
+		{
+			count: 2
+			id: "5EAAACF7D4E80591"
+			item: {
+				count: 1
+				id: "create:golden_sheet"
+			}
+		}
+		{ id: "637CD62D4DE40C1E", item: { count: 1, id: "create:hand_crank" } }
+	]
+	use_title: true
+}

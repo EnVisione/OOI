@@ -1,0 +1,22 @@
+filename = 'moreculling-neoforge-1.21.1-1.0.10.jar'
+name = 'MoreCulling'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'v1.0.10'
+
+[download]
+hash = '7e2d906031fdba883649eef6ef48a4dbdbb0f6cf'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8833217
+project-id = 630104
+
+[[x-prismlauncher-dependencies]]
+addonId = '348521'
+type = 'REQUIRED'

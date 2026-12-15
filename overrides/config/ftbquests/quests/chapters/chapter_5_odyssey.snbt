@@ -1,0 +1,432 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_5_odyssey"
+	group: "284BBCFA674D5F8A"
+	id: "73E5B4F7C7475FD0"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2D3F2E1190636618"
+			tasks: [{
+				id: "19CBF76A9EF741DE"
+				structure: "minecraft:end_city"
+				type: "structure"
+			}]
+			x: -3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2D3F2E1190636618"]
+			id: "7958B29724066996"
+			tasks: [{
+				id: "4B93D67963B971BD"
+				item: { count: 1, id: "armageddon_mod:ancient_blueprint" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7958B29724066996"]
+			id: "1116C9C25E3F10A8"
+			tasks: [{
+				id: "62709CF8F63F84E6"
+				item: { count: 1, id: "armageddon_mod:titan_insigna" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1116C9C25E3F10A8"]
+			id: "65843979FE1E99EB"
+			tasks: [{
+				entity: "armageddon_mod:the_elvenite_paladin"
+				id: "76130FE55512E5F2"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["65843979FE1E99EB"]
+			id: "2C25F82499C70D86"
+			tasks: [{
+				id: "38C260225D7B3F44"
+				item: { count: 1, id: "armageddon_mod:elvenite_ingot" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2C25F82499C70D86"]
+			id: "0D5FA03C3ECE261A"
+			tasks: [{
+				id: "579F33772D7B14DC"
+				item: { count: 1, id: "armageddon_mod:vitalis_pearl" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2C25F82499C70D86"]
+			id: "351947A26AD9FDE2"
+			tasks: [{
+				id: "2778478932083321"
+				item: { count: 1, id: "armageddon_mod:rustyswordofthelegendaryhero" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2C25F82499C70D86"]
+			id: "358D0DFD20BC91E9"
+			tasks: [{
+				id: "26C55C93F613C146"
+				item: { count: 1, id: "armageddon_mod:broken_sword_ofthe_elements" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"351947A26AD9FDE2"
+				"358D0DFD20BC91E9"
+				"0D5FA03C3ECE261A"
+			]
+			id: "18329C83EAFE0316"
+			tasks: [{
+				id: "3CCE182D589FD7D8"
+				item: { count: 1, id: "armageddon_mod:swordofthe_elements" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2C25F82499C70D86"]
+			id: "5FDAC21D3355F8EA"
+			tasks: [{
+				id: "47A84DB97C960FC7"
+				item: { count: 1, id: "armageddon_mod:wanderers_fallen_shard" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5FDAC21D3355F8EA"]
+			id: "754355344E250256"
+			tasks: [{
+				entity: "armageddon_mod:vaedricthe_fallen_wanderer"
+				id: "4068904F7BAF799A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["754355344E250256"]
+			id: "5397CDA6257852C5"
+			tasks: [{
+				id: "574E44114ACBC8FC"
+				item: { count: 1, id: "armageddon_mod:the_key_of_doom" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5397CDA6257852C5"]
+			id: "3377B3D29D562A3E"
+			tasks: [
+				{
+					entity: "armageddon_mod:bringer_of_doom"
+					id: "51017A8355C9C0E8"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "armageddon_mod:bringer_of_doom_p_2"
+					id: "00E3F06E69B1295E"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 10.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3377B3D29D562A3E"]
+			id: "51648F872823CF83"
+			tasks: [{
+				id: "27C43E79249F763E"
+				item: { count: 1, id: "armageddon_mod:sigil_of_calamity" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["51648F872823CF83"]
+			id: "3A7F8D3F60DA2BC3"
+			tasks: [
+				{
+					entity: "armageddon_mod:the_famine"
+					id: "5DBC23965BBDD008"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "armageddon_mod:the_chaos"
+					id: "1ECD447C3F940EA8"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "armageddon_mod:the_discord"
+					id: "37A66B2103F20765"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 13.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3A7F8D3F60DA2BC3"]
+			id: "2E9388C07DB376EA"
+			tasks: [{
+				id: "19A3DD30A7B9BE32"
+				item: { count: 1, id: "armageddon_mod:calamitous_core" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2E9388C07DB376EA"]
+			id: "5180598839DAB722"
+			tasks: [{
+				id: "55FA2AC967D95A94"
+				item: { count: 1, id: "armageddon_mod:cocoon_of_blood" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2E9388C07DB376EA"]
+			id: "16A64AC501E7D5E9"
+			tasks: [{
+				id: "7ED6F7ECEB68FA26"
+				item: { count: 1, id: "armageddon_mod:vitalis_pearl" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2E9388C07DB376EA"]
+			id: "1945C0ECA043D5B3"
+			tasks: [{
+				id: "406711282AF14162"
+				item: { count: 1, id: "armageddon_mod:doom_powder" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2E9388C07DB376EA"]
+			id: "6264B0CAA3BD9E7F"
+			tasks: [{
+				id: "7A44F8BB3452DDAA"
+				item: { count: 1, id: "armageddon_mod:khyros_tear" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2E9388C07DB376EA"]
+			id: "0FA781FD97E9EAA1"
+			tasks: [{
+				id: "7CC90A2F49D49E05"
+				item: { count: 1, id: "armageddon_mod:swordofthe_elements" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2E9388C07DB376EA"]
+			id: "37261102BA482D3F"
+			tasks: [{
+				id: "6DD7053055BF55B6"
+				item: { count: 1, id: "armageddon_mod:colossal_iron_ingot" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5180598839DAB722"]
+			id: "7617CA618EFAE8A2"
+			tasks: [
+				{
+					entity: "armageddon_mod:sanghor_lord_of_blood"
+					id: "32FB18CD8222D2F0"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "armageddon_mod:sanghor_lord_of_bloodp_2"
+					id: "7F514106A24FF826"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7617CA618EFAE8A2"]
+			id: "79CB173AB845A748"
+			tasks: [{
+				id: "2440C0F2863E2D30"
+				item: { count: 1, id: "armageddon_mod:bloody_ingot" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["79CB173AB845A748"]
+			id: "29ACDF437ABDD587"
+			tasks: [{
+				id: "0B22E6E3831AE754"
+				item: { count: 1, id: "armageddon_mod:hemalith_catalyst" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["29ACDF437ABDD587"]
+			id: "337D1936E83430BC"
+			tasks: [{
+				id: "785CE6AFFEF9DEDD"
+				item: { count: 1, id: "armageddon_mod:the_sun_emblem" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["337D1936E83430BC"]
+			id: "7828B3DFFA39BF87"
+			tasks: [{
+				entity: "armageddon_mod:zoranth_newborn_of_the_zenith"
+				id: "63215484046ABC57"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"0FA781FD97E9EAA1"
+				"37261102BA482D3F"
+				"1945C0ECA043D5B3"
+				"6264B0CAA3BD9E7F"
+				"16A64AC501E7D5E9"
+			]
+			id: "077E2BC7B0971886"
+			tasks: [{
+				id: "1FB193933CF4BA6F"
+				item: { count: 1, id: "armageddon_mod:ultimate_sword_of_the_elements" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["754355344E250256"]
+			id: "0F108439559C44E4"
+			tasks: [{
+				id: "0AF9B540F3C8D6DF"
+				item: { count: 1, id: "armageddon_mod:voiderite" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["65843979FE1E99EB"]
+			id: "62D0D14DE21340FB"
+			tasks: [{
+				id: "60BFB3E7C4295C96"
+				item: { count: 1, id: "armageddon_mod:the_titans_oath" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7828B3DFFA39BF87"]
+			id: "76532E3027CA654F"
+			tasks: [{
+				id: "3A17FF1FC328E285"
+				item: { count: 1, id: "armageddon_mod:helionite_ingot" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["76532E3027CA654F"]
+			id: "1701BFF179B42129"
+			tasks: [{
+				id: "5C4F3B54DD2BB68F"
+				item: { count: 1, id: "armageddon_mod:the_corrupted_tear" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1701BFF179B42129"]
+			id: "2C47194EB238CB03"
+			tasks: [{
+				entity: "armageddon_mod:nyxaris_the_veil_of_oblivion"
+				id: "7C49EAD922F0CD2D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2C47194EB238CB03"]
+			id: "3ED3400EDDA001D5"
+			tasks: [{
+				id: "638B3F30003FC7EC"
+				item: { count: 1, id: "armageddon_mod:shadow_fragment" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 7.5d
+		}
+	]
+}

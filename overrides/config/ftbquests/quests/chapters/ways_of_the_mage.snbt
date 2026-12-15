@@ -1,0 +1,1418 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ways_of_the_mage"
+	group: "0852356BA522C1EB"
+	id: "01EE4FCAA255CC9C"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7E0A20757B9F98C3"
+			tasks: [
+				{
+					id: "20C68D617087F71E"
+					item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 5, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:copper_spell_book" }
+					type: "item"
+				}
+				{
+					id: "1D45753726003D8D"
+					item: { count: 1, id: "irons_restrictions:common_upgrade" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7E0A20757B9F98C3"]
+			id: "57DF2D127220CDC6"
+			tasks: [{
+				id: "773D41F26B2B1516"
+				item: { count: 1, id: "irons_spellbooks:inscription_table" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			id: "221EC5DCD5D6F6A7"
+			tasks: [
+				{
+					id: "536E8D38C2258100"
+					item: { count: 1, id: "irons_spellbooks:wizard_hat" }
+					type: "item"
+				}
+				{
+					id: "17D25D6D0FD0B017"
+					item: { count: 1, id: "irons_spellbooks:wizard_helmet" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -5.5d
+		}
+		{
+			id: "7E84FBA63134FF3C"
+			tasks: [{
+				id: "737A85B145A803EF"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:wizard_chestplate" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -4.5d
+		}
+		{
+			id: "662F89225F3C4AFD"
+			tasks: [{
+				id: "5BBDD593626D1592"
+				item: { count: 1, id: "irons_spellbooks:wizard_leggings" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -3.5d
+		}
+		{
+			id: "42C3BB895536B0CC"
+			tasks: [{
+				id: "493817B491C0D581"
+				item: { count: 1, id: "irons_spellbooks:wizard_boots" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			id: "426958B0EC6C505B"
+			tasks: [{
+				id: "61364959B9AB4399"
+				item: { count: 1, id: "irons_spellbooks:scroll_forge" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "6BB8F5074C2E967B"
+			tasks: [{
+				id: "77CD1CCFB77FFAB6"
+				item: { count: 1, id: "irons_spellbooks:arcane_anvil" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.5d
+		}
+		{
+			id: "4DC82D4C1C3BBA22"
+			tasks: [{
+				id: "38893FB2CAA03EA4"
+				item: { count: 1, id: "irons_spellbooks:alchemist_cauldron" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			id: "7549BFEF252E81C2"
+			tasks: [{
+				id: "5EC9E3E6A9DD5C4A"
+				item: { count: 1, id: "irons_spellbooks:eldritch_manuscript" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 4.0d
+		}
+		{
+			id: "3D4742EFACE6C43C"
+			tasks: [{
+				id: "2D7C6E00885DE9BD"
+				item: { components: { "irons_restrictions:school_component": "irons_spellbooks:fire" }, count: 1, id: "irons_restrictions:manuscript" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -7.0d
+		}
+		{
+			id: "5B43EF8FD3703B56"
+			tasks: [{
+				id: "7D8CC21E32923953"
+				item: { components: { "irons_restrictions:school_component": "irons_spellbooks:ice" }, count: 1, id: "irons_restrictions:manuscript" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 1.0d
+		}
+		{
+			id: "2A37C456670D38A0"
+			tasks: [{
+				id: "61A47E557300B5BF"
+				item: { components: { "irons_restrictions:school_component": "irons_spellbooks:lightning" }, count: 1, id: "irons_restrictions:manuscript" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: -2.0d
+		}
+		{
+			id: "6D790B1557417C2E"
+			tasks: [{
+				id: "492022D164DB08A4"
+				item: { components: { "irons_restrictions:school_component": "irons_spellbooks:ender" }, count: 1, id: "irons_restrictions:manuscript" }
+				type: "item"
+			}]
+			x: 25.5d
+			y: -6.5d
+		}
+		{
+			id: "3E8E998DC4E65B2D"
+			tasks: [{
+				id: "41324586D4B8ADFC"
+				item: { components: { "irons_restrictions:school_component": "irons_spellbooks:evocation" }, count: 1, id: "irons_restrictions:manuscript" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: -7.0d
+		}
+		{
+			id: "452FB3866087FE0A"
+			tasks: [{
+				id: "77FE0D9B1DE5963B"
+				item: { components: { "irons_restrictions:school_component": "irons_spellbooks:nature" }, count: 1, id: "irons_restrictions:manuscript" }
+				type: "item"
+			}]
+			x: 28.0d
+			y: 0.0d
+		}
+		{
+			id: "7D550C099EB6409D"
+			tasks: [{
+				id: "2AB02DB870E7391C"
+				item: { components: { "irons_restrictions:school_component": "cataclysm_spellbooks:abyssal" }, count: 1, id: "irons_restrictions:manuscript" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 3.5d
+		}
+		{
+			id: "721FC43EC3E97E23"
+			tasks: [{
+				id: "247BBB8B2D748F05"
+				item: { components: { "irons_restrictions:school_component": "cataclysm_spellbooks:sand" }, count: 1, id: "irons_restrictions:manuscript" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 4.5d
+		}
+		{
+			id: "072234D0C8E1D17E"
+			tasks: [{
+				id: "42DCEA99647E4817"
+				item: { count: 1, id: "irons_restrictions:uncommon_upgrade" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 3.5d
+		}
+		{
+			id: "7C1E51EE0FEA5E8C"
+			tasks: [{
+				id: "765D6F7DAA49BB82"
+				item: { count: 1, id: "irons_restrictions:rare_upgrade" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			id: "65FEF0E77FFFFEDE"
+			tasks: [{
+				id: "740E8CF9A95EA09E"
+				item: { count: 1, id: "irons_restrictions:epic_upgrade" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 3.5d
+		}
+		{
+			id: "0D1AF9B500C7B798"
+			tasks: [{
+				id: "2D6166B641AAD304"
+				item: { count: 1, id: "irons_restrictions:legendary_upgrade" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 3.5d
+		}
+		{
+			id: "13CE514E8257AB65"
+			tasks: [{
+				id: "565BB41F5B278E1E"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["57DF2D127220CDC6"]
+			id: "155B8E4FF2548CAF"
+			tasks: [{
+				id: "085198E084CF5F7A"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 8, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:gold_spell_book" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["155B8E4FF2548CAF"]
+			id: "2077490E84A96604"
+			tasks: [{
+				id: "1911BAF28DAF6465"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 10, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:diamond_spell_book" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2077490E84A96604"]
+			id: "6852E334DF55E23F"
+			tasks: [{
+				id: "7C3B2FBEAFFDC18B"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 12, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:netherite_spell_book" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			id: "4E1EDAB245C53C8F"
+			tasks: [{
+				id: "3A98695A63D832EE"
+				item: { count: 1, id: "irons_spellbooks:pyromancer_helmet" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -8.5d
+		}
+		{
+			id: "49977573BD33789D"
+			tasks: [{
+				id: "1D27926F42F33232"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:pyromancer_chestplate" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -7.5d
+		}
+		{
+			id: "49988CD9D788C009"
+			tasks: [{
+				id: "07342A9AE148B44B"
+				item: { count: 1, id: "irons_spellbooks:pyromancer_leggings" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -6.5d
+		}
+		{
+			id: "6B139180C6733216"
+			tasks: [{
+				id: "695AE2B4795EEB27"
+				item: { count: 1, id: "irons_spellbooks:pyromancer_boots" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -5.5d
+		}
+		{
+			id: "47E016A42C9AB051"
+			tasks: [{
+				id: "0922E5C24A39744C"
+				item: { count: 1, id: "irons_spellbooks:fire_ale" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -8.5d
+		}
+		{
+			id: "599EE68D08EB499C"
+			tasks: [{
+				id: "4989BC5CACF78242"
+				item: { count: 1, id: "irons_spellbooks:fire_rune" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -8.5d
+		}
+		{
+			id: "17EF7778766501D2"
+			tasks: [{
+				id: "72FC92AE0732B8B1"
+				item: { count: 1, id: "irons_spellbooks:fire_upgrade_orb" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -6.5d
+		}
+		{
+			id: "5A1D6FD1FC8FF69E"
+			tasks: [{
+				id: "130B2698145C7F6E"
+				item: { count: 1, id: "irons_spellbooks:fireward_ring" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -5.5d
+		}
+		{
+			id: "1CAAA51858835244"
+			tasks: [{
+				id: "4ACD073FF1F4D20D"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:fire_knight_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -8.5d
+		}
+		{
+			id: "1DD7F4B494B7B461"
+			tasks: [{
+				id: "3D7D8F0CFF89E663"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:fire_knight_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -7.5d
+		}
+		{
+			id: "2F08FAD691A71037"
+			tasks: [{
+				id: "52632F30CEB8D761"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:fire_knight_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -6.5d
+		}
+		{
+			id: "6720F74830914A4E"
+			tasks: [{
+				id: "4834438070232C36"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:fire_knight_boots" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -5.5d
+		}
+		{
+			id: "43F25A33D1FC8457"
+			tasks: [{
+				id: "4A65589E8A8A5BFF"
+				item: { count: 1, id: "irons_spellbooks:electromancer_helmet" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -3.5d
+		}
+		{
+			id: "56082F6D07BDB91F"
+			tasks: [{
+				id: "7DE3A9AF9F32D14C"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:electromancer_chestplate" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -2.5d
+		}
+		{
+			id: "7C6EF4F5CCCEED1D"
+			tasks: [{
+				id: "242B3E4FB2AC8E14"
+				item: { count: 1, id: "irons_spellbooks:electromancer_leggings" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -1.5d
+		}
+		{
+			id: "7F1CEB19D707B590"
+			tasks: [{
+				id: "605ADBF8C49C0A20"
+				item: { count: 1, id: "irons_spellbooks:electromancer_boots" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -0.5d
+		}
+		{
+			id: "03E6B4E01C7D7007"
+			tasks: [{
+				id: "18B804A547A66D15"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:lightning_knight_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -3.5d
+		}
+		{
+			id: "2A0AD8ECC44809AE"
+			tasks: [{
+				id: "35180C947CDCB678"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:lightning_knight_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -2.5d
+		}
+		{
+			id: "2CEFB59958EC164E"
+			tasks: [{
+				id: "3F7FEDAB49DAF055"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:lightning_knight_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			id: "1ECCB5C165CD4E70"
+			tasks: [{
+				id: "71C041AB52817CEE"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:lightning_knight_boots" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -0.5d
+		}
+		{
+			id: "4F212C7B2592900F"
+			tasks: [{
+				id: "1951FFCE9E7C4576"
+				item: { count: 1, id: "irons_spellbooks:lightning_rod" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -3.5d
+		}
+		{
+			id: "1E5FB15BC8716F27"
+			tasks: [{
+				id: "5EE22609B7BD2FB1"
+				item: { count: 1, id: "irons_spellbooks:lightning_upgrade_orb" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: -2.5d
+		}
+		{
+			id: "52288835EB26C44B"
+			tasks: [{
+				id: "29A7152334610EF1"
+				item: { count: 1, id: "irons_spellbooks:pyrium_staff" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: -6.5d
+		}
+		{
+			id: "00EFBF6E3A9E5838"
+			tasks: [{
+				id: "34F171604EE1F1FD"
+				item: { count: 1, id: "irons_spellbooks:lightning_bottle" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -1.0d
+		}
+		{
+			id: "61C676FB937C967A"
+			tasks: [{
+				id: "39032BDDEBC6AA91"
+				item: { count: 1, id: "irons_spellbooks:lightning_rune" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: -1.0d
+		}
+		{
+			id: "76443B28EBB09AE9"
+			tasks: [{
+				id: "4C7D809F495FD322"
+				item: { count: 1, id: "irons_spellbooks:archevoker_helmet" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: -8.0d
+		}
+		{
+			id: "013F515BD5BF96ED"
+			tasks: [{
+				id: "770046D9D0A5C7F6"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:archevoker_chestplate" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: -7.0d
+		}
+		{
+			id: "470A111D928D1433"
+			tasks: [{
+				id: "508859AB29031916"
+				item: { count: 1, id: "irons_spellbooks:archevoker_leggings" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: -6.0d
+		}
+		{
+			id: "7DB0B7A0AEB7A6B9"
+			tasks: [{
+				id: "6E5B21EA966CB0EC"
+				item: { count: 1, id: "irons_spellbooks:archevoker_boots" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: -5.0d
+		}
+		{
+			id: "241E1CD1E3351CEA"
+			tasks: [{
+				id: "3E53ABFCDF2E6FB0"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:evocation_knight_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: -8.0d
+		}
+		{
+			id: "11DEF911EC1506DD"
+			tasks: [{
+				id: "29E7DF30626796B1"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:evocation_knight_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: -7.0d
+		}
+		{
+			id: "47A49186072D50EC"
+			tasks: [{
+				id: "476901FC16761ED2"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:evocation_knight_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: -6.0d
+		}
+		{
+			id: "32C496FA11851EC4"
+			tasks: [{
+				id: "67843DF2C725EAEA"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:evocation_knight_boots" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: -5.0d
+		}
+		{
+			id: "5F9DB5B6F94664A6"
+			tasks: [{
+				id: "2D85DE5A4E69C284"
+				item: { count: 1, id: "irons_spellbooks:evocation_upgrade_orb" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: -8.0d
+		}
+		{
+			id: "42A112D0319594A2"
+			tasks: [{
+				id: "2F81EB38A7219C52"
+				item: { count: 1, id: "irons_spellbooks:evocation_rune" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: -6.0d
+		}
+		{
+			id: "3AF971628D64D571"
+			tasks: [{
+				id: "64251BFB4D73A1EF"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 10, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:blaze_spell_book" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: -8.0d
+		}
+		{
+			id: "5193FD7653A1A580"
+			tasks: [{
+				id: "0D04AAC5BC7BF4BF"
+				item: { count: 1, id: "irons_spellbooks:frostward_ring" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: -2.5d
+		}
+		{
+			id: "2B137BAD8839C8AA"
+			tasks: [{
+				id: "0CDE5B4C71D03856"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 12, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:ice_spell_book" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: -2.0d
+		}
+		{
+			id: "5E7F02507E94EBFE"
+			tasks: [{
+				id: "1DADF7815F0EAB45"
+				item: { count: 1, id: "irons_spellbooks:cryomancer_helmet" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: -2.5d
+		}
+		{
+			id: "6A2D3DE5AE51E1FA"
+			tasks: [{
+				id: "07D2059E0823C5BB"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:cryomancer_chestplate" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: -1.5d
+		}
+		{
+			id: "7A4C293B6C1BBB89"
+			tasks: [{
+				id: "026E1FEAC294E287"
+				item: { count: 1, id: "irons_spellbooks:cryomancer_leggings" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: -0.5d
+		}
+		{
+			id: "3CBAF7B27E9CA7C1"
+			tasks: [{
+				id: "72B13DE08D2E9D64"
+				item: { count: 1, id: "irons_spellbooks:cryomancer_boots" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 0.5d
+		}
+		{
+			id: "71668B8B1CED33F8"
+			tasks: [{
+				id: "1EF0D57A30809CE5"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ice_knight_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: -2.5d
+		}
+		{
+			id: "45B9C173C092B8FC"
+			tasks: [{
+				id: "727E51443E76EA4B"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ice_knight_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: -1.5d
+		}
+		{
+			id: "7C92303198DF3E3B"
+			tasks: [{
+				id: "55AB9C46A9D51868"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ice_knight_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: -0.5d
+		}
+		{
+			id: "59FD88EEE1358B71"
+			tasks: [{
+				id: "29BC7895233EB8D6"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ice_knight_boots" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 0.5d
+		}
+		{
+			id: "74ED9D45F06BA12B"
+			tasks: [{
+				id: "11A75EE8C83CB388"
+				item: { count: 1, id: "irons_spellbooks:ice_rune" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: -1.0d
+		}
+		{
+			id: "07A86DE1913049DD"
+			tasks: [{
+				id: "39C89CE53EB2E9C0"
+				item: { count: 1, id: "irons_spellbooks:ice_venom_vial" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			id: "17D790002839E851"
+			tasks: [{
+				id: "2C4D25316E616630"
+				item: { count: 1, id: "irons_spellbooks:ice_staff" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: -1.0d
+		}
+		{
+			id: "559A2EA82AACF30B"
+			tasks: [{
+				id: "02D12F7BC128E465"
+				item: { count: 1, id: "irons_spellbooks:ice_upgrade_orb" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 0.5d
+		}
+		{
+			id: "2926BC55AA257A19"
+			tasks: [{
+				id: "044FAAF8A5B92101"
+				item: { count: 1, id: "irons_spellbooks:shadowwalker_helmet" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: -8.0d
+		}
+		{
+			id: "5072645A865A8FD3"
+			tasks: [{
+				id: "3BCC289965EDA781"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:shadowwalker_chestplate" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: -7.0d
+		}
+		{
+			id: "2E3001F47ACB113F"
+			tasks: [{
+				id: "0423F1BBE7FB9712"
+				item: { count: 1, id: "irons_spellbooks:shadowwalker_leggings" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: -6.0d
+		}
+		{
+			id: "4C929E4F5507E898"
+			tasks: [{
+				id: "67C8CC1CEDCCB2EE"
+				item: { count: 1, id: "irons_spellbooks:shadowwalker_boots" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: -5.0d
+		}
+		{
+			id: "5E6E22E8A2A20177"
+			tasks: [{
+				id: "3860A2FF134FAAB2"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ender_mage_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: -8.0d
+		}
+		{
+			id: "30F86D967ECF6AC9"
+			tasks: [{
+				id: "2E9328AE319898AB"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ender_mage_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: -7.0d
+		}
+		{
+			id: "5366177E9B43D70D"
+			tasks: [{
+				id: "33659BA762426D2E"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ender_mage_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: -6.0d
+		}
+		{
+			id: "4C029F84A935C19E"
+			tasks: [{
+				id: "4A41A8B2F578526F"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ender_mage_boots" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: -5.0d
+		}
+		{
+			id: "2630A9F6DD8F202B"
+			tasks: [{
+				id: "3E335B4F33DF716C"
+				item: { count: 1, id: "cataclysm_spellbooks:void_staff" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: -8.0d
+		}
+		{
+			id: "5855FEAFFF333345"
+			tasks: [{
+				id: "55F8C0812DDAFA7E"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 12, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "cataclysm_spellbooks:codex_of_malice_spell_book" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: -2.0d
+		}
+		{
+			id: "24C8C2F67AD17C8D"
+			tasks: [{
+				id: "430AA144D896AC91"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 12, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "cataclysm_spellbooks:ignis_spell_book" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -7.5d
+		}
+		{
+			id: "6597B2C3782E771C"
+			tasks: [{
+				id: "22CC6A04F263DCD6"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 12, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:dragonskin_spell_book" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: -5.5d
+		}
+		{
+			id: "3B0BE4FC0B2479A5"
+			tasks: [{
+				id: "4E3FEE2F6EE25FC8"
+				item: { count: 1, id: "irons_spellbooks:ender_upgrade_orb" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: -7.5d
+		}
+		{
+			id: "1D98072D1B6A0E68"
+			tasks: [{
+				id: "6D015700C2933575"
+				item: { count: 1, id: "irons_spellbooks:ender_rune" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: -5.5d
+		}
+		{
+			id: "6AC2397FF8C515F8"
+			tasks: [{
+				id: "476CBAC6CAD27A31"
+				item: { count: 1, id: "irons_spellbooks:plagued_helmet" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: -2.5d
+		}
+		{
+			id: "59ABB3C3F0854ABB"
+			tasks: [{
+				id: "302692BF416BABDA"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:plagued_chestplate" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: -1.5d
+		}
+		{
+			id: "3A3378362ACAAF82"
+			tasks: [{
+				id: "0BB02A8B7441DE66"
+				item: { count: 1, id: "irons_spellbooks:plagued_leggings" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: -0.5d
+		}
+		{
+			id: "3CFD63EC53AD3E42"
+			tasks: [{
+				id: "19597C77E24417CA"
+				item: { count: 1, id: "irons_spellbooks:plagued_boots" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 0.5d
+		}
+		{
+			id: "1F0669FD6E4BFBE3"
+			tasks: [{
+				id: "62299AE64A12ACF5"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:nature_knight_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: -2.5d
+		}
+		{
+			id: "520E8A22928594D4"
+			tasks: [{
+				id: "70C301ED28B98617"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:nature_knight_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: -1.5d
+		}
+		{
+			id: "117153203081D6A6"
+			tasks: [{
+				id: "5B24298F78FC0207"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:nature_knight_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: -0.5d
+		}
+		{
+			id: "2C5544A6D5C55B1F"
+			tasks: [{
+				id: "642561A3C925B030"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:nature_knight_boots" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 0.5d
+		}
+		{
+			id: "33238764D33B87BB"
+			tasks: [{
+				id: "00E570DB765D0179"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 10, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:druidic_spell_book" }
+				type: "item"
+			}]
+			x: 27.0d
+			y: -2.0d
+		}
+		{
+			id: "485FBEEB12F49561"
+			tasks: [{
+				id: "367CF9A63FA252B8"
+				item: { count: 1, id: "irons_spellbooks:nature_upgrade_orb" }
+				type: "item"
+			}]
+			x: 27.5d
+			y: -1.0d
+		}
+		{
+			id: "492B1FD07749D050"
+			tasks: [{
+				id: "2F25ED242B1102A2"
+				item: { count: 1, id: "irons_spellbooks:nature_rune" }
+				type: "item"
+			}]
+			x: 27.0d
+			y: 0.0d
+		}
+		{
+			id: "1F771F97E68996E4"
+			tasks: [{
+				id: "7514CBFF33751FFB"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:evocation_twinblade" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: -5.0d
+		}
+		{
+			id: "7CC6718E6388BBBD"
+			tasks: [
+				{
+					id: "30259544907AD544"
+					item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "cataclysm_spellbooks:abyssal_warlock_helmet" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "07336612227F440C"
+					item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "cataclysm_spellbooks:abyssal_warlock_mask" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 20.5d
+			y: 3.5d
+		}
+		{
+			id: "16602854F8C44E9A"
+			tasks: [{
+				id: "473CAB2B7984B846"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "cataclysm_spellbooks:abyssal_warlock_chestplate" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 4.5d
+		}
+		{
+			id: "0DB3E29C9985D4F0"
+			tasks: [{
+				id: "639D2E5C4BDDB06C"
+				item: { count: 1, id: "cataclysm_spellbooks:abyssal_warlock_leggings" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 5.5d
+		}
+		{
+			id: "4A51BAD2D3ED19E3"
+			tasks: [{
+				id: "39A8C68E6D227453"
+				item: { count: 1, id: "cataclysm_spellbooks:abyssal_warlock_boots" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 6.5d
+		}
+		{
+			id: "7C1A7958B2252CE1"
+			tasks: [{
+				id: "28F1965826292AB4"
+				item: { count: 1, id: "cataclysm_spellbooks:abyssal_rune" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 3.5d
+		}
+		{
+			id: "0EFCCD28A56EFBDA"
+			tasks: [{
+				id: "3302702574B84CBC"
+				item: { count: 1, id: "cataclysm_spellbooks:abyssal_upgrade_orb" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 5.0d
+		}
+		{
+			id: "77FC418A98F03BF5"
+			tasks: [{
+				id: "14B97FE3B2AFC8F9"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 12, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "cataclysm_spellbooks:abyss_spell_book" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 6.0d
+		}
+		{
+			id: "02ADFAEE261186E0"
+			tasks: [{
+				id: "371F6BE43D2EC812"
+				item: { count: 1, id: "cataclysm_spellbooks:leviathans_blessing" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: 4.5d
+		}
+		{
+			id: "65319FA078CEFC33"
+			tasks: [{
+				id: "03029887EF1F496C"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ { id: "cataclysm_spellbooks:monolith_crash", index: 0, level: 5, locked: 1b }, { id: "cataclysm_spellbooks:desert_winds", index: 1, level: 3, locked: 1b }, { id: "cataclysm_spellbooks:sandstorm", index: 2, level: 3, locked: 1b }, { id: "cataclysm_spellbooks:thoths_witness", index: 3, level: 1, locked: 1b }, { id: "cataclysm_spellbooks:pharaohs_wrath", index: 4, level: 3, locked: 1b } ], maxSpells: 12, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "cataclysm_spellbooks:desert_spell_book" }
+				type: "item"
+			}]
+			x: 28.0d
+			y: -2.5d
+		}
+		{
+			id: "7567BFE79B3BBD5D"
+			tasks: [{
+				id: "5F4A918CDFD1C151"
+				item: { count: 1, id: "cataclysm_spellbooks:coral_staff" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 5.5d
+		}
+		{
+			id: "4B0123E344C9BC50"
+			tasks: [{
+				id: "28DE5D79C979FD17"
+				item: { count: 1, id: "cataclysm_spellbooks:bloom_stone_staff" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: -1.0d
+		}
+		{
+			id: "29C864E142AFB714"
+			tasks: [{
+				id: "058B97DCD2B506F0"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ice_hammer" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: -3.0d
+		}
+		{
+			id: "561156071E7976D4"
+			tasks: [{
+				id: "4B46F3E9535C1657"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ender_sickle" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 26.5d
+			y: -6.5d
+		}
+		{
+			id: "180430B5FD4DC813"
+			tasks: [{
+				id: "40143AA522ABABEF"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:ender_staff" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 27.0d
+			y: -8.0d
+		}
+		{
+			id: "4281179BDD85B8AC"
+			tasks: [{
+				id: "4104E7339D75C458"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:fire_chakram" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -5.5d
+		}
+		{
+			id: "3435AE919078003C"
+			tasks: [{
+				id: "051DFC951D3E698C"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:nature_spear" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 27.5d
+			y: 1.0d
+		}
+		{
+			id: "55F28FFDE46C8380"
+			tasks: [{
+				id: "55E5E1E33DB67969"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:lightning_bident" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: -3.5d
+		}
+		{
+			id: "005C8DDD453A4323"
+			tasks: [{
+				id: "5DD34763C7FB6F95"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:lightning_staff" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			id: "436CE472A51B36EC"
+			tasks: [{
+				id: "11D848299DEC8485"
+				item: { count: 1, id: "irons_spellbooks:netherite_mage_helmet" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -5.5d
+		}
+		{
+			id: "37AC6CB46E569A56"
+			tasks: [{
+				id: "0BC4E67A16581394"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:netherite_mage_chestplate" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -4.5d
+		}
+		{
+			id: "7FFAEF1A489511A1"
+			tasks: [{
+				id: "0513D35AF9B1BFF4"
+				item: { count: 1, id: "irons_spellbooks:netherite_mage_leggings" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -3.5d
+		}
+		{
+			id: "14DC987CD30A3B60"
+			tasks: [{
+				id: "7054FF154C91617E"
+				item: { count: 1, id: "irons_spellbooks:netherite_mage_boots" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -2.5d
+		}
+		{
+			id: "0163679D2E1B5863"
+			tasks: [{
+				id: "51D0CA959CEF8DC7"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:prismatic_knight_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -5.5d
+		}
+		{
+			id: "62AAF019E35BB45E"
+			tasks: [{
+				id: "163A3E69424AB754"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:prismatic_knight_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -4.5d
+		}
+		{
+			id: "2A6A3A61408C46C2"
+			tasks: [{
+				id: "395D29F6A73BD51D"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:prismatic_knight_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -3.5d
+		}
+		{
+			id: "680069D3624511FE"
+			tasks: [{
+				id: "221733DEE0C30643"
+				item: { components: { "ftbquests:missing_item": "crystal_chronicles:prismatic_knight_boots" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -2.5d
+		}
+		{
+			id: "619F7B6C8380992C"
+			tasks: [{
+				id: "28F4B1DB8482A7F2"
+				item: { count: 1, id: "irons_spellbooks:common_ink" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			id: "7E995FD405A53691"
+			tasks: [{
+				id: "4D45E4C8A0A292B6"
+				item: { count: 1, id: "irons_spellbooks:uncommon_ink" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 5.0d
+		}
+		{
+			id: "05056AB62CD20CD7"
+			tasks: [{
+				id: "08102C9BFF0DF41E"
+				item: { count: 1, id: "irons_spellbooks:rare_ink" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			id: "1DE94DF3878C6DDA"
+			tasks: [{
+				id: "6DA370555473C0BF"
+				item: { count: 1, id: "irons_spellbooks:epic_ink" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			id: "2325282D984DF0B9"
+			tasks: [{
+				id: "0E656C5200CE0DEF"
+				item: { count: 1, id: "irons_spellbooks:legendary_ink" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			id: "6D1436CD35C06D93"
+			tasks: [{
+				id: "53395027B2497C93"
+				item: { count: 1, id: "irons_spellbooks:lesser_spell_slot_upgrade" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 4.0d
+		}
+		{
+			id: "70C571487306886E"
+			tasks: [{
+				id: "715100A34373755B"
+				item: { count: 1, id: "irons_spellbooks:mana_upgrade_orb" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 5.0d
+		}
+		{
+			id: "0F58C1901847F528"
+			tasks: [{
+				id: "2CEDFBE23820056F"
+				item: { count: 1, id: "irons_spellbooks:cooldown_upgrade_orb" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 5.0d
+		}
+		{
+			id: "35F0F5ED5297AD27"
+			tasks: [{
+				id: "45FA0B205850150B"
+				item: { count: 1, id: "irons_spellbooks:protection_upgrade_orb" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 6.0d
+		}
+		{
+			id: "3136E119FE21819E"
+			tasks: [{
+				id: "5C83ADE55C660A2C"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 4.5d
+		}
+	]
+}

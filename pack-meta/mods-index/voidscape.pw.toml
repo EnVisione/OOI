@@ -1,0 +1,19 @@
+filename = 'Voidscape-1.21.1-1.9.588.jar'
+name = 'Voidscape'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Voidscape-1.21.1-1.9.588.jar'
+
+[download]
+hash = 'fc5805259dea59ebe437c10de1bad93533a8d3ab'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8175491
+project-id = 251730

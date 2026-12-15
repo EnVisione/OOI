@@ -1,0 +1,133 @@
+{
+	id: "4DF81229A5970250"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			id: "2C851342602768C9"
+			type: "xp"
+			xp: 10
+		}
+		{
+			count: 5
+			id: "03843012BA383338"
+			item: {
+				count: 1
+				id: "minecraft:oak_log"
+			}
+		}
+		{
+			count: 2
+			id: "62FDFB76C626DCCA"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+		}
+		{ id: "75ED6AD61052EE82", item: { components: { "ftbquests:missing_item": "magistuarmory:stone_rondache" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "73293D9AAC96864E", item: { count: 1, id: "minecraft:cactus" } }
+		{
+			count: 10
+			id: "65774184A5277098"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+		}
+		{
+			count: 7
+			id: "05A7B43FAD8D8126"
+			item: {
+				count: 1
+				id: "minecraft:arrow"
+			}
+		}
+		{
+			count: 3
+			id: "3B7016F3366E144E"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+		}
+		{ id: "2FF2FA045DEF747B", item: { count: 1, id: "minecraft:iron_axe" } }
+		{ id: "413309931450066B", item: { count: 1, id: "minecraft:iron_chestplate" } }
+		{
+			count: 2
+			id: "500AB265413F7071"
+			item: {
+				count: 1
+				id: "minecraft:tnt"
+			}
+		}
+		{ id: "1234D24D2C37A3CB", item: { count: 1, id: "minecraft:iron_sword" } }
+		{
+			count: 2
+			id: "4F338A26F88CB9A7"
+			item: {
+				count: 1
+				id: "minecraft:glowstone_dust"
+			}
+		}
+		{ id: "3287E308D098968B", item: { components: { "ftbquests:missing_item": "majruszsdifficulty:golden_bandage" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "563A6D680C23D88B", item: { components: { "ftbquests:missing_item": "paraglider:spirit_orb" }, count: 1, id: "ftbquests:missing_item" } }
+		{
+			count: 3
+			id: "40DD5E3E4F96FB5B"
+			item: {
+				count: 1
+				id: "minecraft:quartz"
+			}
+		}
+		{
+			count: 2
+			id: "3D35F6A4F7A80447"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+		}
+		{
+			count: 50
+			id: "54A2B065B1F0DABC"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+		}
+		{
+			count: 3
+			id: "6B808B84B9BF62D3"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+		}
+		{ id: "4CC8DB68A8998779", item: { count: 1, id: "minecraft:diamond" } }
+		{ id: "71DBE82BB8442BF2", item: { components: { "ftbquests:missing_item": "sophisticatedbackpacks:backpack" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "5BD6756FCE658BE1", item: { components: { "ftbquests:missing_item": "sophisticatedstorage:copper_chest" }, count: 1, id: "ftbquests:missing_item" } }
+		{
+			count: 8
+			id: "09F369688C449BB0"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+		}
+		{ id: "3C5AAFF6FD4EE489", item: { count: 1, id: "minecraft:golden_apple" } }
+		{
+			count: 3
+			id: "65BAC246FE8579C2"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+		}
+		{ id: "3B55CD49196C237F", item: { count: 1, id: "minecraft:potion" } }
+		{ id: "3E6E618A982CE19F", item: { components: { "ftbquests:missing_item": "sophisticatedstorage:basic_to_gold_tier_upgrade" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "50F9765AE4C11A2F", item: { components: { "ftbquests:missing_item": "immersive_aircraft:gyrodyne" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "279CA1691943263F", item: { components: { "ftbquests:missing_item": "magistuarmory:gold_concavehalberd" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "3750E95163026D2C", item: { count: 1, id: "simplyswords:iron_chakram" } }
+	]
+	use_title: true
+}

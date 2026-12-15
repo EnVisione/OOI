@@ -1,0 +1,19 @@
+filename = 'CreativeCore_NEOFORGE_v2.13.51_mc1.21.1.jar'
+name = 'CreativeCore'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'CreativeCore_NEOFORGE_v2.13.51_mc1.21.1.jar'
+
+[download]
+hash = 'eb2242b3d4442ad4017ba0624a7f9588e778b157'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9108041
+project-id = 257814

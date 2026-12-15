@@ -1,0 +1,22 @@
+filename = 'letmedespawn-neoforge-1.21.1-1.26.10.2.jar'
+name = 'Let Me Despawn'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Let Me Despawn 1.26.10.2'
+
+[download]
+hash = '6e9b732a7ade6e3d2e7899b53821a8bcab1add1a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9218672
+project-id = 663477
+
+[[x-prismlauncher-dependencies]]
+addonId = '1115285'
+type = 'REQUIRED'
