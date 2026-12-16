@@ -35,11 +35,11 @@ Total managed JARs: **237** (`232` indexed mods + `5` custom pack overrides; Min
 | Biolith | `biolith-neoforge-3.0.14.jar` | `3.0.14` | CurseForge `852512:8435635` | `8b041bce1cd0` |
 | Bocchium | `bocchium-1.21.1-0.0.3.jar` | `1.21.1-0.0.3` | CurseForge `905450:7077619` | `33ab99acf592` |
 | Bookshelf | `bookshelf-neoforge-1.21.1-21.1.81.jar` | `21.1.81` | CurseForge `228525:7606240` | `efc4cda6da4d` |
-| Bosses of Mass Destruction [Forge | NeoForge] | `BOMD-NeoForge-1.21-1.3.3.jar` | `1.3.3` | CurseForge `941573:8448640` | `446ff63afb85` |
+| Bosses of Mass Destruction [Forge \| NeoForge] | `BOMD-NeoForge-1.21-1.3.3.jar` | `1.3.3` | CurseForge `941573:8448640` | `446ff63afb85` |
 | Bosses'Rise - Epic Souls like boss fights | `block_factorys_bosses-2.1.2-neo-1.21.1.jar` | `2.1.2` | CurseForge `1314084:8123167` | `249a5f2ba43f` |
 | Carry On | `carryon-neoforge-1.21.1-2.2.6.13.jar` | `2.2.6` | CurseForge `274259:8512888` | `2ceb0d928452` |
 | Cataclysm: Spellbooks | `cataclysm_spellbooks-1.1.11-1.21.jar` | `1.1.11-1.21` | CurseForge `1099461:7703231` | `0ebfb1fec53e` |
-| CERBON's API [Forge | Fabric | NeoForge] | `CerbonsAPI-NeoForge-1.21-1.3.0.jar` | `1.3.0` | CurseForge `955605:6483943` | `3f0d3eed4633` |
+| CERBON's API [Forge \| Fabric \| NeoForge] | `CerbonsAPI-NeoForge-1.21-1.3.0.jar` | `1.3.0` | CurseForge `955605:6483943` | `3f0d3eed4633` |
 | Chat Animation [Smooth Chat] | `chatanimation-neoforge-1.3.6-mc1.21.jar` | `1.3.6` | CurseForge `892086:10304191` | `299f68e16b49` |
 | Chat Heads | `chat_heads-0.15.7-neoforge-1.21.jar` | `0.15.7` | CurseForge `407206:8642154` | `536b2af67522` |
 | Cinematic Cataclysm | `cinematiccataclysm-1.0.1-1.21.1.jar` | `1.0.1` | CurseForge `1399324:7550281` | `5f9db3880861` |
@@ -177,7 +177,7 @@ Total managed JARs: **237** (`232` indexed mods + `5` custom pack overrides; Min
 | Not Enough Animations | `notenoughanimations-neoforge-1.12.8-mc1.21.1.jar` | `1.12.8` | CurseForge `433760:10158121` | `b361827eaa73` |
 | Oh The Biomes We've Gone | `Oh-The-Biomes-Weve-Gone-NeoForge-2.6.4.jar` | `2.6.4` | CurseForge `1070751:9839882` | `c234c80c67b9` |
 | Oh The Trees You'll Grow | `Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.6.jar` | `5.3.6` | CurseForge `962544:9467823` | `634fb85dd22d` |
-| Over Stars Content | `over_stars_content-1.0.jar` | `1.0` | Custom Override | `0dcaae708536` |
+| Over Stars Content | `over_stars_content-1.0.jar` | `1.0` | Custom Override | `f6c7b7361530` |
 | Overflowing Bars | `OverflowingBars-v21.1.1-1.21.1-NeoForge.jar` | `21.1.1` | CurseForge `852662:5770623` | `a9dea4b9ef89` |
 | Packet Fixer | `packetfixer-3.3.1-1.20.5-1.21.X-merged.jar` | `3.3.1` | CurseForge `689467:7221528` | `a8bb6e258076` |
 | Particle Rain | `particlerain-4.0.5-1.21.1-neoforge.jar` | `4.0.5` | CurseForge `421897:10314710` | `4d2063c61283` |
@@ -209,7 +209,7 @@ Total managed JARs: **237** (`232` indexed mods + `5` custom pack overrides; Min
 | Searchables | `Searchables-neoforge-1.21.1-1.0.2.jar` | `1.0.2` | CurseForge `858542:5831692` | `5b8a0b43a474` |
 | Serene Seasons | `SereneSeasons-neoforge-1.21.1-10.1.0.3.jar` | `10.1.0.3` | CurseForge `291874:6182596` | `8b9034d4c43f` |
 | Server Performance - Smooth Chunk Save | `smoothchunk-1.21-4.4.jar` | `4.4` | CurseForge `582327:9255092` | `b6c0da613301` |
-| ShatterLib | OctoLib | `OctoLib-NEOFORGE-0.6.3.3-1.21.jar` | `0.6.3.3` | CurseForge `916747:9809320` | `13f9804713b5` |
+| ShatterLib \| OctoLib | `OctoLib-NEOFORGE-0.6.3.3-1.21.jar` | `0.6.3.3` | CurseForge `916747:9809320` | `13f9804713b5` |
 | Shoulder Surfing Reloaded | `ShoulderSurfing-NeoForge-1.21.1-5.4.0.jar` | `1.21.1-5.4.0` | CurseForge `243190:10252020` | `e0ab35551e64` |
 | Simple Loot Viewer | `simplelootviewer-neoforge-1.21.1-21.1.4.jar` | `21.1.4` | CurseForge `1237334:7114924` | `5046daf13e96` |
 | Simply Swords [Fabric & Forge] | `simplyswords-neoforge-1.70.2-1.21.1.jar` | `1.70.2-1.21.1` | CurseForge `659887:8746001` | `05b074ff7744` |
@@ -224,7 +224,7 @@ Total managed JARs: **237** (`232` indexed mods + `5` custom pack overrides; Min
 | TerraBlender (NeoForge) | `TerraBlender-neoforge-1.21.1-4.1.0.8.jar` | `${file.jarVersion}` | CurseForge `940057:6054947` | `2016eed89eac` |
 | Thief | `thief-neoforge-1.21.1-1.2.7.jar` | `1.2.7` | CurseForge `839159:8947204` | `40ec93b269bb` |
 | Toast Control | `ToastControl-1.21.1-9.0.1.jar` | `9.0.1` | CurseForge `271740:6751464` | `33477c2db047` |
-| Towers of the Wild Modded | `totw_modded-neoforge-1.21-1.1.3.jar` | `1.1.3` | Modrinth `54eqfZSC:3XBeMgVM` | `751ab1929774` |
+| Towers of the Wild Modded | `totw_modded-neoforge-1.21-1.1.3.jar` | `1.1.3` | CurseForge `859365:10321656` | `751ab1929774` |
 | TxniLib | `txnilib-2.1.0-1.21.1-neoforge.jar` | `2.1.0+1.21.1-neoforge` | CurseForge `1104882:10297730` | `5e1bf8d61cb1` |
 | Villager Names | `villagernames-1.21.1-9.0.jar` | `9.0` | CurseForge `345854:9510920` | `452b43c32ec6` |
 | Visuality: Reforged | `visuality-forge-3.0.0.jar` | `3.0.0` | CurseForge `704256:8559477` | `9786f023733a` |

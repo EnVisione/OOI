@@ -34,15 +34,17 @@ ServerEvents.recipes(event => {
         Fluid.of('over_stars_content:atomic_synthesiser', 250)
     ]).superheated().id('kubejs:mixing/protonic_catalyst');
 
-    // Charged Mithril (Mithril + Blaze / Lightning stabilization)
+    // Charged Mithril (Mithril + Ancient Metal + Blaze / Lightning stabilization)
     event.recipes.create.mixing('over_stars_content:charged_mithril', [
         'irons_spellbooks:mithril_ingot',
+        'cataclysm:ancient_metal_ingot',
         'minecraft:blaze_powder',
         'irons_spellbooks:lightning_rune',
         Fluid.of('over_stars_content:atomic_synthesiser', 250)
     ]).superheated().id('kubejs:mixing/charged_mithril');
 
     // Fuel progression: IE Diesel <-> IP Biodiesel + Super Diesel (+100% power)
+    event.remove({ id: 'immersiveengineering:refinery/high_power_biodiesel' });
     event.custom({
         type: 'immersiveengineering:refinery',
         catalyst: { item: 'immersivepetroleum:petcoke_dust' },
@@ -87,24 +89,20 @@ ServerEvents.recipes(event => {
         ]).heated().id(`kubejs:mixing/double_${dustId.split(':')[1]}`);
     });
 
-    // Five Foundries Half: Mithril Cataclysmite (replaces echo_shard placeholder)
+    // Five Foundries Half: Mithril Cataclysmite (fits IE Arc Furnace's 4 additive slots; Ancient Metal is fused in Charged Mithril)
     event.custom({
         type: 'immersiveengineering:arc_furnace',
-        input: { item: 'over_stars_content:charged_mithril', count: 1 },
+        input: { item: 'over_stars_content:charged_mithril' },
         additives: [
-            { item: 'cataclysm:witherite_ingot', count: 1 },
-            { item: 'cataclysm:ignitium_ingot', count: 1 },
-            { item: 'cataclysm:ancient_metal_ingot', count: 1 },
-            { item: 'cataclysm:essence_of_the_storm', count: 1 },
-            { item: 'cataclysm:cursium_ingot', count: 1 },
-            { item: 'over_stars_content:protonic_catalyst', count: 1 }
+            { item: 'cataclysm:witherite_ingot' },
+            { item: 'cataclysm:ignitium_ingot' },
+            { item: 'cataclysm:essence_of_the_storm' },
+            { item: 'cataclysm:cursium_ingot' }
         ],
         results: [
             { count: 1, id: 'over_stars_content:mithril_cataclysmite' }
         ],
-        byproducts: [
-            { chance: 0.5, output: { id: 'immersiveengineering:slag', count: 1 } }
-        ],
+        slag: { tag: 'c:slag' },
         time: 400,
         energy: 51200
     }).id('kubejs:arc_furnace/mithril_cataclysmite');
@@ -122,16 +120,16 @@ ServerEvents.recipes(event => {
     // Final Fusion: Indestructium Ingot (Ancient Magic + Modern Engineering in IE Arc Furnace)
     event.custom({
         type: 'immersiveengineering:arc_furnace',
-        input: { item: 'over_stars_content:mithril_cataclysmite', count: 1 },
+        input: { item: 'over_stars_content:mithril_cataclysmite' },
         additives: [
-            { item: 'over_stars_content:activated_obsidianite', count: 1 },
-            { item: 'over_stars_content:protonic_catalyst', count: 1 },
-            { item: 'over_stars_content:atomic_synthesiser_bucket', count: 1 }
+            { item: 'over_stars_content:activated_obsidianite' },
+            { item: 'over_stars_content:protonic_catalyst' },
+            { item: 'over_stars_content:atomic_synthesiser_bucket' }
         ],
         results: [
             { count: 1, id: 'over_stars_content:indestructium_ingot' }
         ],
-        byproducts: [
+        secondaries: [
             { chance: 1.0, output: { id: 'minecraft:bucket', count: 1 } }
         ],
         time: 600,
@@ -215,12 +213,12 @@ ServerEvents.recipes(event => {
         B: 'minecraft:nether_star'
     }).id('kubejs:mechanical_crafting/indestructium_paxel');
 
-    // Treated wood, hemp fabric, bricks (preserved from baseline)
-    event.remove({ output: 'immersiveengineering:treated_wood_horizontal' });
+    // Treated wood, hemp fabric, bricks (preserve stairs/vertical/packaged conversions, accept piped creosote fluid)
+    event.remove({ id: 'immersiveengineering:crafting/treated_wood_horizontal' });
     event.recipes.create.mixing(Item.of('immersiveengineering:treated_wood_horizontal', 8), [
-        'immersiveengineering:creosote_bucket',
+        Fluid.of('#c:creosote', 1000),
         Ingredient.of('#minecraft:planks', 8)
-    ]).heated();
+    ]).heated().id('kubejs:mixing/treated_wood_horizontal');
 
     event.remove({ output: 'immersiveengineering:hemp_fabric' });
     event.recipes.create.compacting('immersiveengineering:hemp_fabric', [

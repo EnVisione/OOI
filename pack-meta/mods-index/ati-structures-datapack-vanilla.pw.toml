@@ -1,6 +1,6 @@
 filename = 'ATi Structures Vanilla V1.4.7.jar'
 name = 'ATi Structures - Vanilla Edition'
-side = 'server'
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
 x-prismlauncher-lock-update = true

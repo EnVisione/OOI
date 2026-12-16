@@ -32,7 +32,7 @@ key_key.legendary_monsters.roar_ability:key.keyboard.unknown
 key_create.keyinfo.toolmenu:key.keyboard.right.alt
 key_create.keyinfo.toolbelt:key.keyboard.apostrophe
 key_create.keyinfo.alt_modifier:key.keyboard.right.alt
-key_keyinfo.copycats.fill_copycat:key.keyboard.right.alt
+key_keyinfo.copycats.fill_copycat:key.keyboard.unknown
 key_iris.keybind.reload:key.keyboard.unknown
 key_iris.keybind.toggleShaders:key.keyboard.unknown
 key_iris.keybind.shaderPackSelection:key.keyboard.unknown
@@ -62,3 +62,15 @@ key_key.legendarysurvivaloverhaul.body_health:key.keyboard.h
 key_key.simplytooltips.capture_gif:key.keyboard.unknown
 key_key.advancements:key.keyboard.l
 key_key.epicfight_curios_compat.open_editor:key.keyboard.unknown
+key_key.immersivepetroleum.projector.flip:key.keyboard.unknown
+key_key.shouldersurfing.adjust_camera_left:key.keyboard.unknown
+key_key.shouldersurfing.adjust_camera_right:key.keyboard.unknown
+key_key.shouldersurfing.adjust_camera_in:key.keyboard.unknown
+key_key.shouldersurfing.adjust_camera_out:key.keyboard.unknown
+key_key.toastcontrol.clear:key.keyboard.unknown
+key_simulated.keyinfo.rotate_mode:key.keyboard.unknown
+key_key.legendary_monsters.fiery_boots_ability:key.keyboard.unknown
+key_key.saveToolbarActivator:key.keyboard.unknown
+key_key.ftbfiltersystem.get_or_filter_hotbar:key.keyboard.unknown
+key_key.epicfight.lock_on_shift_freely:key.keyboard.unknown
+key_key.immersiveengineering.railgunZoom:key.keyboard.unknown

@@ -1,6 +1,6 @@
 filename = 'lukis-ancient-cities-v1.2.jar'
 name = "Luki's Ancient Cities"
-side = 'server'
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
 x-prismlauncher-lock-update = true

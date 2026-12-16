@@ -1,6 +1,6 @@
 filename = 'Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.6.jar'
 name = "Oh The Trees You'll Grow"
-side = 'server'
+side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.21.1' ]

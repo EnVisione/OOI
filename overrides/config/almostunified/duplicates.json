@@ -2,7 +2,9 @@
   "ignored_recipe_types": [
     "cucumber:shaped_tag"
   ],
-  "ignored_recipe_ids": [],
+  "ignored_recipe_ids": [
+    "cataclysm_spellbooks:engineers_power_glove"
+  ],
   "default_duplicate_rules": {
     "ignored_fields": [
       "neoforge:conditions",

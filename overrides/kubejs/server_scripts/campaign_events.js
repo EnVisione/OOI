@@ -1,21 +1,91 @@
 // OOI Campaign Event Hooks: Witch Cauldron Inspection (OOI-140), Simply Swords Armageddon Gift (OOI-130),
-// and Leviathan Indestructium Resistance & Village Return Finale (OOI-199, OOI-200, OOI-201).
+// Nitro's Journal progression unlocks (Ch 1-9), and Leviathan Indestructium Resistance & Finale (OOI-199, OOI-200, OOI-201).
+
+function consumeInventoryItem(player, itemId) {
+    if (player.offHandItem && !player.offHandItem.isEmpty() && player.offHandItem.id === itemId) {
+        player.offHandItem.shrink(1);
+        return true;
+    }
+    const inv = player.inventory;
+    for (let i = 0; i < inv.containerSize; i++) {
+        const stack = inv.getItem(i);
+        if (!stack.isEmpty() && stack.id === itemId) {
+            stack.shrink(1);
+            return true;
+        }
+    }
+    return false;
+}
+
+function grantRingTierAtLeast(server, player, targetTier) {
+    if (!player) return;
+    const prev = player.persistentData.getInt('ooiScriptMaxRingTier');
+    if (prev < targetTier) {
+        player.persistentData.putInt('ooiScriptMaxRingTier', targetTier);
+        server.runCommandSilent(`execute as ${player.username} run ooi ring tier ${targetTier}`);
+    }
+}
+
+function grantStageForce(server, player, stageId) {
+    if (!player) return;
+    server.runCommandSilent(`stage grant ${player.username} ${stageId}`);
+    if (!player.stages.has(stageId)) {
+        server.runCommandSilent(`stage grant ${player.username} ${stageId}`);
+    }
+}
+
+function resolveCreditPlayers(entity, source) {
+    const playersByUuid = {};
+    const result = [];
+    const addPlayer = p => {
+        if (p && p.isPlayer && p.isPlayer()) {
+            const key = String(p.uuid);
+            if (!playersByUuid[key]) {
+                playersByUuid[key] = true;
+                result.push(p);
+            }
+        }
+    };
+
+    if (source) {
+        const actual = source.actual;
+        if (actual) {
+            if (actual.isPlayer && actual.isPlayer()) {
+                addPlayer(actual);
+            } else if (actual.owner && actual.owner.isPlayer && actual.owner.isPlayer()) {
+                addPlayer(actual.owner);
+            }
+        }
+    }
+
+    if (entity && entity.level && entity.level.players) {
+        const maxDistSq = 96.0 * 96.0;
+        for (const p of entity.level.players) {
+            if (p.isAlive() && p.distanceToSqr(entity.x, entity.y, entity.z) <= maxDistSq) {
+                addPlayer(p);
+            }
+        }
+    }
+    return result;
+}
 
 BlockEvents.rightClicked(event => {
     const { item, block, player, level, server } = event;
     if (level.isClientSide()) return;
 
-    const isCauldron = block.id === 'minecraft:cauldron' || block.id === 'minecraft:water_cauldron';
-    if (!isCauldron || item.id !== 'over_stars_content:the_one_ring') return;
+    if (block.id !== 'minecraft:water_cauldron' || item.id !== 'over_stars_content:the_one_ring') return;
 
     const hasLegendaryInk = player.offHandItem.id === 'irons_spellbooks:legendary_ink' || player.inventory.count('irons_spellbooks:legendary_ink') > 0;
     if (!hasLegendaryInk) return;
     if (player.persistentData.getBoolean('ooiWitchInspected')) return;
 
+    if (!consumeInventoryItem(player, 'irons_spellbooks:legendary_ink')) return;
+    player.give('minecraft:glass_bottle');
+
     player.persistentData.putBoolean('ooiWitchInspected', true);
-    server.runCommandSilent(`execute at ${player.username} run playsound minecraft:block.enchantment_table.use master @a ~ ~ ~ 1.0 0.9`);
+    server.runCommandSilent(`execute in ${level.dimension} positioned ${player.x} ${player.y} ${player.z} run playsound minecraft:block.enchantment_table.use master @a[distance=..32] ~ ~ ~ 1.0 0.9`);
     server.runCommandSilent(`execute as ${player.username} run ooi journal unlock 3`);
-    server.runCommandSilent(`execute as ${player.username} run ooi ring tier 1`);
+    grantRingTierAtLeast(server, player, 1);
     player.tell(Text.of("As legendary ink touches the cauldron steam, hidden engravings flare across the band: 'The Whisperer awaits beneath the emerald canopy.'").italic().color('light_purple'));
     event.cancel();
 });
@@ -76,9 +146,11 @@ ItemEvents.rightClicked('over_stars_content:nitros_journal', event => {
 });
 
 EntityEvents.death('armageddon_mod:zoranththe_forgotten_one', event => {
-    const killer = event.source.actual;
-    if (!killer || !killer.isPlayer()) return;
-    unlockJournalChapters(killer.server, killer, 'ooiJournalCh12', [1, 2]);
+    const server = event.entity.server;
+    if (!server) return;
+    for (const p of resolveCreditPlayers(event.entity, event.source)) {
+        unlockJournalChapters(server, p, 'ooiJournalCh12', [1, 2]);
+    }
 });
 
 PlayerEvents.inventoryChanged('over_stars_content:the_ring_of_control', event => {
@@ -112,19 +184,24 @@ EntityEvents.beforeHurt('fdbosses:malkuth', event => {
 });
 
 EntityEvents.death('fdbosses:malkuth', event => {
-    const killer = event.source.actual;
-    if (!killer || !killer.isPlayer()) return;
-    unlockJournalChapters(killer.server, killer, 'ooiJournalCh7', [7]);
+    const server = event.entity.server;
+    if (!server) return;
+    for (const p of resolveCreditPlayers(event.entity, event.source)) {
+        unlockJournalChapters(server, p, 'ooiJournalCh7', [7]);
+    }
 });
 
 EntityEvents.death('cataclysm:the_leviathan', event => {
-    const killer = event.source.actual;
-    if (!killer || !killer.isPlayer()) return;
+    const server = event.entity.server;
+    if (!server) return;
+    const credited = resolveCreditPlayers(event.entity, event.source);
+    if (credited.length === 0) return;
 
-    const server = killer.server;
-    server.runCommandSilent(`stage grant ${killer.username} progressivestages:leviathan_defeated`);
-    server.runCommandSilent(`execute as ${killer.username} run ooi ring tier 3`);
-    unlockJournalChapters(server, killer, 'ooiJournalCh9', [9]);
+    for (const p of credited) {
+        grantStageForce(server, p, 'progressivestages:leviathan_defeated');
+        grantRingTierAtLeast(server, p, 3);
+        unlockJournalChapters(server, p, 'ooiJournalCh9', [9]);
+        p.tell(Text.of('The storm breaks across the world. Return to the snow village — your journey ends where it began, yet another horizon waits.').color('gold'));
+    }
     server.runCommandSilent('weather clear');
-    killer.tell(Text.of('The storm breaks across the world. Return to the snow village — your journey ends where it began, yet another horizon waits.').color('gold'));
 });

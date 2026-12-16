@@ -1,5 +1,4 @@
 {
-  "ars_nouveau:mob_jar": null,
   "balm:jade": null,
   "dynamictrees:branch": null,
   "dynamictrees:fruit": null,
@@ -17,18 +16,6 @@
   "jade:mod_name": null,
   "jade:object_name": null,
   "jade:registry_name": null,
-  "jade_access:block": null,
-  "jade_access:block_amount": null,
-  "jade_access:block_body": null,
-  "jade_access:entity": null,
-  "jade_access:entity_body": null,
-  "jade_access:entity_variant": null,
-  "jade_access:held_item": null,
-  "jade_access:sign": null,
-  "mekanism:data_provider": null,
-  "mekanism:entity_data_provider": null,
-  "mekanism:remove_builtin": null,
-  "mekanism:tooltip_renderer": null,
   "minecraft:animal_owner": null,
   "minecraft:armor_stand": null,
   "minecraft:beehive": null,
@@ -79,8 +66,5 @@
   "progressiveskills:jade_entity_hint": null,
   "progressivestages:stage_lock": null,
   "progressivestages:stage_lock_entity": null,
-  "supplementaries:hat_stand": null,
-  "supplementaries:present": null,
-  "supplementaries:safe": null,
   "waystones:waystone": null
 }

@@ -9,9 +9,6 @@
     "rooty": true,
     "branch": true
   },
-  "ftbquests": {
-    "barrier": true
-  },
   "gravestone": {
     "grave": true
   },
@@ -28,13 +25,6 @@
     "registry_name": "OFF",
     "block_properties": false,
     "mod_name": true
-  },
-  "jade_access": {
-    "held_item": true,
-    "sign": true,
-    "block": true,
-    "entity": true,
-    "entity_variant": true
   },
   "minecraft": {
     "item_storage.show_name_amount": 5,

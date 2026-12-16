@@ -1,7 +1,7 @@
 {
   "window_title": "",
-  "show_tag_names": true,
-  "show_components": true,
+  "show_tag_names": false,
+  "show_components": false,
   "show_fuel_value": true,
   "disable_recipe_book": false,
   "disable_component_count_tooltip": true,

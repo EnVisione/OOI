@@ -14,7 +14,7 @@ After running `tools/update_mods.py --apply` and verifying with `tools/audit_pac
 1. Sync `flame/manifest.json` -> `manifest.json`.
 2. Sync `mmc-pack.json`, `instance.cfg`, and `minecraft/mods/.index/*.pw.toml` -> `pack-meta/` (removing stale `.pw.toml` files).
 3. Regenerate `pack-meta/modlist.md`.
-4. Sync `minecraft/config/` (excluding `*.bak` / `*.bak.*`) -> `overrides/config/` and `minecraft/kubejs/` -> `overrides/kubejs/`.
+4. Sync `minecraft/config/` (excluding `*.bak` / `*.bak.*` / `reliable_remover/removal_example.json.disabled`) and `minecraft/kubejs/` back to `overrides/` ONLY when Prism contains intentional updates, and run `python3 tools/audit_pack.py` afterward to ensure no repo fixes were reverted.
 5. Update `CHANGELOG.md` and relevant `docs/` sections before committing.
 
 ## Safe JAR Deployment Rules

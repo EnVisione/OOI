@@ -4,18 +4,22 @@ ItemEvents.modification(event => {
             CuriosJSCapabilityBuilder.create()
                 .curioTick((slotContext, stack) => {
                     let entity = slotContext.entity();
-                    if (!entity) return;
+                    if (!entity || entity.level.isClientSide()) return;
 
-                    // Genuine utility so players choose to wear it
-                    entity.potionEffects.add('minecraft:speed', 45, 0, true, false);
-                    entity.potionEffects.add('minecraft:strength', 45, 0, true, false);
-                    entity.potionEffects.add('irons_spellbooks:planar_sight', 45, 0, true, false);
-                    entity.potionEffects.add('irons_spellbooks:true_invisibility', 45, 0, true, false);
+                    // Refresh server-side utility every 40 ticks without per-tick packet spam or boss-aggro wipe
+                    if (entity.tickCount % 40 === 0) {
+                        entity.potionEffects.add('minecraft:speed', 100, 0, true, false);
+                        entity.potionEffects.add('minecraft:strength', 100, 0, true, false);
+                        entity.potionEffects.add('irons_spellbooks:planar_sight', 100, 0, true, false);
+                        entity.potionEffects.add('minecraft:night_vision', 280, 0, true, false);
+                    }
 
                     // Subtle dual-edge paranoia / whispers (differs from Nitro's fake-ring description)
-                    if (Math.random() < 0.003) {
+                    if (entity.tickCount % 20 === 0 && Math.random() < 0.06) {
                         entity.potionEffects.add('relics:confusion', 60, 0, true, false);
-                        entity.playSound('minecraft:entity.warden.heartbeat', 0.85, 0.8);
+                        if (entity.server) {
+                            entity.server.runCommandSilent(`execute in ${entity.level.dimension} positioned ${entity.x} ${entity.y} ${entity.z} run playsound minecraft:entity.warden.heartbeat player @a[distance=..8] ~ ~ ~ 0.85 0.8`);
+                        }
                     }
                 })
                 .onUnequip((slotContext, oldStack, newStack) => { })

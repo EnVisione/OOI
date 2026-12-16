@@ -57,4 +57,8 @@ LootJS.lootTables(event => {
         pool.addEntry(LootEntry.of('endrem:witch_eye').withWeight(15));
         pool.addEntry(LootEntry.empty().withWeight(55));
     });
+
+    event.getLootTable('whisperers_jungle_temple:entities/whisperer').createPool(pool => {
+        pool.addEntry(LootEntry.of('over_stars_content:the_ring_of_control'));
+    });
 });

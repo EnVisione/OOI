@@ -122,12 +122,12 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     scope.add_argument(
         "--repo-only",
         action="store_true",
-        help="Only deploy to Over-Stars/overrides/mods when --dest is omitted.",
+        help="Only deploy to Origins-of-Indestructium/overrides/mods when --dest is omitted.",
     )
     scope.add_argument(
         "--prism-only",
         action="store_true",
-        help="Only deploy to PrismLauncher Over Stars/minecraft/mods when --dest is omitted.",
+        help="Only deploy to PrismLauncher Origins of Indestructium-v1a/minecraft/mods when --dest is omitted.",
     )
     return parser.parse_args(argv)
 

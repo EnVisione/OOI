@@ -1,6 +1,6 @@
 filename = 'Epic-Villages-2.0.1.jar'
 name = 'Epic Structures: Villages '
-side = 'server'
+side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.21.1' ]

@@ -16,11 +16,14 @@ locked = [
 ]
 always_unlocked = [
     "id:simulated:physics_assembler",
+    "id:simulated:red_portable_engine",
     "id:simulated:white_portable_engine",
+    "id:simulated:rope_coupling",
     "id:simulated:steering_wheel",
     "id:simulated:white_symmetric_sail",
     "id:simulated:engine_assembly",
     "id:simulated:incomplete_engine_assembly",
+    "id:aeronautics:propeller_bearing",
     "id:aeronautics:andesite_propeller",
     "id:aeronautics:wooden_propeller",
     "id:aeronautics:white_envelope",
@@ -36,9 +39,12 @@ locked = [
 ]
 always_unlocked = [
     "id:simulated:physics_assembler",
+    "id:simulated:red_portable_engine",
     "id:simulated:white_portable_engine",
+    "id:simulated:rope_coupling",
     "id:simulated:steering_wheel",
     "id:simulated:white_symmetric_sail",
+    "id:aeronautics:propeller_bearing",
     "id:aeronautics:andesite_propeller",
     "id:aeronautics:wooden_propeller",
     "id:aeronautics:white_envelope",

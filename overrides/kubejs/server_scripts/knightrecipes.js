@@ -174,24 +174,25 @@ ServerEvents.recipes(event => {
         { output: 'armageddon_mod:elvenite_pickaxe', netherite: 'minecraft:netherite_pickaxe', ingots: 3 },
         { output: 'armageddon_mod:elvenite_axe', netherite: 'minecraft:netherite_axe', ingots: 3 },
         { output: 'armageddon_mod:elvenite_shovel', netherite: 'minecraft:netherite_shovel', ingots: 1 },
-        { output: 'armageddon_mod:elvenite_hoe', netherite: 'minecraft:netherite_hoe', ingots: 2 }
+        { output: 'armageddon_mod:elvenite_hoe', netherite: 'minecraft:netherite_hoe', ingots: 2 },
+        { output: 'armageddon_mod:elvenite_scythe', netherite: 'minecraft:netherite_hoe', ingots: 2 },
+        { output: 'armageddon_mod:elvenite_throwing_dagger', netherite: 'armageddon_mod:netherite_throwing_dagger', ingots: 1 }
     ];
 
     elveniteTools.forEach(tool => {
         // 1. Remove standard shaped crafting
-        event.remove({ 
-            type: 'minecraft:crafting_shaped', 
-            output: tool.output 
+        event.remove({
+            output: tool.output
         });
 
-        // 2. Add Create Superheated Compacting recipe
+        // 2. Add Superheated Create Mixing recipe
         event.recipes.create.mixing(tool.output, [
             tool.netherite,
             Item.of('armageddon_mod:elvenite_ingot', tool.ingots),
             Fluid.of('create_enchantment_industry:experience', 50)
         ])
             .superheated()
-            .id(`kubejs:compacting/${tool.output.split(':')[1]}_superheated`);
+            .id(`kubejs:mixing/${tool.output.split(':')[1]}_superheated`);
     });
 
     const voideriteGear = [
@@ -205,24 +206,25 @@ ServerEvents.recipes(event => {
         { output: 'armageddon_mod:voiderite_pickaxe', base: 'armageddon_mod:elvenite_pickaxe', ingots: 3 },
         { output: 'armageddon_mod:voiderite_axe', base: 'armageddon_mod:elvenite_axe', ingots: 3 },
         { output: 'armageddon_mod:voiderite_shovel', base: 'armageddon_mod:elvenite_shovel', ingots: 1 },
-        { output: 'armageddon_mod:voiderite_hoe', base: 'armageddon_mod:elvenite_hoe', ingots: 2 }
+        { output: 'armageddon_mod:voiderite_hoe', base: 'armageddon_mod:elvenite_hoe', ingots: 2 },
+        { output: 'armageddon_mod:voiderite_scythe', base: 'armageddon_mod:elvenite_scythe', ingots: 2 },
+        { output: 'armageddon_mod:voiderite_throwing_dagger', base: 'armageddon_mod:elvenite_throwing_dagger', ingots: 1 }
     ];
 
     voideriteGear.forEach(piece => {
         // 1. Remove original crafting table recipe
-        event.remove({ 
-            type: 'minecraft:crafting_shaped', 
-            output: piece.output 
+        event.remove({
+            output: piece.output
         });
 
-        // 2. Add Superheated Compacting recipe with Levitite Blend & Voiderite
+        // 2. Add Superheated Create Mixing recipe with Levitite Blend & Voiderite
         event.recipes.create.mixing(piece.output, [
             piece.base,
             Item.of('armageddon_mod:voiderite', piece.ingots),
             Fluid.of('aeronautics:levitite_blend', 1000)
         ])
             .superheated()
-            .id(`kubejs:compacting/${piece.output.split(':')[1]}_superheated`);
+            .id(`kubejs:mixing/${piece.output.split(':')[1]}_superheated`);
     });
 
     const calamitousGear = [
@@ -261,21 +263,23 @@ ServerEvents.recipes(event => {
         { output: 'armageddon_mod:bloody_pickaxe', base: 'armageddon_mod:voiderite_pickaxe', ingots: 3 },
         { output: 'armageddon_mod:bloody_axe', base: 'armageddon_mod:voiderite_axe', ingots: 3 },
         { output: 'armageddon_mod:bloody_shovel', base: 'armageddon_mod:voiderite_shovel', ingots: 1 },
-        { output: 'armageddon_mod:bloody_hoe', base: 'armageddon_mod:voiderite_hoe', ingots: 2 }
+        { output: 'armageddon_mod:bloody_hoe', base: 'armageddon_mod:voiderite_hoe', ingots: 2 },
+        { output: 'armageddon_mod:bloody_scythe', base: 'armageddon_mod:voiderite_scythe', ingots: 2 },
+        { output: 'armageddon_mod:bloody_throwing_dagger', base: 'armageddon_mod:voiderite_throwing_dagger', ingots: 1 }
     ];
 
     bloodyGear.forEach(piece => {
         // 1. Remove standard crafting/smithing recipes
         event.remove({ output: piece.output });
 
-        // 2. Add Superheated Compacting recipe with scaled Bloody Ingots
+        // 2. Add Superheated Create Mixing recipe with scaled Bloody Ingots
         event.recipes.create.mixing(piece.output, [
             piece.base,
             Item.of('armageddon_mod:bloody_ingot', piece.ingots),
             Fluid.of('immersivepetroleum:kerosene', 250)
         ])
             .superheated()
-            .id(`kubejs:compacting/${piece.output.split(':')[1]}_superheated`);
+            .id(`kubejs:mixing/${piece.output.split(':')[1]}_superheated`);
     });
 
     const helioniteGear = [
@@ -289,14 +293,16 @@ ServerEvents.recipes(event => {
         { output: 'armageddon_mod:helionite_pickaxe', base: 'armageddon_mod:bloody_pickaxe', ingots: 3 },
         { output: 'armageddon_mod:helionite_axe', base: 'armageddon_mod:bloody_axe', ingots: 3 },
         { output: 'armageddon_mod:helionite_shovel', base: 'armageddon_mod:bloody_shovel', ingots: 1 },
-        { output: 'armageddon_mod:helionite_hoe', base: 'armageddon_mod:bloody_hoe', ingots: 2 }
+        { output: 'armageddon_mod:helionite_hoe', base: 'armageddon_mod:bloody_hoe', ingots: 2 },
+        { output: 'armageddon_mod:helionite_scythe', base: 'armageddon_mod:bloody_scythe', ingots: 2 },
+        { output: 'armageddon_mod:helionite_throwing_dagger', base: 'armageddon_mod:bloody_throwing_dagger', ingots: 1 }
     ];
 
     helioniteGear.forEach(piece => {
         // 1. Remove existing recipes for the Helionite gear piece
         event.remove({ output: piece.output });
 
-        // 2. Add Immersive Engineering Arc Furnace Recipe via custom JSON
+        // 2. Add Immersive Engineering Arc Furnace Recipe via custom JSON (1.21.1 IngredientWithSize schema)
         event.custom({
             type: 'immersiveengineering:arc_furnace',
             results: [
@@ -310,16 +316,25 @@ ServerEvents.recipes(event => {
             },
             additives: [
                 {
-                    count: piece.ingots,
-                    item: 'armageddon_mod:helionite_ingot'
+                    basePredicate: {
+                        item: 'armageddon_mod:helionite_ingot'
+                    },
+                    count: piece.ingots
                 },
                 {
-                    count: 1,
                     item: 'armageddon_mod:helionite_smithing_template'
                 },
                 {
-                    count: 1,
                     item: 'immersivepetroleum:napalm_bucket'
+                }
+            ],
+            secondaries: [
+                {
+                    chance: 1.0,
+                    output: {
+                        id: 'minecraft:bucket',
+                        count: 1
+                    }
                 }
             ],
             energy: 102400,

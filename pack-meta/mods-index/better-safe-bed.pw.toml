@@ -1,6 +1,6 @@
 filename = 'bettersafebed-neoforge-1.21-16.jar'
 name = 'Better Safe Bed'
-side = 'server'
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true

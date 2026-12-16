@@ -1,6 +1,6 @@
 filename = 'Grim-kingdoms-structures-Vanilla-1.21-26-2.0.2.jar'
 name = 'Grim kingdoms: Lost structures & ruins Vanilla Edition'
-side = 'server'
+side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.21.1' ]

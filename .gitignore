@@ -10,6 +10,13 @@ AGENTS.md
 *.jar.disabled
 overrides/resourcepacks/*.zip
 overrides/shaderpacks/*.zip
+__pycache__/
+*.pyc
+overrides/config/sodium-fingerprint.json
+overrides/config/fancymenu/user_variables.db
+overrides/config/progressivequests/packs/*.pqj
+overrides/config/progressivequests/packs/*.pql
+overrides/config/epicfight/native/
 
 # Runtime & launcher state
 logs/

@@ -32,6 +32,12 @@ OVERRIDE_JARS = {
     "progressivestages-3.2.1.jar",
 }
 
+# CurseForge resourcepack and shaderpack projectIDs included directly in manifest.json.
+CURSEFORGE_ASSET_PIDS = {
+    431203, 453763, 602290, 627557, 678384, 759541, 882133,
+    961754, 1093481, 1113130, 1237388, 1248172, 1312687, 1363585,
+}
+
 BUILTIN_PROVIDERS = {
     "minecraft": [MC_VERSION, "1.21"],
     "neoforge": [NEOFORGE_VERSION, "21.0.166"],
@@ -97,6 +103,22 @@ def parse_version_tokens(ver: str) -> tuple[list[int | str], str]:
     return (parts, qual.lower())
 
 
+def compare_qualifiers(qa: str, qb: str) -> int:
+    ta = [int(x) if x.isdigit() else x for x in re.split(r"[._-]", qa) if x]
+    tb = [int(x) if x.isdigit() else x for x in re.split(r"[._-]", qb) if x]
+    for i in range(max(len(ta), len(tb))):
+        va = ta[i] if i < len(ta) else 0
+        vb = tb[i] if i < len(tb) else 0
+        if isinstance(va, int) and isinstance(vb, int):
+            if va != vb:
+                return -1 if va < vb else 1
+        else:
+            sa, sb = str(va), str(vb)
+            if sa != sb:
+                return -1 if sa < sb else 1
+    return 0
+
+
 def compare_versions(a: str, b: str) -> int:
     """Compare two version strings (-1, 0, +1) following Maven-style qualifier rules."""
     pa, qa = parse_version_tokens(a)
@@ -119,7 +141,7 @@ def compare_versions(a: str, b: str) -> int:
         return 1
     if qa and not qb:
         return -1
-    return -1 if qa < qb else 1
+    return compare_qualifiers(qa, qb)
 
 
 def version_in_single_range(version: str, spec: str) -> bool:
@@ -127,10 +149,9 @@ def version_in_single_range(version: str, spec: str) -> bool:
     if not spec or spec == "*":
         return True
     if not (spec.startswith("[") or spec.startswith("(")):
-        # Maven soft requirement ("1.0") means >= 1.0 in Forge/NeoForge? Wait:
-        # In Maven, bare "1.0" is soft, in NeoForge FML bare "1.0" means exact or >= depending on parser,
-        # actually Maven VersionRange.createFromVersionSpec("1.0") means recommended/any unless bracketed!
         return True
+    if not (spec.endswith("]") or spec.endswith(")")):
+        return False
 
     inc_low = spec.startswith("[")
     inc_high = spec.endswith("]")
@@ -344,46 +365,76 @@ def check_repo_integrity(repo_dir: pathlib.Path, prism_index_dir: pathlib.Path, 
     overrides = repo_dir / "overrides"
     uuid_re = re.compile(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}", re.I)
 
-    # 1. Stray backup / migrated / owner / UUID files in overrides/config and .js in kubejs/data
+    # 1. Stray backup / migrated / owner / UUID / native / orphaned files in overrides/config and kubejs
     cfg_dir = overrides / "config"
+    disallowed_exact = {
+        "sodium-fingerprint.json",
+        "user_variables.db",
+        "packs.pql",
+        "deployment.pqj",
+    }
     if cfg_dir.exists():
         for path in sorted(cfg_dir.rglob("*")):
             if not path.is_file():
                 continue
             name = path.name
-            if name.endswith((".bak", ".migrated", ".owner")) or ".bak." in name or uuid_re.search(name):
+            rel_s = path.relative_to(cfg_dir).as_posix()
+            if (
+                name.endswith((".bak", ".migrated", ".owner", ".dll", ".so"))
+                or ".bak." in name
+                or uuid_re.search(name)
+                or name in disallowed_exact
+                or rel_s == "ars_nouveau"
+                or rel_s.startswith("ars_nouveau/")
+                or rel_s.startswith("ars_nouveau-")
+                or rel_s == "progressivestages/stages/triggers.toml"
+            ):
                 errors.append(f"stray config artifact in repo overrides: {path.relative_to(repo_dir)}")
 
     kube_data = overrides / "kubejs/data"
     if kube_data.exists():
         for js_file in sorted(kube_data.rglob("*.js")):
             errors.append(f"invalid .js script inside kubejs/data: {js_file.relative_to(repo_dir)}")
+    for ksub in ("kubejs/data", "kubejs/assets"):
+        kd = overrides / ksub
+        if kd.exists():
+            for jf in sorted(kd.rglob("*.json")):
+                try:
+                    json.loads(jf.read_text(encoding="utf-8"))
+                except Exception as exc:
+                    errors.append(f"invalid KubeJS JSON {jf.relative_to(repo_dir)}: {exc}")
 
     # 2. pack-meta/mods-index <-> Prism .index <-> repo manifest.json parity
     repo_index_dir = repo_dir / "pack-meta/mods-index"
     repo_pws = {p.name: p for p in sorted(repo_index_dir.glob("*.pw.toml"))} if repo_index_dir.exists() else {}
-    prism_pws = {p.name: p for p in sorted(prism_index_dir.glob("*.pw.toml"))} if prism_index_dir.exists() else {}
-    for extra in sorted(set(repo_pws) - set(prism_pws)):
-        errors.append(f"pack-meta/mods-index has extra .pw.toml absent from Prism .index: {extra}")
-    for missing in sorted(set(prism_pws) - set(repo_pws)):
-        errors.append(f"Prism .index has .pw.toml missing from pack-meta/mods-index: {missing}")
-    for shared in sorted(set(repo_pws) & set(prism_pws)):
-        if repo_pws[shared].read_bytes() != prism_pws[shared].read_bytes():
-            errors.append(f".pw.toml content drift between pack-meta/mods-index and Prism .index: {shared}")
+    if prism_index_dir is not None and prism_index_dir.exists():
+        prism_pws = {p.name: p for p in sorted(prism_index_dir.glob("*.pw.toml"))}
+        for extra in sorted(set(repo_pws) - set(prism_pws)):
+            errors.append(f"pack-meta/mods-index has extra .pw.toml absent from Prism .index: {extra}")
+        for missing in sorted(set(prism_pws) - set(repo_pws)):
+            errors.append(f"Prism .index has .pw.toml missing from pack-meta/mods-index: {missing}")
+        for shared in sorted(set(repo_pws) & set(prism_pws)):
+            if repo_pws[shared].read_bytes() != prism_pws[shared].read_bytes():
+                errors.append(f".pw.toml content drift between pack-meta/mods-index and Prism .index: {shared}")
 
     repo_manifest_path = repo_dir / "manifest.json"
     if repo_manifest_path.exists():
         rm = json.loads(repo_manifest_path.read_text(encoding="utf-8"))
         if rm.get("minecraft", {}).get("javaVersion") != 21:
             errors.append(f"repo manifest.json javaVersion != 21 ({rm.get('minecraft', {}).get('javaVersion')})")
-        rm_files = {int(f["projectID"]): int(f["fileID"]) for f in rm.get("files", [])}
+        rm_files: dict[int, int] = {}
+        for f in rm.get("files", []):
+            pid = int(f["projectID"])
+            if pid in rm_files:
+                errors.append(f"duplicate projectID {pid} in repo manifest.json")
+            rm_files[pid] = int(f["fileID"])
         pw_cf: dict[int, tuple[str, int]] = {}
         for name, p in repo_pws.items():
             d = tomllib.loads(p.read_text(encoding="utf-8"))
             cf = d.get("update", {}).get("curseforge", {})
             if "project-id" in cf and "file-id" in cf:
                 pw_cf[int(cf["project-id"])] = (name, int(cf["file-id"]))
-        for pid in sorted(set(rm_files) - set(pw_cf)):
+        for pid in sorted(set(rm_files) - set(pw_cf) - CURSEFORGE_ASSET_PIDS):
             errors.append(f"repo manifest.json has stale projectID {pid} absent from pack-meta/mods-index")
         for pid in sorted(set(pw_cf) - set(rm_files)):
             errors.append(f"pack-meta/mods-index {pw_cf[pid][0]} ({pid}) missing from repo manifest.json")
@@ -391,10 +442,23 @@ def check_repo_integrity(repo_dir: pathlib.Path, prism_index_dir: pathlib.Path, 
             if rm_files[pid] != pw_cf[pid][1]:
                 errors.append(f"repo manifest.json fileID mismatch for {pw_cf[pid][0]} ({pid}): {rm_files[pid]} vs {pw_cf[pid][1]}")
 
+    # Validate repo overrides/mods/*.jar integrity and parity with Prism mods_dir
+    ov_mods_dir = overrides / "mods"
+    if ov_mods_dir.exists():
+        for jar in sorted(ov_mods_dir.glob("*.jar")):
+            _, _, jar_errs = inspect_jar(jar)
+            errors.extend(f"repo overrides/mods {e}" for e in jar_errs)
+            if mods_dir is not None and mods_dir.exists():
+                pjar = mods_dir / jar.name
+                if not pjar.exists():
+                    errors.append(f"repo override JAR missing from Prism mods/: {jar.name}")
+                elif sha1_file(jar) != sha1_file(pjar):
+                    errors.append(f"override JAR drift between repo and Prism: {jar.name}")
+
     # 3. PQ theme.json PNG dimension verification against PQ JAR + overrides
     theme_path = overrides / "kubejs/assets/progressivequests/ui/theme.json"
     pq_jar = overrides / "mods/progressivequests-1.0.0.jar"
-    if not pq_jar.exists():
+    if not pq_jar.exists() and mods_dir is not None:
         pq_jar = mods_dir / "progressivequests-1.0.0.jar"
     if theme_path.exists() and pq_jar.exists():
         png_dims: dict[str, tuple[int, int]] = {}
@@ -417,7 +481,9 @@ def check_repo_integrity(repo_dir: pathlib.Path, prism_index_dir: pathlib.Path, 
                     rel = "assets/progressivequests/" + tex.split(":", 1)[1]
                     actual = png_dims.get(rel)
                     tw, th = obj.get("width"), obj.get("height")
-                    if actual and tw is not None and th is not None and (tw != actual[0] or th != actual[1]):
+                    if actual is None:
+                        errors.append(f"theme.json missing texture at {ctx} ({tex})")
+                    elif tw is not None and th is not None and (tw != actual[0] or th != actual[1]):
                         errors.append(f"theme.json PNG size mismatch at {ctx} ({tex}): theme=({tw},{th}) actual={actual}")
                 for k, v in obj.items():
                     check_theme_node(v, f"{ctx}.{k}" if ctx else k)
@@ -485,15 +551,17 @@ def main() -> int:
     parser.add_argument("--instance", type=pathlib.Path, default=DEFAULT_INSTANCE)
     parser.add_argument("--repo", type=pathlib.Path, default=DEFAULT_REPO)
     parser.add_argument("--skip-configs", action="store_true")
+    parser.add_argument("--repo-only", action="store_true")
     args = parser.parse_args()
 
+    use_instance = (not args.repo_only) and args.instance.exists()
     mods_dir = args.instance / "minecraft/mods"
     index_dir = mods_dir / ".index"
     manifest_path = args.instance / "flame/manifest.json"
     config_dir = args.instance / "minecraft/config"
 
-    jars = sorted(mods_dir.glob("*.jar"))
-    disabled = sorted(mods_dir.glob("*.jar.disabled"))
+    jars = sorted(mods_dir.glob("*.jar")) if use_instance else []
+    disabled = sorted(mods_dir.glob("*.jar.disabled")) if use_instance else []
 
     hard_errors: list[str] = []
     warnings: list[str] = []
@@ -605,15 +673,15 @@ def main() -> int:
 
     # 5. Config syntax & repo integrity
     if not args.skip_configs:
-        cfg_errs = check_configs(config_dir)
-        # Treat config TOML/JSON issues as warnings unless severe, or print all
-        for ce in cfg_errs:
-            warnings.append(ce)
+        if use_instance:
+            cfg_errs = check_configs(config_dir)
+            for ce in cfg_errs:
+                warnings.append(ce)
         repo_cfg_errs = check_configs(args.repo / "overrides/config")
         for rce in repo_cfg_errs:
             hard_errors.append(f"repo overrides/config {rce}")
 
-    hard_errors.extend(check_repo_integrity(args.repo, index_dir, mods_dir))
+    hard_errors.extend(check_repo_integrity(args.repo, index_dir if use_instance else None, mods_dir if use_instance else None))
 
     print(f"Scanned {len(jars)} JARs ({len(disabled)} disabled), {len(top_by_id)} top-level modIds, {len(all_providers)} total providers (incl. JiJ)")
     print(f"Indexed .pw.toml files: {len(indexed_by_filename)} | Override JARs: {len(OVERRIDE_JARS)}")

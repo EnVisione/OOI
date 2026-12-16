@@ -181,3 +181,32 @@ vanilla_button {
   element_type = vanilla_button
   instance_identifier = minecraft_realms_notification_icons_widget
 }
+
+vanilla_button {
+  is_hidden = true
+  element_type = vanilla_button
+  instance_identifier = minecraft_logo_widget
+}
+
+vanilla_button {
+  is_hidden = true
+  element_type = vanilla_button
+  instance_identifier = minecraft_splash_widget
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 1a2b3c4d-0001-4000-8000-000000000016
+  [executable_block:1a2b3c4d-0001-4000-8000-000000000016][type:generic] = [executables:]
+  backgroundnormal = [source:local]/config/fancymenu/assets/ooi/btn_idle.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ooi/btn_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/ooi/btn_lock.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 8
+  nine_slice_border_y = 8
+  restartbackgroundanimations = false
+  is_hidden = false
+  stretch_x = false
+  width = 200
+  element_type = vanilla_button
+  instance_identifier = titlescreen_mods_button
+}

@@ -121,10 +121,24 @@ ServerEvents.recipes(event => {
     ])
 
     const targetMods = ['simulated', 'aeronautics', 'offroad']
-    // few recipes need fixing
+    const preChallenge2Unlocks = new Set([
+        'simulated:rope_coupling',
+        'simulated:red_portable_engine',
+        'simulated:white_portable_engine',
+        'simulated:physics_assembler',
+        'simulated:steering_wheel',
+        'simulated:white_symmetric_sail',
+        'simulated:engine_assembly',
+        'aeronautics:propeller_bearing',
+        'aeronautics:andesite_propeller',
+        'aeronautics:wooden_propeller',
+        'aeronautics:white_envelope',
+        'aeronautics:adjustable_burner'
+    ])
     targetMods.forEach(modId => {
         event.forEachRecipe({ mod: modId, type: 'minecraft:crafting_shaped' }, recipe => {
         const result = recipe.originalRecipeResult
+        if (preChallenge2Unlocks.has(result.id)) return
         const json = recipe.json
 
         if (json.has('pattern') && json.has('key')) {
@@ -136,11 +150,13 @@ ServerEvents.recipes(event => {
             pattern,
             key
             )
+            event.remove({ id: recipe.getId() })
         }
         })
 
         event.forEachRecipe({ mod: modId, type: 'minecraft:crafting_shapeless' }, recipe => {
         const result = recipe.originalRecipeResult
+        if (preChallenge2Unlocks.has(result.id)) return
         const json = recipe.json
 
         if (json.has('ingredients')) {
@@ -164,12 +180,10 @@ ServerEvents.recipes(event => {
                     }
                 }
                 event.recipes.create.mechanical_crafting(result, rows, keys)
+                event.remove({ id: recipe.getId() })
             }
         }
         })
-
-        event.remove({ mod: modId, type: 'minecraft:crafting_shaped' })
-        event.remove({ mod: modId, type: 'minecraft:crafting_shapeless' })
     })
 
     event.remove({ output: 'create:brass_hand' })
