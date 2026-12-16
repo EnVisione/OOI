@@ -28,7 +28,7 @@ Verify:
    - Integrated server starts across all dimensions and player joins cleanly.
    - `logs/kubejs/startup.log`, `server.log`, and `client.log` report `0` script errors and `0` failed KubeJS recipes.
    - `EMI` completes recipe reload cleanly.
-   - `ProgressiveStages`, `ProgressiveQuests`, `ProgressiveSkills`, `Quest Token API`, `Over Stars Content`, and `FTB Quests` initialize cleanly.
+   - `ProgressiveStages`, `ProgressiveQuests`, `ProgressiveSkills`, `Quest Token API`, and `Over Stars Content` initialize cleanly.
 
 ## 3. Recorded Verification Results (2026-12-15)
 

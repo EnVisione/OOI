@@ -26,10 +26,6 @@ menu_background {
   background_type = image
 }
 
-customization {
-  action = backgroundoptions
-  keepaspectratio = false
-}
 
 scroll_list_customization {
   preserve_scroll_list_header_footer_aspect_ratio = true
@@ -67,7 +63,7 @@ element {
   x = -112
   y = 10
   width = 224
-  height = 24
+  height = 32
   stretch_x = false
   stretch_y = false
   stay_on_screen = true

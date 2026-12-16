@@ -5,3 +5,11 @@ description = "Unlocked Create and Steampunk engineering."
 icon = "create:cogwheel"
 category = "Tech Pioneering"
 hidden = false
+
+[[triggers]]
+type = "kill"
+entity = "armageddon_mod:eldoraththe_ancient_builder"
+count = 1
+
+[rewards]
+commands = ["stage grant {player} progressivestages:steampunk"]

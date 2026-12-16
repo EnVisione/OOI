@@ -16,8 +16,8 @@ The following `5` custom pack JARs live directly in `minecraft/mods/` outside Cu
 
 - **Startup (`startup_scripts/`):** `theoneringcurios.js` (`1/1` loaded cleanly).
 - **Client (`client_scripts/`):** `main.js` (`1/1` loaded cleanly).
-- **Server (`server_scripts/`):** `altar.js`, `campaign_events.js`, `campaignrecipes.js`, `createrecipes.js`, `firstjoinconditions.js`, `ierecipes.js`, `knightrecipes.js`, `magerecipes.js`, `ooibalance.js`, `theonering.js`, `zoranthringdrop.js`.
-- **Data (`data/`):** `armageddon_mod/loot_table/grant_book_on_first_join.json`, `cataclysm_spellbooks/irons_spellbooks/upgrade_orb_type/technomancy_power.json`, `curios/`, `over_stars_content/neoforge/biome_modifier/ice_spikes_ore_boost.json`.
+- **Server (`server_scripts/`):** `altar.js`, `campaign_events.js`, `campaignrecipes.js`, `createrecipes.js`, `firstjoinconditions.js`, `ierecipes.js`, `knightrecipes.js`, `loot_overrides.js`, `magerecipes.js`, `ooibalance.js`, `theonering.js`, `zoranthringdrop.js`.
+- **Data (`data/`):** `armageddon_mod/loot_table/grant_book_on_first_join.json`, `cataclysm_spellbooks/irons_spellbooks/upgrade_orb_type/technomancy_power.json`, `over_stars_content/neoforge/biome_modifier/ice_spikes_ore_boost.json`.
 
 ## Pack Maintenance Tooling (`tools/`)
 

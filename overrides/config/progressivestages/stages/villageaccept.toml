@@ -5,3 +5,8 @@ description = "Earned the trust of the Snow Island Village Mayor."
 icon = "minecraft:oak_door"
 category = "Act I: Village"
 hidden = false
+
+[[triggers]]
+type = "enter_structure"
+structure = "#minecraft:village"
+count = 1

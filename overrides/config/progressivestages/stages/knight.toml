@@ -6,3 +6,16 @@ icon = "armageddon_mod:colossal_shield"
 category = "Identity"
 hidden = false
 dependencies = ["progressivestages:villageaccept"]
+
+[[triggers]]
+type = "has_item"
+item = "armageddon_mod:colossal_shield"
+count = 1
+
+[[triggers]]
+type = "has_item"
+item = "simplyswords:runic_katana"
+count = 1
+
+[rewards]
+commands = ["stage grant {player} progressivestages:identity_chosen"]

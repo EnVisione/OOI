@@ -5,3 +5,13 @@ description = "Access to Chesed's arena."
 icon = "cataclysm:abyss_eye"
 category = "Act III: Origins"
 hidden = true
+
+[[triggers]]
+type = "has_item"
+item = "over_stars_content:mithril_cataclysmite"
+count = 1
+
+[[triggers]]
+type = "kill"
+entity = "bosses_of_mass_destruction:void_blossom"
+count = 1

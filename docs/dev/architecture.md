@@ -2,7 +2,7 @@
 
 ## 1. Custom Mod & Scripting Stack
 
-Origins of Indestructium (`1.0.0`, Minecraft `1.21.1`, NeoForge `21.1.264`, Java `21`) combines four custom-maintained mods with KubeJS `2101.7.2-build.381` scripts and CurseForge content mods:
+Origins of Indestructium (`1.0.0`, Minecraft `1.21.1`, NeoForge `21.1.264`, Java `21`) combines five custom-maintained mods with KubeJS `2101.7.2-build.381` scripts and CurseForge/Modrinth content mods:
 
 | Layer | Mod / Location | Responsibility |
 |---|---|---|
@@ -19,7 +19,7 @@ Origins of Indestructium (`1.0.0`, Minecraft `1.21.1`, NeoForge `21.1.264`, Java
 2. **Altar & Midpoint Reversal (`burning_coliseum_attempted`):** Visiting Ignis's Burning Coliseum Altar fires prior to slaying Ignis, advances Nitro's Journal Ch. 8, rewrites the Investigation Codex entry, and signals Telperion's Grove.
 3. **Acyclic Endgame Crafting:**
    - **Five Foundries Half -> `over_stars_content:mithril_cataclysmite`:** Requires Cursium, Witherite, Ignitium, Ancient Metal, Storm Essence, `charged_mithril`, and `protonic_catalyst`.
-   - **Void & Lightning Half -> `over_stars_content:activated_obsidianite`:** Requires Void Leviathan Remnants, Dragon's Breath, and Chesed's Lightning Core (`void_unlocked` -> `chesed`).
+   - **Void & Lightning Half -> `over_stars_content:activated_obsidianite`:** Smelted in an Immersive Engineering Arc Furnace from `voidscape:voidic_crystal`, `voidscape:astral_crystal`, `voidscape:titanite_shard`, `bosses_of_mass_destruction:obsidian_heart`, `fdbosses:lightning_core` (Chesed), and `2x minecraft:dragon_breath` (`void_unlocked` -> `chesed`).
    - **Final Fusion -> `over_stars_content:indestructium_ingot`:** Smelted in an Immersive Engineering Arc Furnace from `mithril_cataclysmite` + `activated_obsidianite` + `protonic_catalyst` + `atomic_synthesiser`.
 4. **Anti-Cheese Challenge Locks:** Challenges 1 and 3 enforce `[[temporary_locks]]` inside `challenge1.toml` / `challenge3.toml` (blocking raw wheat / granite / diorite / tuff pickup during active automation trials) without blocking unrelated recipes.
 
@@ -29,5 +29,5 @@ Client resource overrides live in `overrides/kubejs/assets/` (which KubeJS mount
 - `progressivequests/ui/theme.json` + `textures/gui/themes/ooi/*`
 - `progressiveskills/ui/progression.json`
 - `progressivestages/ui/theme.json`
-- `over_stars_content/textures/gui/{journal,board,hud}/*` + `font/anxel.ttf`
+- `over_stars_content/textures/gui/crabby_beach/*` (parallax coastal backdrop assets; Journal, Scroll, Board, Boss HUD textures, and `font/anxel.ttf` are bundled inside `over_stars_content-1.0.jar`)
 - `overrides/config/fancymenu/` (`ooi_indestructium.json`, `options.txt`) & `overrides/config/drippyloadingscreen/options.txt`.

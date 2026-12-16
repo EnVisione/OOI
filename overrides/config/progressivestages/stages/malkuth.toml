@@ -6,3 +6,8 @@ icon = "cataclysm:flame_eye"
 category = "Act II: Nomadic Era"
 hidden = true
 dependencies = ["progressivestages:raidwin"]
+
+[[triggers]]
+type = "has_item"
+item = "fdbosses:eye_of_malkuth"
+count = 1

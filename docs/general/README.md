@@ -31,10 +31,10 @@ Five mods remain pinned in [`tools/update_mods.py`](../../tools/update_mods.py) 
 
 ## Default Keybindings & Controls
 
-Configured in `overrides/config/defaultoptions/keybindings.txt` (with the legacy `ftbquests:quests` top-left sidebar icon disabled in `overrides/config/ftblibrary-client.snbt`):
+Configured in `overrides/config/defaultoptions/keybindings.txt`:
 
 - **`K`:** Open **ProgressiveQuests** Quest Book & Investigation Codex (`key.progressivequests.open_quests`).
-- **`O`:** Open **ProgressiveStages** Progression Tree (`key.progressivestages.open_tree`).
-- **`P`:** Open **ProgressiveSkills** Menu (`key.progressiveskills.open_progress`).
-- **`B`:** Open **Epic Fight** Skill GUI (`key.epicfight.skill_gui`).
-- Legacy or colliding bindings (`puffish_skills.open`, `dungeonconfig.open`, `kubejs.kubedex`, `socialInteractions`, `iris.keybind.reload`, `iris.keybind.toggleShaders`, `iris.keybind.shaderPackSelection`, `justzoom.keybinds.keybind.open_options`) are unbound by default to prevent keybind collisions with `K`, `O`, `R`, and `B`.
+- **`O`:** Open **ProgressiveStages** Progression Tree (`key.progressivestages.open_tree`), **`I`:** Progression Guide (`key.progressivestages.open_guide`).
+- **`P`:** Open **ProgressiveSkills** Menu (`key.progressiveskills.open_progress`), **`Left Alt`:** Ability Wheel, **`R`:** Cast Selected Ability, **`[` / `]`:** Previous / Next Ability, `` ` ``: Command Palette.
+- **`B`:** Open **Epic Fight** Skill GUI (`key.epicfight.skill_gui`), **`N`:** Dodge, **`,`:** Switch Mode.
+- Colliding and auxiliary bindings (`dungeonconfig.open`, `kubejs.kubedex`, `socialInteractions`, `iris.keybind.reload`, `iris.keybind.toggleShaders`, `iris.keybind.shaderPackSelection`, `justzoom.keybinds.keybind.open_options`, `craftingtweaks.compress_stack`, `jei.showRecipe`, `jei.showUses`, `chloride.zoom`, `epicfight.emote`, `block_factorys_bosses.dodge_roll`, etc.) are unbound or rebound cleanly (`create.*` -> `Right Alt` / `'`, `irons_spellbooks.spell_wheel` -> `.`, `xaero_open_settings` -> `\`, `xaero_new_waypoint` -> `Keypad 7`, `xaero_enlarge_map` -> `F9`, `shouldersurfing.swap_shoulder` -> `F8`) to eliminate collisions on `K`, `O`, `I`, `P`, `Left Alt`, `R`, `[`, `]`, `B`, `V`, `G`, `Z`, `Y`, `U`, `C`, `H`, and `L`.

@@ -75,6 +75,8 @@
   "minecraft:waxed": null,
   "minecraft:zombie_villager": null,
   "progressivequests:barrier": null,
+  "progressiveskills:jade_block_hint": null,
+  "progressiveskills:jade_entity_hint": null,
   "progressivestages:stage_lock": null,
   "progressivestages:stage_lock_entity": null,
   "supplementaries:hat_stand": null,

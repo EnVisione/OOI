@@ -12,10 +12,6 @@ layout-meta {
   [loading_requirement_container_meta:1a2b3c4d-0002-4000-8000-000000000001] = [groups:][instances:]
 }
 
-customization {
-  action = backgroundoptions
-  keepaspectratio = false
-}
 
 scroll_list_customization {
   preserve_scroll_list_header_footer_aspect_ratio = true

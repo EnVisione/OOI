@@ -5,3 +5,13 @@ description = "Access to Geburah's arena."
 icon = "over_stars_content:charged_eye"
 category = "Act III: Origins"
 hidden = true
+
+[[triggers]]
+type = "has_item"
+item = "over_stars_content:charged_eye"
+count = 1
+
+[[triggers]]
+type = "kill"
+entity = "minecraft:ender_dragon"
+count = 1

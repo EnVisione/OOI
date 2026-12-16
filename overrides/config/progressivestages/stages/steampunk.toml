@@ -45,3 +45,11 @@ drop_as = "minecraft:cobblestone"
 target = "create:deepslate_zinc_ore"
 display_as = "minecraft:deepslate"
 drop_as = "minecraft:cobbled_deepslate"
+
+[[triggers]]
+type = "kill"
+entity = "armageddon_mod:eldoraththe_ancient_builder"
+count = 1
+
+[rewards]
+commands = ["stage grant {player} progressivestages:steampunk1"]

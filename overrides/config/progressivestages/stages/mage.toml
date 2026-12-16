@@ -6,3 +6,16 @@ icon = "irons_spellbooks:iron_spell_book"
 category = "Identity"
 hidden = false
 dependencies = ["progressivestages:villageaccept"]
+
+[[triggers]]
+type = "has_item"
+item = "irons_spellbooks:iron_spell_book"
+count = 1
+
+[[triggers]]
+type = "has_item"
+item = "irons_spellbooks:copper_spell_book"
+count = 1
+
+[rewards]
+commands = ["stage grant {player} progressivestages:identity_chosen"]

@@ -7,12 +7,12 @@
 
 ## 2. Client-Only Mod Filtering
 When assembling a dedicated server `mods/` directory from `overrides/mods/` + CurseForge `manifest.json`:
-- Exclude every mod marked `side = 'client'` in `pack-meta/mods-index/*.pw.toml` (48 mods, including `sodium`, `iris`, `iris-flywheel-compat`, `polytone`, `watermedia`, `drippyloadingscreen`, `immediatelyfast`, `entity_model_features`, `entity_texture_features`, `xaero`/client overlays where marked).
+- Exclude every mod marked `side = 'client'` in `pack-meta/mods-index/*.pw.toml` (47 mods, including `sodium`, `iris`, `iris-flywheel-compat`, `polytone`, `watermedia`, `drippyloadingscreen`, `immediatelyfast`, `entity_model_features`, `entity_texture_features`, `xaero`/client overlays where marked).
 - Verify `overrides/config/`, `overrides/kubejs/`, and `overrides/config/progressivequests/packs/` (`active.pqa` + `manifest.pqm`) are synced verbatim from the pack release.
 
 ## 3. Configuration & Save Hygiene
 - `overrides/config/progressiveskills-common.toml`: keeps `install_starter_pack = false` and `boss_assist_share_rules = true` (`boss_assist_radius_blocks = 96.0`).
-- `overrides/config/progressivequests-server.toml`: enables native adapters (`emi = true`, `progressiveskills = true`, `quest_token_api = true`, `ftb_teams = true`, etc.).
+- `overrides/config/progressivequests-server.toml`: enables native adapters (`emi = true`, `progressiveskills = true`, `quest_token_api = true`, `ftbteams = true`, etc.).
 - Never overwrite JARs in a live running server `mods/` folder with bare `cp`; always stop the server first or replace atomically (`sync_mod_jar.py` / `mv -f`).
 
 ## 4. Verification & Rollback

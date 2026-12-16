@@ -1047,5 +1047,7 @@
         }
       }
     }
-  ]
+  ],
+  "packId": "progressivequests:default",
+  "schemaVersion": 1
 }

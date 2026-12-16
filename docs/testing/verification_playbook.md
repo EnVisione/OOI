@@ -7,7 +7,7 @@ python3 tools/audit_pack.py
 Verifies:
 - `237` active mod JARs (`0` disabled), `232` `.pw.toml` indices + `5` local override JARs (`over_stars_content-1.0.jar`, `progressivequests-1.0.0.jar`, `progressiveskills-1.0.0.jar`, `progressivestages-3.2.1.jar`, `quest_token_api-1.0.0.jar`).
 - `manifest.json` `"javaVersion": 21` and loader `neoforge-21.1.264`.
-- `0` invalid JSON configs and `0` missing-item references.
+- `0` invalid JSON/TOML configs, `0` stray config artifacts, `0` `theme.json` PNG dimension mismatches, `0` missing/duplicate ProgressiveQuests Codex locale keys, `0` empty `task/structure` tasks, and `1..9` Nitro's Journal unlocks wired cleanly.
 
 ## 2. Dedicated Server Smoke Verification
 - Stage a server directory with `side = 'client'` mods omitted per `pack-meta/mods-index/*.pw.toml`.

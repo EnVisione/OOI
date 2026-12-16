@@ -6,3 +6,18 @@ icon = "minecraft:iron_sword"
 category = "Act I: Village"
 hidden = false
 dependencies = ["progressivestages:villageaccept"]
+
+[[triggers]]
+type = "kill"
+entity = "armageddon_mod:the_gobelin_lord"
+count = 1
+
+[[triggers]]
+type = "has_item"
+item = "armageddon_mod:colossal_shield"
+count = 1
+
+[[triggers]]
+type = "has_item"
+item = "irons_spellbooks:iron_spell_book"
+count = 1

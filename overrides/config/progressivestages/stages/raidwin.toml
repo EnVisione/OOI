@@ -6,3 +6,13 @@ icon = "minecraft:shield"
 category = "Act I: Village"
 hidden = false
 dependencies = ["progressivestages:villageaccept"]
+
+[[triggers]]
+type = "advancement"
+advancement = "minecraft:adventure/hero_of_the_village"
+count = 1
+
+[[triggers]]
+type = "kill"
+entity = "armageddon_mod:the_gobelin_lord"
+count = 1

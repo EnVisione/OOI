@@ -367,6 +367,9 @@ def check_repo_integrity(repo_dir: pathlib.Path, prism_index_dir: pathlib.Path, 
         errors.append(f"pack-meta/mods-index has extra .pw.toml absent from Prism .index: {extra}")
     for missing in sorted(set(prism_pws) - set(repo_pws)):
         errors.append(f"Prism .index has .pw.toml missing from pack-meta/mods-index: {missing}")
+    for shared in sorted(set(repo_pws) & set(prism_pws)):
+        if repo_pws[shared].read_bytes() != prism_pws[shared].read_bytes():
+            errors.append(f".pw.toml content drift between pack-meta/mods-index and Prism .index: {shared}")
 
     repo_manifest_path = repo_dir / "manifest.json"
     if repo_manifest_path.exists():

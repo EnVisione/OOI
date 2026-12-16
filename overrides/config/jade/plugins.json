@@ -1,4 +1,41 @@
 {
+  "balm": {
+    "jade": true
+  },
+  "dynamictrees": {
+    "rooty_water": true,
+    "pod": true,
+    "fruit": true,
+    "rooty": true,
+    "branch": true
+  },
+  "ftbquests": {
+    "barrier": true
+  },
+  "gravestone": {
+    "grave": true
+  },
+  "immersiveengineering": {
+    "multiblock_icon": true
+  },
+  "jade": {
+    "coordinates.rel": false,
+    "registry_name.special": false,
+    "block_states": false,
+    "distance": false,
+    "block_face": false,
+    "coordinates": false,
+    "registry_name": "OFF",
+    "block_properties": false,
+    "mod_name": true
+  },
+  "jade_access": {
+    "held_item": true,
+    "sign": true,
+    "block": true,
+    "entity": true,
+    "entity_variant": true
+  },
   "minecraft": {
     "item_storage.show_name_amount": 5,
     "furnace": true,
@@ -52,51 +89,18 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
-  "jade_access": {
-    "held_item": true,
-    "sign": true,
-    "block": true,
-    "entity": true,
-    "entity_variant": true
-  },
-  "ftbquests": {
+  "progressivequests": {
     "barrier": true
   },
-  "immersiveengineering": {
-    "multiblock_icon": true
-  },
-  "dynamictrees": {
-    "rooty_water": true,
-    "pod": true,
-    "fruit": true,
-    "rooty": true,
-    "branch": true
-  },
-  "jade": {
-    "coordinates.rel": false,
-    "registry_name.special": false,
-    "block_states": false,
-    "distance": false,
-    "block_face": false,
-    "coordinates": false,
-    "registry_name": "OFF",
-    "block_properties": false,
-    "mod_name": true
-  },
-  "waystones": {
-    "waystone": true
-  },
-  "gravestone": {
-    "grave": true
+  "progressiveskills": {
+    "jade_block_hint": true,
+    "jade_entity_hint": true
   },
   "progressivestages": {
     "stage_lock": true,
     "stage_lock_entity": true
   },
-  "balm": {
-    "jade": true
-  },
-  "progressivequests": {
-    "barrier": true
+  "waystones": {
+    "waystone": true
   }
 }
