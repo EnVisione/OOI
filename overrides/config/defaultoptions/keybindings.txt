@@ -1,0 +1,7 @@
+key_key.progressivequests.open_quests:key.keyboard.k
+key_key.progressivestages.open_tree:key.keyboard.o
+key_key.epicfight.skill_gui:key.keyboard.b
+key_key.puffish_skills.open:key.keyboard.unknown
+key_key.dungeonconfig.open:key.keyboard.unknown
+key_key.kubejs.kubedex:key.keyboard.unknown
+key_key.socialInteractions:key.keyboard.unknown
