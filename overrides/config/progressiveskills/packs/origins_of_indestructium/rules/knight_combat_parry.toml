@@ -8,7 +8,7 @@ priority = 100
 stack_group = "ooi:knight_combat_parry"
 stack_rule = "sum"
 credit = "actor"
-match = ["mod:minecraft", "mod:cataclysm", "mod:armageddon_mod", "mod:knightquest", "mod:legendary_monsters", "mod:voidscape", "mod:fdbosses"]
+match = ["mod:epicfight", "mod:minecraft", "mod:cataclysm", "mod:armageddon_mod", "mod:knightquest", "mod:legendary_monsters", "mod:voidscape", "mod:fdbosses"]
 base = 22
 rounding = "floor"
 
