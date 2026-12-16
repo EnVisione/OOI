@@ -37,4 +37,4 @@ Configured in `overrides/config/defaultoptions/keybindings.txt` (with the legacy
 - **`O`:** Open **ProgressiveStages** Progression Tree (`key.progressivestages.open_tree`).
 - **`P`:** Open **ProgressiveSkills** Menu (`key.progressiveskills.open_progress`).
 - **`B`:** Open **Epic Fight** Skill GUI (`key.epicfight.skill_gui`).
-- Legacy conflicting bindings (`puffish_skills.open`, `dungeonconfig.open`, `kubejs.kubedex`, `socialInteractions`) are unbound by default to prevent keybind collisions.
+- Legacy or colliding bindings (`puffish_skills.open`, `dungeonconfig.open`, `kubejs.kubedex`, `socialInteractions`, `iris.keybind.reload`, `iris.keybind.toggleShaders`, `iris.keybind.shaderPackSelection`, `justzoom.keybinds.keybind.open_options`) are unbound by default to prevent keybind collisions with `K`, `O`, `R`, and `B`.
