@@ -28,3 +28,13 @@ Five mods remain pinned in [`tools/update_mods.py`](../../tools/update_mods.py) 
 - **Unified Resource-Pack Skin (`overrides/kubejs/assets/`):** Skins `ProgressiveQuests` (`theme.json`), `ProgressiveSkills` (`progression.json`), and `ProgressiveStages` (`theme.json`) under the shared OOI weathered-iron, brass, parchment, and Indestructium palette (documented in `docs/dev/ui_style_guide.md`).
 - **Over Stars Content UIs:** Upgraded `NitroJournalScreen`, `LoreScrollScreen`, `VillageContractBoardScreen` (`over_stars_content:village_contract_board`), and `BossArenaHudOverlay` with Crusenho pixel-art sprites and `Anxel.ttf`.
 - **Menus & Splash (`OOI-206`, `OOI-207`, `OOI-227`):** FancyMenu `3.11.2` `ooi_indestructium` theme with global 9-slice iron/brass widgets and Drippy Loading Screen `3.2.1` OOI splash & progress bar.
+
+## Default Keybindings & Controls
+
+Configured in `overrides/config/defaultoptions/keybindings.txt` (with the legacy `ftbquests:quests` top-left sidebar icon disabled in `overrides/config/ftblibrary-client.snbt`):
+
+- **`K`:** Open **ProgressiveQuests** Quest Book & Investigation Codex (`key.progressivequests.open_quests`).
+- **`O`:** Open **ProgressiveStages** Progression Tree (`key.progressivestages.open_tree`).
+- **`P`:** Open **ProgressiveSkills** Menu (`key.progressiveskills.open_progress`).
+- **`B`:** Open **Epic Fight** Skill GUI (`key.epicfight.skill_gui`).
+- Legacy conflicting bindings (`puffish_skills.open`, `dungeonconfig.open`, `kubejs.kubedex`, `socialInteractions`) are unbound by default to prevent keybind collisions.
