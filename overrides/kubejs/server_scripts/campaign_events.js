@@ -55,6 +55,68 @@ EntityEvents.beforeHurt('cataclysm:the_leviathan', event => {
     }
 });
 
+function unlockJournalChapters(server, player, flagName, chapters) {
+    if (!player || player.persistentData.getBoolean(flagName)) return;
+    player.persistentData.putBoolean(flagName, true);
+    for (const ch of chapters) {
+        server.runCommandSilent(`execute as ${player.username} run ooi journal unlock ${ch}`);
+    }
+}
+
+PlayerEvents.inventoryChanged('over_stars_content:nitros_journal', event => {
+    const { player, server } = event;
+    if (player.level.isClientSide()) return;
+    unlockJournalChapters(server, player, 'ooiJournalCh12', [1, 2]);
+});
+
+ItemEvents.rightClicked('over_stars_content:nitros_journal', event => {
+    const { player, level, server } = event;
+    if (level.isClientSide()) return;
+    unlockJournalChapters(server, player, 'ooiJournalCh12', [1, 2]);
+});
+
+EntityEvents.death('armageddon_mod:zoranththe_forgotten_one', event => {
+    const killer = event.source.actual;
+    if (!killer || !killer.isPlayer()) return;
+    unlockJournalChapters(killer.server, killer, 'ooiJournalCh12', [1, 2]);
+});
+
+PlayerEvents.inventoryChanged('over_stars_content:the_ring_of_control', event => {
+    const { player, server } = event;
+    if (player.level.isClientSide()) return;
+    unlockJournalChapters(server, player, 'ooiJournalCh4', [4]);
+});
+
+ItemEvents.rightClicked('over_stars_content:the_ring_of_control', event => {
+    const { player, level, server } = event;
+    if (level.isClientSide()) return;
+    unlockJournalChapters(server, player, 'ooiJournalCh4', [4]);
+});
+
+PlayerEvents.inventoryChanged('over_stars_content:decimation', event => {
+    const { player, server } = event;
+    if (player.level.isClientSide()) return;
+    unlockJournalChapters(server, player, 'ooiJournalCh5', [5]);
+});
+
+ItemEvents.rightClicked('over_stars_content:decimation', event => {
+    const { player, level, server } = event;
+    if (level.isClientSide()) return;
+    unlockJournalChapters(server, player, 'ooiJournalCh5', [5]);
+});
+
+EntityEvents.beforeHurt('fdbosses:malkuth', event => {
+    const attacker = event.source.actual;
+    if (!attacker || !attacker.isPlayer()) return;
+    unlockJournalChapters(attacker.server, attacker, 'ooiJournalCh6', [6]);
+});
+
+EntityEvents.death('fdbosses:malkuth', event => {
+    const killer = event.source.actual;
+    if (!killer || !killer.isPlayer()) return;
+    unlockJournalChapters(killer.server, killer, 'ooiJournalCh7', [7]);
+});
+
 EntityEvents.death('cataclysm:the_leviathan', event => {
     const killer = event.source.actual;
     if (!killer || !killer.isPlayer()) return;
@@ -62,7 +124,7 @@ EntityEvents.death('cataclysm:the_leviathan', event => {
     const server = killer.server;
     server.runCommandSilent(`stage grant ${killer.username} progressivestages:leviathan_defeated`);
     server.runCommandSilent(`execute as ${killer.username} run ooi ring tier 3`);
-    server.runCommandSilent(`execute as ${killer.username} run ooi journal unlock 8`);
+    unlockJournalChapters(server, killer, 'ooiJournalCh9', [9]);
     server.runCommandSilent('weather clear');
     killer.tell(Text.of('The storm breaks across the world. Return to the snow village — your journey ends where it began, yet another horizon waits.').color('gold'));
 });

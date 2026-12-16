@@ -299,8 +299,8 @@
       },
       "slot_selected": {
         "texture": "progressivequests:textures/gui/themes/wizard/slot_select.png",
-        "width": 24,
-        "height": 24,
+        "width": 26,
+        "height": 26,
         "slice": [
           4,
           4,
@@ -311,7 +311,7 @@
       "bar_bg": {
         "texture": "progressivequests:textures/gui/themes/wizard/bar_bg.png",
         "width": 46,
-        "height": 8,
+        "height": 7,
         "slice": [
           5,
           2,
@@ -321,8 +321,8 @@
       },
       "bar_fill": {
         "texture": "progressivequests:textures/gui/themes/wizard/bar_fill.png",
-        "width": 9,
-        "height": 4,
+        "width": 30,
+        "height": 3,
         "slice": [
           2,
           1,
@@ -365,7 +365,7 @@
       },
       "textfield": {
         "texture": "progressivequests:textures/gui/themes/wood/textfield.png",
-        "width": 64,
+        "width": 32,
         "height": 32,
         "slice": [
           6,
@@ -517,7 +517,7 @@
       "bar_bg": {
         "texture": "progressivequests:textures/gui/themes/notebook/bar_bg.png",
         "width": 46,
-        "height": 7,
+        "height": 8,
         "slice": [
           4,
           2,
@@ -527,7 +527,7 @@
       },
       "bar_fill": {
         "texture": "progressivequests:textures/gui/themes/notebook/bar_fill.png",
-        "width": 14,
+        "width": 12,
         "height": 2,
         "slice": [
           2,
@@ -711,8 +711,8 @@
       },
       "slot_selected": {
         "texture": "progressivequests:textures/gui/themes/tablet/slot_select.png",
-        "width": 26,
-        "height": 26,
+        "width": 30,
+        "height": 30,
         "slice": [
           4,
           4,
@@ -777,7 +777,7 @@
       },
       "textfield": {
         "texture": "progressivequests:textures/gui/themes/wood/textfield.png",
-        "width": 64,
+        "width": 32,
         "height": 32,
         "slice": [
           6,
@@ -873,8 +873,8 @@
       },
       "frame": {
         "texture": "progressivequests:textures/gui/themes/holo/frame.png",
-        "width": 92,
-        "height": 18,
+        "width": 19,
+        "height": 15,
         "slice": [
           6,
           4,
@@ -940,7 +940,7 @@
       "bar_fill": {
         "texture": "progressivequests:textures/gui/themes/holo/bar_fill.png",
         "width": 14,
-        "height": 2,
+        "height": 5,
         "slice": [
           2,
           0,
@@ -983,8 +983,8 @@
       },
       "textfield": {
         "texture": "progressivequests:textures/gui/themes/holo/frame.png",
-        "width": 92,
-        "height": 18,
+        "width": 19,
+        "height": 15,
         "slice": [
           6,
           4,
@@ -1395,7 +1395,7 @@
       },
       "textfield": {
         "texture": "progressivequests:textures/gui/themes/wood/textfield.png",
-        "width": 64,
+        "width": 32,
         "height": 32,
         "slice": [
           6,

@@ -5,7 +5,7 @@
 python3 tools/audit_pack.py
 ```
 Verifies:
-- `244` active mod JARs (`0` disabled), `239` `.pw.toml` indices + `5` local override JARs (`over_stars_content-1.0.jar`, `progressivequests-1.0.0.jar`, `progressiveskills-1.0.0.jar`, `progressivestages-3.2.1.jar`, `quest_token_api-1.0.0.jar`).
+- `237` active mod JARs (`0` disabled), `232` `.pw.toml` indices + `5` local override JARs (`over_stars_content-1.0.jar`, `progressivequests-1.0.0.jar`, `progressiveskills-1.0.0.jar`, `progressivestages-3.2.1.jar`, `quest_token_api-1.0.0.jar`).
 - `manifest.json` `"javaVersion": 21` and loader `neoforge-21.1.264`.
 - `0` invalid JSON configs and `0` missing-item references.
 

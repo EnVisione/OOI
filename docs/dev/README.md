@@ -2,15 +2,15 @@
 
 ## Repository Layout
 
-- `manifest.json`: CurseForge modpack manifest (`projectID`, `fileID`, loader `neoforge-21.1.264`, `javaVersion: 21`, `recommendedRam: 7136`, `253` entries covering `239` indexed mods + resourcepacks/shaders).
+- `manifest.json`: CurseForge modpack manifest (`projectID`, `fileID`, loader `neoforge-21.1.264`, `javaVersion: 21`, `recommendedRam: 7136`, `230` CurseForge entries synced 1:1 with `pack-meta/mods-index/`).
 - `pack-meta/`:
   - `mmc-pack.json`: Prism Launcher component lock (`net.minecraft` `1.21.1`, `net.neoforged` `21.1.264`, `org.lwjgl3` `3.3.3`).
   - `instance.cfg`: Prism Launcher instance settings (`Java 21.0.7`, `MaxMemAlloc=7136`).
-  - `mods-index/*.pw.toml`: Packwiz/Prism mod index metadata (`239` indexed entries with filenames, SHA-1 digests, and CurseForge/Modrinth coordinates).
-  - `modlist.md`: Generated table of all `244` managed JARs (`239` indexed + `5` custom pack overrides: `over_stars_content-1.0.jar`, `progressivequests-1.0.0.jar`, `progressiveskills-1.0.0.jar`, `quest_token_api-1.0.0.jar`, `progressivestages-3.2.1.jar`).
+  - `mods-index/*.pw.toml`: Packwiz/Prism mod index metadata (`232` indexed entries with filenames, SHA-1 digests, and CurseForge/Modrinth coordinates).
+  - `modlist.md`: Generated table of all `237` managed JARs (`232` indexed + `5` custom pack overrides: `over_stars_content-1.0.jar`, `progressivequests-1.0.0.jar`, `progressiveskills-1.0.0.jar`, `quest_token_api-1.0.0.jar`, `progressivestages-3.2.1.jar`).
 - `overrides/`:
-  - `config/`: Mod configurations, lowercase `progressivestages/stages/` TOML definitions (`51` OOI campaign/tech/contract stages including `challenge1..6` anti-cheese `[[temporary_locks]]` & `[[triggers]]`), `quest_token_api/quests/` (`malkuth.json` + boss token profiles), `ftbquests/` (`4` chapter groups, `39` chapters, `758` quests, `4` reward tables), `fancymenu/` (incl. `assets/crabby_beach/`), `jei/client/` (migrated by `MezzConfig 0.7.4`), `almostunified/`, and `item_obliterator.json5`.
-  - `kubejs/`: Startup (`1`), server (`11`, incl. `firstjoinconditions.js`, `campaign_events.js`, `ooibalance.js`, `ierecipes.js`, `createrecipes.js`, `knightrecipes.js`, `magerecipes.js`), custom assets (incl. `crabby_beach/`), and datapack overrides (`cataclysm_spellbooks:technomancy_power`, `armageddon_mod:grant_book_on_first_join`, `curios`).
+  - `config/`: Mod configurations, lowercase `progressivestages/stages/` TOML definitions (`51` OOI campaign/tech/contract stages including `challenge1..6` anti-cheese `[[temporary_locks]]` & `[[triggers]]`), `quest_token_api/quests/` (`malkuth.json` + boss token profiles), `progressivequests/` (verified generation store with `39` campaign chapters, `758` quests, and `Investigation Codex`), `progressiveskills/` (`ooi:progression` trees), `fancymenu/` (`title_screen.txt`, `pause_screen.txt`, `ooi_indestructium.json`, `assets/{ooi,crabby_beach}/`), `defaultoptions/keybindings.txt`, `jei/client/`, `almostunified/`, and `item_obliterator.json5`.
+  - `kubejs/`: Startup (`1`), server (`11`, incl. `firstjoinconditions.js`, `campaign_events.js` wiring Nitro's Journal `1..9`, `ooibalance.js`, `ierecipes.js`, `createrecipes.js`, `knightrecipes.js`, `magerecipes.js`), custom assets (incl. `crabby_beach/` and PQ/PSK/PS theme overrides), and datapack overrides (`cataclysm_spellbooks:technomancy_power`, `armageddon_mod:grant_book_on_first_join`).
 - `tools/`:
   - `audit_pack.py`: Static verification engine (Zip integrity, `neoforge.mods.toml`/`mods.toml` + recursive Jar-in-Jar dependency resolution matching NeoForge `VersionSupportMatrix`, duplicate `modId` check, `.pw.toml` SHA-1 parity, `manifest.json` parity, config JSON/TOML syntax).
   - `update_mods.py`: Safe CurseForge/Modrinth updater with `PINNED_CF_PROJECTS`, `modId`-drift rejection, MC `1.21.1` range validation, and atomic JAR deployment.

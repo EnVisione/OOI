@@ -336,6 +336,147 @@ def check_configs(config_dir: pathlib.Path) -> list[str]:
     return errors
 
 
+def check_repo_integrity(repo_dir: pathlib.Path, prism_index_dir: pathlib.Path, mods_dir: pathlib.Path) -> list[str]:
+    import struct
+    from collections import Counter
+
+    errors: list[str] = []
+    overrides = repo_dir / "overrides"
+    uuid_re = re.compile(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}", re.I)
+
+    # 1. Stray backup / migrated / owner / UUID files in overrides/config and .js in kubejs/data
+    cfg_dir = overrides / "config"
+    if cfg_dir.exists():
+        for path in sorted(cfg_dir.rglob("*")):
+            if not path.is_file():
+                continue
+            name = path.name
+            if name.endswith((".bak", ".migrated", ".owner")) or ".bak." in name or uuid_re.search(name):
+                errors.append(f"stray config artifact in repo overrides: {path.relative_to(repo_dir)}")
+
+    kube_data = overrides / "kubejs/data"
+    if kube_data.exists():
+        for js_file in sorted(kube_data.rglob("*.js")):
+            errors.append(f"invalid .js script inside kubejs/data: {js_file.relative_to(repo_dir)}")
+
+    # 2. pack-meta/mods-index <-> Prism .index <-> repo manifest.json parity
+    repo_index_dir = repo_dir / "pack-meta/mods-index"
+    repo_pws = {p.name: p for p in sorted(repo_index_dir.glob("*.pw.toml"))} if repo_index_dir.exists() else {}
+    prism_pws = {p.name: p for p in sorted(prism_index_dir.glob("*.pw.toml"))} if prism_index_dir.exists() else {}
+    for extra in sorted(set(repo_pws) - set(prism_pws)):
+        errors.append(f"pack-meta/mods-index has extra .pw.toml absent from Prism .index: {extra}")
+    for missing in sorted(set(prism_pws) - set(repo_pws)):
+        errors.append(f"Prism .index has .pw.toml missing from pack-meta/mods-index: {missing}")
+
+    repo_manifest_path = repo_dir / "manifest.json"
+    if repo_manifest_path.exists():
+        rm = json.loads(repo_manifest_path.read_text(encoding="utf-8"))
+        if rm.get("minecraft", {}).get("javaVersion") != 21:
+            errors.append(f"repo manifest.json javaVersion != 21 ({rm.get('minecraft', {}).get('javaVersion')})")
+        rm_files = {int(f["projectID"]): int(f["fileID"]) for f in rm.get("files", [])}
+        pw_cf: dict[int, tuple[str, int]] = {}
+        for name, p in repo_pws.items():
+            d = tomllib.loads(p.read_text(encoding="utf-8"))
+            cf = d.get("update", {}).get("curseforge", {})
+            if "project-id" in cf and "file-id" in cf:
+                pw_cf[int(cf["project-id"])] = (name, int(cf["file-id"]))
+        for pid in sorted(set(rm_files) - set(pw_cf)):
+            errors.append(f"repo manifest.json has stale projectID {pid} absent from pack-meta/mods-index")
+        for pid in sorted(set(pw_cf) - set(rm_files)):
+            errors.append(f"pack-meta/mods-index {pw_cf[pid][0]} ({pid}) missing from repo manifest.json")
+        for pid in sorted(set(rm_files) & set(pw_cf)):
+            if rm_files[pid] != pw_cf[pid][1]:
+                errors.append(f"repo manifest.json fileID mismatch for {pw_cf[pid][0]} ({pid}): {rm_files[pid]} vs {pw_cf[pid][1]}")
+
+    # 3. PQ theme.json PNG dimension verification against PQ JAR + overrides
+    theme_path = overrides / "kubejs/assets/progressivequests/ui/theme.json"
+    pq_jar = overrides / "mods/progressivequests-1.0.0.jar"
+    if not pq_jar.exists():
+        pq_jar = mods_dir / "progressivequests-1.0.0.jar"
+    if theme_path.exists() and pq_jar.exists():
+        png_dims: dict[str, tuple[int, int]] = {}
+        with zipfile.ZipFile(pq_jar) as z:
+            for n in z.namelist():
+                if n.endswith(".png") and n.startswith("assets/progressivequests/"):
+                    data = z.read(n)
+                    if data[:8] == b"\x89PNG\r\n\x1a\n":
+                        png_dims[n] = struct.unpack(">II", data[16:24])
+        ov_pq = overrides / "kubejs/assets/progressivequests"
+        for p in ov_pq.rglob("*.png"):
+            data = p.read_bytes()
+            if data[:8] == b"\x89PNG\r\n\x1a\n":
+                png_dims["assets/progressivequests/" + str(p.relative_to(ov_pq))] = struct.unpack(">II", data[16:24])
+
+        def check_theme_node(obj: object, ctx: str) -> None:
+            if isinstance(obj, dict):
+                tex = obj.get("texture")
+                if isinstance(tex, str) and tex.startswith("progressivequests:"):
+                    rel = "assets/progressivequests/" + tex.split(":", 1)[1]
+                    actual = png_dims.get(rel)
+                    tw, th = obj.get("width"), obj.get("height")
+                    if actual and tw is not None and th is not None and (tw != actual[0] or th != actual[1]):
+                        errors.append(f"theme.json PNG size mismatch at {ctx} ({tex}): theme=({tw},{th}) actual={actual}")
+                for k, v in obj.items():
+                    check_theme_node(v, f"{ctx}.{k}" if ctx else k)
+            elif isinstance(obj, list):
+                for idx, v in enumerate(obj):
+                    check_theme_node(v, f"{ctx}[{idx}]")
+
+        check_theme_node(json.loads(theme_path.read_text(encoding="utf-8")), "")
+
+    # 4. Active PQ generation locale & codex/structure integrity
+    active_pqa = overrides / "config/progressivequests/packs/active.pqa"
+    if active_pqa.exists():
+        pqa = json.loads(active_pqa.read_text(encoding="utf-8"))
+        digest = pqa.get("payload", {}).get("contentDigest", "")
+        gen_dirs = list((overrides / "config/progressivequests/packs").glob(f"*/generations/{digest}"))
+        if not gen_dirs:
+            errors.append(f"active.pqa generation directory missing: {digest}")
+        else:
+            gd = gen_dirs[0]
+            en_path = gd / "locales/en_us.json"
+            en_us = json.loads(en_path.read_text(encoding="utf-8")) if en_path.exists() else {}
+            codex_keys: list[str] = []
+            for jf in sorted((gd / "definitions").glob("*.json")):
+                obj = json.loads(jf.read_text(encoding="utf-8"))
+                for item in obj.get("objects", []):
+                    if item.get("type") == "progressivequests:task/structure":
+                        if not item.get("properties", {}).get("structure"):
+                            errors.append(f"empty task/structure in {jf.name}: {item.get('id')}")
+                def walk_keys(x: object) -> None:
+                    if isinstance(x, dict):
+                        if "key" in x and isinstance(x["key"], str) and x["key"].startswith("progressivequests:"):
+                            k = x["key"]
+                            if k not in en_us:
+                                errors.append(f"missing PQ locale key in {jf.name}: {k}")
+                            if jf.name == "00012_investigation_codex.json":
+                                codex_keys.append(k)
+                        for v in x.values():
+                            walk_keys(v)
+                    elif isinstance(x, list):
+                        for v in x:
+                            walk_keys(v)
+                walk_keys(obj)
+            dups = [k for k, cnt in Counter(codex_keys).items() if cnt > 1]
+            for dk in sorted(dups):
+                errors.append(f"duplicate locale key in 00012_investigation_codex.json: {dk}")
+
+    # 5. Nitro's Journal unlock 1..9 coverage across KubeJS server_scripts
+    srv_dir = overrides / "kubejs/server_scripts"
+    if srv_dir.exists():
+        all_js = "\n".join(p.read_text(encoding="utf-8", errors="replace") for p in sorted(srv_dir.glob("*.js")))
+        # Support either literal `ooi journal unlock N` or helper array `[1, 2]` + unlock call
+        found_chapters = set(int(m) for m in re.findall(r"ooi journal unlock (\d+)", all_js))
+        for m in re.finditer(r"unlockJournalChapters\([^)]*\[([0-9,\s]+)\]", all_js):
+            for num in re.findall(r"\d+", m.group(1)):
+                found_chapters.add(int(num))
+        missing_ch = [ch for ch in range(1, 10) if ch not in found_chapters]
+        if missing_ch:
+            errors.append(f"missing Nitro's Journal chapter unlocks in KubeJS server_scripts: {missing_ch}")
+
+    return errors
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Static audit for Origins of Indestructium.")
     parser.add_argument("--instance", type=pathlib.Path, default=DEFAULT_INSTANCE)
@@ -459,12 +600,17 @@ def main() -> int:
                         f"manifest fileID mismatch for {fn} (CF {pid}): manifest={m_files[pid]}, index={fid}"
                     )
 
-    # 5. Config syntax
+    # 5. Config syntax & repo integrity
     if not args.skip_configs:
         cfg_errs = check_configs(config_dir)
         # Treat config TOML/JSON issues as warnings unless severe, or print all
         for ce in cfg_errs:
             warnings.append(ce)
+        repo_cfg_errs = check_configs(args.repo / "overrides/config")
+        for rce in repo_cfg_errs:
+            hard_errors.append(f"repo overrides/config {rce}")
+
+    hard_errors.extend(check_repo_integrity(args.repo, index_dir, mods_dir))
 
     print(f"Scanned {len(jars)} JARs ({len(disabled)} disabled), {len(top_by_id)} top-level modIds, {len(all_providers)} total providers (incl. JiJ)")
     print(f"Indexed .pw.toml files: {len(indexed_by_filename)} | Override JARs: {len(OVERRIDE_JARS)}")

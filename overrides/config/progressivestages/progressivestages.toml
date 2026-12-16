@@ -471,6 +471,10 @@
 	# Default: 14
 	# Range: 4 ~ 256
 	inventory_button_icon_size = 14
+	#Use the 9-slice pixel-art UI theme for the stage map, inspector, HUD, and unlock banners.
+	use_pixel_theme = true
+	#Disable pulsing outlines and slide animations in the stage UI for accessibility.
+	reduced_motion = false
 
 [jei]
 	#Enable JEI integration

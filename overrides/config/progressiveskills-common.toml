@@ -6,4 +6,6 @@
 	#When true, party teammates within radius and players who dealt damage in the assist window receive entity_kill rule evaluation on boss kills.
 	boss_assist_share_rules = true
 	#Maximum block distance from a killed boss within the same dimension for online party assist rule credit.
+	# Default: 96.0
+	# Range: 8.0 ~ 512.0
 	boss_assist_radius_blocks = 96.0

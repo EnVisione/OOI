@@ -6,7 +6,7 @@ Welcome to **Origins of Indestructium** (Minecraft `1.21.1`, NeoForge `21.1.264`
 
 1. Open **Prism Launcher**.
 2. Click **Add Instance** -> **Import** and select the exported modpack archive (or check out `beta/neoforge-1.21.1/1.0.0` and sync `manifest.json` + `overrides/`).
-3. Wait for Prism Launcher to finish downloading all `239` indexed mods (`253` `manifest.json` entries incl. resource packs/shaders), `6` resource packs, and shaders, and ensure the `5` custom pack JARs (`over_stars_content-1.0.jar`, `progressivequests-1.0.0.jar`, `progressiveskills-1.0.0.jar`, `quest_token_api-1.0.0.jar`, `progressivestages-3.2.1.jar`) are present in `minecraft/mods/`.
+3. Wait for Prism Launcher to finish downloading all `232` indexed mods (`230` CurseForge `manifest.json` entries + `2` Modrinth indices), `6` resource packs, and shaders, and ensure the `5` custom pack JARs (`over_stars_content-1.0.jar`, `progressivequests-1.0.0.jar`, `progressiveskills-1.0.0.jar`, `quest_token_api-1.0.0.jar`, `progressivestages-3.2.1.jar`) are present in `minecraft/mods/`.
 
 ## 2. Setting Up Java & Memory (RAM)
 
@@ -24,5 +24,5 @@ Several mods in this pack are intentionally pinned to specific `1.21.1` NeoForge
 
 ## 4. Starting Progression
 
-- Open **FTB Quests** (`39` chapters, `758` quests across `4` chapter groups) or **Progressive Quests** to begin.
-- Tech, magic, and combat progression are gated by **ProgressiveStages** (`config/progressivestages/stages/`) and **ProgressiveSkills** alongside **KubeJS** recipes (`kubejs/server_scripts/`).
+- Press `K` to open **ProgressiveQuests** (`39` campaign chapters + Investigation Codex), `O` for **ProgressiveStages**, `P` for **ProgressiveSkills**, `Left Alt` for the ability wheel, `R` to cast the selected ability, `[` / `]` to cycle abilities, and `B` for Epic Fight skills.
+- Tech, magic, and combat progression are gated by **ProgressiveStages** (`config/progressivestages/stages/`), **ProgressiveSkills** (`config/progressiveskills/`), **Quest Token API** (`config/quest_token_api/`), and **KubeJS** scripts (`kubejs/server_scripts/`).

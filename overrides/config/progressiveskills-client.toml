@@ -1,3 +1,4 @@
 [ui]
 	#Selects the visual frame/sprite theme preset used by the ProgressiveSkills workbench, radial wheel, and HUD.
+	#Allowed Values: RESOURCE_PACK_AUTO, FORGED_SLATE, MEDIEVAL_OAK, MYSTIC_GRIMOIRE, INDESTRUCTIUM_CRYSTAL
 	ui_theme_preset = "FORGED_SLATE"

@@ -4,9 +4,18 @@ searchRadiusChunks = 512
 # Default: 64
 # Range: 8 ~ 512
 searchProbeStepChunks = 64
-# Default: 96
+# Default: 24
 # Range: 1 ~ 1024
-searchMaxProbes = 96
+searchMaxProbes = 24
+# Default: 20
+# Range: 0 ~ 1200
+searchCooldownTicks = 20
+# Default: 25
+# Range: 5 ~ 250
+searchTimeBudgetMs = 25
+# Default: 8
+# Range: 1 ~ 64
+maxActiveAssignmentsPerPlayer = 8
 # Default: 2400
 # Range: 20 ~ 72000
 resetClearDelayTicks = 2400
@@ -20,3 +29,9 @@ resetBlockBudgetPerTick = 4096
 # Range: 1 ~ 16
 maxConcurrentResetJobs = 2
 hudShowDistance = true
+# Default: 0.68
+# Range: 0.3 ~ 0.95
+hudWidthPercent = 0.68
+# Default: 720
+# Range: 320 ~ 1568
+hudMaxWidth = 720

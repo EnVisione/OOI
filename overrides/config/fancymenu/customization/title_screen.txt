@@ -1,0 +1,187 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1765843200000
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  custom_menu_title = Origins of Indestructium
+  [loading_requirement_container_meta:1a2b3c4d-0001-4000-8000-000000000001] = [groups:][instances:]
+}
+
+menu_background {
+  image_path = [source:local]/config/fancymenu/assets/ooi/ooi_backdrop.png
+  slide = false
+  repeat_texture = false
+  parallax = true
+  parallax_intensity_x = 0.015
+  parallax_intensity_y = 0.015
+  invert_parallax = false
+  restart_animated_on_menu_load = false
+  instance_identifier = ooi_title_background
+  background_type = image
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = false
+}
+
+scroll_list_customization {
+  preserve_scroll_list_header_footer_aspect_ratio = true
+  render_scroll_list_header_shadow = true
+  render_scroll_list_footer_shadow = true
+  show_scroll_list_header_footer_preview_in_editor = false
+  repeat_scroll_list_header_texture = false
+  repeat_scroll_list_footer_texture = false
+  show_screen_background_overlay_on_custom_background = false
+  apply_vanilla_background_blur = false
+}
+
+element {
+  source = [source:local]/config/fancymenu/assets/ooi/banner.png
+  repeat_texture = false
+  nine_slice_texture = false
+  nine_slice_texture_border_x = 5
+  nine_slice_texture_border_y = 5
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+  element_type = image
+  instance_identifier = ooi_title_banner
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 0.92
+  auto_sizing = false
+  auto_sizing_base_screen_width = 0
+  auto_sizing_base_screen_height = 0
+  sticky_anchor = false
+  anchor_point = top-centered
+  x = -112
+  y = 10
+  width = 224
+  height = 24
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 1a2b3c4d-0001-4000-8000-000000000002
+  [loading_requirement_container_meta:1a2b3c4d-0001-4000-8000-000000000002] = [groups:][instances:]
+  enable_parallax = false
+  parallax_intensity_x = 0.5
+  parallax_intensity_y = 0.5
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 1a2b3c4d-0001-4000-8000-000000000010
+  [executable_block:1a2b3c4d-0001-4000-8000-000000000010][type:generic] = [executables:]
+  backgroundnormal = [source:local]/config/fancymenu/assets/ooi/btn_idle.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ooi/btn_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/ooi/btn_lock.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 8
+  nine_slice_border_y = 8
+  restartbackgroundanimations = false
+  is_hidden = false
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 1a2b3c4d-0001-4000-8000-000000000011
+  [executable_block:1a2b3c4d-0001-4000-8000-000000000011][type:generic] = [executables:]
+  backgroundnormal = [source:local]/config/fancymenu/assets/ooi/btn_idle.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ooi/btn_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/ooi/btn_lock.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 8
+  nine_slice_border_y = 8
+  restartbackgroundanimations = false
+  is_hidden = false
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 1a2b3c4d-0001-4000-8000-000000000012
+  [executable_block:1a2b3c4d-0001-4000-8000-000000000012][type:generic] = [executables:]
+  backgroundnormal = [source:local]/config/fancymenu/assets/ooi/btn_idle.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ooi/btn_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/ooi/btn_lock.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 8
+  nine_slice_border_y = 8
+  restartbackgroundanimations = false
+  is_hidden = false
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_options_button
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 1a2b3c4d-0001-4000-8000-000000000013
+  [executable_block:1a2b3c4d-0001-4000-8000-000000000013][type:generic] = [executables:]
+  backgroundnormal = [source:local]/config/fancymenu/assets/ooi/btn_idle.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ooi/btn_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/ooi/btn_lock.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 8
+  nine_slice_border_y = 8
+  restartbackgroundanimations = false
+  is_hidden = false
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_quit_button
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 1a2b3c4d-0001-4000-8000-000000000014
+  [executable_block:1a2b3c4d-0001-4000-8000-000000000014][type:generic] = [executables:]
+  backgroundnormal = [source:local]/config/fancymenu/assets/ooi/btn_idle.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ooi/btn_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/ooi/btn_lock.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 8
+  nine_slice_border_y = 8
+  restartbackgroundanimations = false
+  is_hidden = false
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_language_button
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 1a2b3c4d-0001-4000-8000-000000000015
+  [executable_block:1a2b3c4d-0001-4000-8000-000000000015][type:generic] = [executables:]
+  backgroundnormal = [source:local]/config/fancymenu/assets/ooi/btn_idle.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ooi/btn_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/ooi/btn_lock.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 8
+  nine_slice_border_y = 8
+  restartbackgroundanimations = false
+  is_hidden = false
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_accessibility_button
+}
+
+vanilla_button {
+  is_hidden = true
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+}
+
+vanilla_button {
+  is_hidden = true
+  element_type = vanilla_button
+  instance_identifier = minecraft_realms_notification_icons_widget
+}
