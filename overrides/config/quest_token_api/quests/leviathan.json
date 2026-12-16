@@ -3,7 +3,7 @@
   "access_stage": "progressivestages:leviathan",
   "default": true,
   "search_radius_chunks": 768,
-  "exact_instance_gating": true,
+  "exact_instance_gating": false,
   "reset_enabled": true,
   "reset_delay_ticks": 2400,
   "completion": {

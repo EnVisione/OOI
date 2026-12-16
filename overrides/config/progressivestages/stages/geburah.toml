@@ -10,8 +10,3 @@ hidden = true
 type = "has_item"
 item = "over_stars_content:charged_eye"
 count = 1
-
-[[triggers]]
-type = "kill"
-entity = "minecraft:ender_dragon"
-count = 1

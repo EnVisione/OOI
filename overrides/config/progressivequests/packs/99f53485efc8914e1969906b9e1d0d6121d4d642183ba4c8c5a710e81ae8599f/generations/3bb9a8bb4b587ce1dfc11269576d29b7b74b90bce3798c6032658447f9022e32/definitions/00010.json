@@ -505,7 +505,7 @@
           "value": true
         },
         "repeatable": {
-          "value": true
+          "value": false
         }
       },
       "source": {

@@ -8,11 +8,6 @@ hidden = false
 dependencies = ["progressivestages:villageaccept"]
 
 [[triggers]]
-type = "kill"
-entity = "armageddon_mod:the_gobelin_lord"
-count = 1
-
-[[triggers]]
 type = "has_item"
 item = "armageddon_mod:colossal_shield"
 count = 1

@@ -108,7 +108,7 @@
           "value": true
         },
         "repeatable": {
-          "value": true
+          "value": false
         }
       },
       "source": {
@@ -361,7 +361,7 @@
           "value": true
         },
         "repeatable": {
-          "value": true
+          "value": false
         }
       },
       "source": {
@@ -598,7 +598,7 @@
           "value": true
         },
         "repeatable": {
-          "value": true
+          "value": false
         }
       },
       "source": {
@@ -835,7 +835,7 @@
       ],
       "settings": {
         "repeatable": {
-          "value": true
+          "value": false
         }
       },
       "source": {
@@ -1044,7 +1044,7 @@
       ],
       "settings": {
         "repeatable": {
-          "value": true
+          "value": false
         }
       },
       "source": {

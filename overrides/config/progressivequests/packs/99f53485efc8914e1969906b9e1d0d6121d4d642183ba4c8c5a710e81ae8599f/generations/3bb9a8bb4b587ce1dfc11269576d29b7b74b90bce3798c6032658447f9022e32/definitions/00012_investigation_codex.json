@@ -71,7 +71,7 @@
                   "kind": "callout",
                   "title": {
                     "key": "progressivequests:codex/codex_the_one_ring/ring_act2/hdr",
-                    "fallback": "Act II Hypothesis — The Ring of Control"
+                    "fallback": "Act II Hypothesis \u2014 The Ring of Control"
                   },
                   "tone": "lore",
                   "children": [
@@ -79,7 +79,7 @@
                       "kind": "text",
                       "value": {
                         "key": "progressivequests:codex/codex_the_one_ring/ring_act2/txt",
-                        "fallback": "Whisperer calls the band the Ring of Control—forged to bend minds through paranoia and unseen sight. Every mortal forge in the Watchtower cracked trying to melt it."
+                        "fallback": "Whisperer calls the band the Ring of Control\u2014forged to bend minds through paranoia and unseen sight. Every mortal forge in the Watchtower cracked trying to melt it."
                       },
                       "style": {
                         "bold": false,
@@ -101,7 +101,7 @@
                   "kind": "callout",
                   "title": {
                     "key": "progressivequests:codex/codex_the_one_ring/ring_coliseum/hdr",
-                    "fallback": "Act II Twist — Rejected by Ignis's Altar"
+                    "fallback": "Act II Twist \u2014 Rejected by Ignis's Altar"
                   },
                   "tone": "warning",
                   "children": [
@@ -109,7 +109,7 @@
                       "kind": "text",
                       "value": {
                         "key": "progressivequests:codex/codex_the_one_ring/ring_coliseum/txt",
-                        "fallback": "At the Burning Coliseum, the Altar of Fire refused to unmake the Ring. Instead, the flames rang out toward an older grove—Telperion's signal."
+                        "fallback": "At the Burning Coliseum, the Altar of Fire refused to unmake the Ring. Instead, the flames rang out toward an older grove\u2014Telperion's signal."
                       },
                       "style": {
                         "bold": false,
@@ -131,7 +131,7 @@
                   "kind": "callout",
                   "title": {
                     "key": "progressivequests:codex/codex_the_one_ring/ring_act3/hdr",
-                    "fallback": "Contradiction Rewritten — The First Forgery"
+                    "fallback": "Contradiction Rewritten \u2014 The First Forgery"
                   },
                   "tone": "discovery",
                   "children": [
@@ -139,7 +139,7 @@
                       "kind": "text",
                       "value": {
                         "key": "progressivequests:codex/codex_the_one_ring/ring_act3/txt",
-                        "fallback": "Telperion reveals the truth: this is no dark Whisperer trinket. It is the First Forgery—an imperfect prototype crafted from early Indestructium by the Nine Rulers."
+                        "fallback": "Telperion reveals the truth: this is no dark Whisperer trinket. It is the First Forgery\u2014an imperfect prototype crafted from early Indestructium by the Nine Rulers."
                       },
                       "style": {
                         "bold": false,
@@ -188,7 +188,7 @@
                   "kind": "callout",
                   "title": {
                     "key": "progressivequests:codex/codex_the_whisperer/whisp_act2/hdr",
-                    "fallback": "Act II Account — Ancient Scholar"
+                    "fallback": "Act II Account \u2014 Ancient Scholar"
                   },
                   "tone": "note",
                   "children": [
@@ -218,7 +218,7 @@
                   "kind": "callout",
                   "title": {
                     "key": "progressivequests:codex/codex_the_whisperer/whisp_act3/hdr",
-                    "fallback": "Contradiction Rewritten — Conflicting Witness"
+                    "fallback": "Contradiction Rewritten \u2014 Conflicting Witness"
                   },
                   "tone": "warning",
                   "children": [
@@ -275,7 +275,7 @@
                   "kind": "callout",
                   "title": {
                     "key": "progressivequests:codex/codex_burning_coliseum/col_act2/hdr",
-                    "fallback": "Act II Belief — Forge of Destruction"
+                    "fallback": "Act II Belief \u2014 Forge of Destruction"
                   },
                   "tone": "lore",
                   "children": [
@@ -305,7 +305,7 @@
                   "kind": "callout",
                   "title": {
                     "key": "progressivequests:codex/codex_burning_coliseum/col_act3/hdr",
-                    "fallback": "Contradiction Rewritten — Not Destruction, Origin"
+                    "fallback": "Contradiction Rewritten \u2014 Not Destruction, Origin"
                   },
                   "tone": "discovery",
                   "children": [
@@ -313,7 +313,7 @@
                       "kind": "text",
                       "value": {
                         "key": "progressivequests:codex/codex_burning_coliseum/col_act3/txt",
-                        "fallback": "The Altar never destroyed Indestructium—it forged it. Visiting the Coliseum mid-campaign awakened Telperion's beacon across the world."
+                        "fallback": "The Altar never destroyed Indestructium\u2014it forged it. Visiting the Coliseum mid-campaign awakened Telperion's beacon across the world."
                       },
                       "style": {
                         "bold": false,
@@ -392,7 +392,7 @@
                   "kind": "callout",
                   "title": {
                     "key": "progressivequests:codex/codex_indestructium/ind_truth/hdr",
-                    "fallback": "True Formula — Dual-Half Synthesis"
+                    "fallback": "True Formula \u2014 Dual-Half Synthesis"
                   },
                   "tone": "discovery",
                   "children": [
@@ -479,7 +479,7 @@
                   "kind": "callout",
                   "title": {
                     "key": "progressivequests:codex/codex_nine_rulers/rulers_truth/hdr",
-                    "fallback": "Telperion's Account — Eight Fallen"
+                    "fallback": "Telperion's Account \u2014 Eight Fallen"
                   },
                   "tone": "lore",
                   "children": [
@@ -487,7 +487,7 @@
                       "kind": "text",
                       "value": {
                         "key": "progressivequests:codex/codex_nine_rulers/rulers_truth/txt",
-                        "fallback": "Only Telperion remembers the compact intact. When the Void experiment fractured the Nine Rulers, eight vanished or fell into corruption—leaving only guardian trials behind."
+                        "fallback": "Only Telperion remembers the compact intact. When the Void experiment fractured the Nine Rulers, eight vanished or fell into corruption\u2014leaving only guardian trials behind."
                       },
                       "style": {
                         "bold": false,
@@ -797,7 +797,7 @@
                   "kind": "callout",
                   "title": {
                     "key": "progressivequests:codex/codex_the_void/void_sealed/hdr",
-                    "fallback": "Sealed Dimension — Void Blossom Gate"
+                    "fallback": "Sealed Dimension \u2014 Void Blossom Gate"
                   },
                   "tone": "warning",
                   "children": [
@@ -865,7 +865,7 @@
         "y": 110,
         "size": 28,
         "shape": "hexagon",
-        "icon": "over_stars_content:dungeon_token",
+        "icon": "cataclysm:abyss_eye",
         "title": {
           "key": "progressivequests:codex/codex_the_leviathan/title",
           "fallback": "The Leviathan"
@@ -892,7 +892,7 @@
                       "kind": "text",
                       "value": {
                         "key": "progressivequests:codex/codex_the_leviathan/lev_myth/txt",
-                        "fallback": "Exiled beneath the deep oceans, the living Leviathan predates the modern storm—and statues inside Voidscape mirror its ancient form before its aquatic fall."
+                        "fallback": "Exiled beneath the deep oceans, the living Leviathan predates the modern storm\u2014and statues inside Voidscape mirror its ancient form before its aquatic fall."
                       },
                       "style": {
                         "bold": false,
@@ -914,7 +914,7 @@
                   "kind": "callout",
                   "title": {
                     "key": "progressivequests:codex/codex_the_leviathan/lev_slain/hdr",
-                    "fallback": "Leviathan Fallen — Journey Unfinished"
+                    "fallback": "Leviathan Fallen \u2014 Journey Unfinished"
                   },
                   "tone": "discovery",
                   "children": [
@@ -922,7 +922,7 @@
                       "kind": "text",
                       "value": {
                         "key": "progressivequests:codex/codex_the_leviathan/lev_slain/txt",
-                        "fallback": "With Indestructium whole and the Leviathan slain, the immediate threat ends—yet Nitro's trail still stops abruptly outside the Burning Coliseum."
+                        "fallback": "With Indestructium whole and the Leviathan slain, the immediate threat ends\u2014yet Nitro's trail still stops abruptly outside the Burning Coliseum."
                       },
                       "style": {
                         "bold": false,

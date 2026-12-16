@@ -10,8 +10,3 @@ hidden = true
 type = "has_item"
 item = "over_stars_content:indestructium_ingot"
 count = 1
-
-[[triggers]]
-type = "has_item"
-item = "over_stars_content:activated_obsidianite"
-count = 1

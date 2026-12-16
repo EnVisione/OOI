@@ -2386,7 +2386,15 @@
       "parent": "progressivequests:default/ftb/773dcd62e086064e",
       "properties": {
         "x": 0,
-        "y": 14
+        "y": 14,
+        "title": {
+          "fallback": "Doctor's Aid",
+          "key": "progressivequests:legacy/quest/281ea332a37301f8/title"
+        },
+        "description": {
+          "fallback": "Supply 3 Bandages for the village infirmary.",
+          "key": "progressivequests:legacy/quest/281ea332a37301f8/quest_desc"
+        }
       },
       "source": {
         "column": 0,
@@ -2397,7 +2405,15 @@
       "tasks": [
         "progressivequests:default/ftb/3d8fd17d50b792c4"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "rewards": [
+        "progressivequests:default/ooi/doctors_aid_token"
+      ],
+      "settings": {
+        "consume_items": {
+          "value": true
+        }
+      }
     },
     {
       "id": "progressivequests:default/ftb/3d8fd17d50b792c4",
@@ -2441,7 +2457,15 @@
       "parent": "progressivequests:default/ftb/41ac3b17547f0a1e",
       "properties": {
         "x": -126,
-        "y": -70
+        "y": -70,
+        "title": {
+          "fallback": "Engineer Help",
+          "key": "progressivequests:legacy/quest/57e26430d7f222ea/title"
+        },
+        "description": {
+          "fallback": "Supply 10 Copper Sheets for the village workshop.",
+          "key": "progressivequests:legacy/quest/57e26430d7f222ea/quest_desc"
+        }
       },
       "source": {
         "column": 0,
@@ -2452,7 +2476,15 @@
       "tasks": [
         "progressivequests:default/ftb/07ecb066a22fa5f3"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "rewards": [
+        "progressivequests:default/ooi/engineer_help_token"
+      ],
+      "settings": {
+        "consume_items": {
+          "value": true
+        }
+      }
     },
     {
       "id": "progressivequests:default/ftb/07ecb066a22fa5f3",
@@ -2528,7 +2560,7 @@
           "value": true
         },
         "repeatable": {
-          "value": true
+          "value": false
         }
       },
       "source": {
@@ -2862,7 +2894,7 @@
           "value": true
         },
         "repeatable": {
-          "value": true
+          "value": false
         }
       },
       "source": {
@@ -3001,7 +3033,7 @@
           "value": true
         },
         "repeatable": {
-          "value": true
+          "value": false
         }
       },
       "source": {
@@ -3222,7 +3254,7 @@
           "value": true
         },
         "repeatable": {
-          "value": true
+          "value": false
         }
       },
       "source": {
@@ -3443,7 +3475,7 @@
           "value": true
         },
         "repeatable": {
-          "value": true
+          "value": false
         }
       },
       "source": {
@@ -3696,7 +3728,7 @@
           "value": true
         },
         "repeatable": {
-          "value": true
+          "value": false
         }
       },
       "source": {
@@ -3873,6 +3905,24 @@
         "pointer": "/quests/1/tasks/3"
       },
       "type": "progressivequests:task/item"
+    },
+    {
+      "id": "progressivequests:default/ooi/doctors_aid_token",
+      "parent": "progressivequests:default/ftb/281ea332a37301f8",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:dungeon_token"
+      },
+      "type": "progressivequests:reward/item"
+    },
+    {
+      "id": "progressivequests:default/ooi/engineer_help_token",
+      "parent": "progressivequests:default/ftb/57e26430d7f222ea",
+      "properties": {
+        "count": "1",
+        "item": "over_stars_content:dungeon_token"
+      },
+      "type": "progressivequests:reward/item"
     }
   ],
   "packId": "progressivequests:default",
