@@ -1,0 +1,40 @@
+schema_version = 2
+
+[skill]
+id = "ooi:harvesting"
+display = { key = "skill.ooi.harvesting", fallback = "Harvesting" }
+description = { key = "skill.ooi.harvesting.desc", fallback = "Fertile cultivation, green vigor, and bountiful yields." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_harvest.png", fallback = "minecraft:golden_hoe", alt = "Harvesting" }
+max_level = 25
+enabled = true
+overflow = "bank"
+negative_xp_policy = "deny"
+
+[curve]
+type = "linear"
+base = 100
+step = 35
+rounding = "ceil"
+
+[[level_currency_awards]]
+id = "ooi:harvesting/level_points"
+amount_per_level = 1
+currency = "ooi:skill_points"
+award_basis = "lifetime_highest_level"
+award_scope = "character"
+
+[[xp_sources]]
+id = "ooi:harvesting/training"
+action = "custom"
+key = "ooi:harvesting_xp"
+amount = 40
+repeat_policy = "always"
+
+[[scaling]]
+id = "ooi:harvesting/scaling"
+type = "attribute"
+attribute = "minecraft:generic.max_health"
+operation = "add_value"
+per_level = 0.25
+from_level = 2
+to_level = 25

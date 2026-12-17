@@ -1,0 +1,88 @@
+schema_version = 2
+
+[tree]
+id = "ooi:marksmanship_mastery"
+display = { key = "tree.ooi.marksmanship_mastery", fallback = "Marksmanship" }
+description = { key = "tree.ooi.marksmanship_mastery.desc", fallback = "Ranged precision, fleet footwork, and calm focus." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_marksman.png", fallback = "minecraft:bow", alt = "Marksmanship" }
+enabled = true
+scope = "skill"
+bind = "ooi:marksmanship"
+currency = "ooi:skill_points"
+dependency_policy = "cascade_refund"
+
+[[nodes]]
+id = "ooi:marksmanship_mastery/steady_draw"
+display = { key = "node.ooi.marksmanship_mastery.steady_draw", fallback = "Steady Draw" }
+description = { key = "node.ooi.marksmanship_mastery.steady_draw.desc", fallback = "+5% Attack Speed" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_marksman.png", fallback = "minecraft:bow", alt = "Steady Draw" }
+cost = 1
+row = 0
+col = 0
+requires = []
+requires_any = []
+min_level = { "ooi:marksmanship" = 1 }
+
+[[nodes.grants]]
+id = "ooi:marksmanship_mastery/steady_draw/grant"
+type = "attribute"
+attribute = "minecraft:generic.attack_speed"
+operation = "add_multiplied_base"
+value = 0.05
+
+[[nodes]]
+id = "ooi:marksmanship_mastery/eagle_eye"
+display = { key = "node.ooi.marksmanship_mastery.eagle_eye", fallback = "Eagle Eye" }
+description = { key = "node.ooi.marksmanship_mastery.eagle_eye.desc", fallback = "+0.5 Entity Reach" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_marksman.png", fallback = "minecraft:bow", alt = "Eagle Eye" }
+cost = 1
+row = 1
+col = 0
+requires = ["ooi:marksmanship_mastery/steady_draw"]
+requires_any = []
+min_level = { "ooi:marksmanship" = 3 }
+
+[[nodes.grants]]
+id = "ooi:marksmanship_mastery/eagle_eye/grant"
+type = "attribute"
+attribute = "minecraft:player.entity_interaction_range"
+operation = "add_value"
+value = 0.5
+
+[[nodes]]
+id = "ooi:marksmanship_mastery/fleet_foot"
+display = { key = "node.ooi.marksmanship_mastery.fleet_foot", fallback = "Fleet Foot" }
+description = { key = "node.ooi.marksmanship_mastery.fleet_foot.desc", fallback = "+5% Move Speed" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_marksman.png", fallback = "minecraft:bow", alt = "Fleet Foot" }
+cost = 1
+row = 2
+col = 0
+requires = ["ooi:marksmanship_mastery/eagle_eye"]
+requires_any = []
+min_level = { "ooi:marksmanship" = 5 }
+
+[[nodes.grants]]
+id = "ooi:marksmanship_mastery/fleet_foot/grant"
+type = "attribute"
+attribute = "minecraft:generic.movement_speed"
+operation = "add_multiplied_base"
+value = 0.05
+
+[[nodes]]
+id = "ooi:marksmanship_mastery/deadeye_focus"
+display = { key = "node.ooi.marksmanship_mastery.deadeye_focus", fallback = "Deadeye Focus" }
+description = { key = "node.ooi.marksmanship_mastery.deadeye_focus.desc", fallback = "+1.5 Attack Damage" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_marksman.png", fallback = "minecraft:bow", alt = "Deadeye Focus" }
+cost = 2
+row = 3
+col = 0
+requires = ["ooi:marksmanship_mastery/fleet_foot"]
+requires_any = []
+min_level = { "ooi:marksmanship" = 8 }
+
+[[nodes.grants]]
+id = "ooi:marksmanship_mastery/deadeye_focus/grant"
+type = "attribute"
+attribute = "minecraft:generic.attack_damage"
+operation = "add_value"
+value = 1.5

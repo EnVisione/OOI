@@ -4,7 +4,7 @@ schema_version = 2
 id = "ooi:knight_mastery"
 display = { key = "skill.ooi.knight_mastery", fallback = "Knight Vanguard" }
 description = { key = "skill.ooi.knight_mastery.desc", fallback = "Martial poise, stamina conditioning, parry discipline, and heavy impact." }
-icon = { type = "item", value = "simplyswords:runic_katana", fallback = "minecraft:iron_sword", alt = "Knight Vanguard" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_knight.png", fallback = "minecraft:iron_sword", alt = "Knight Vanguard" }
 max_level = 25
 enabled = true
 overflow = "bank"

@@ -1,0 +1,202 @@
+schema_version = 2
+
+[tree]
+id = "ooi:attr_swiftness"
+display = { key = "tree.ooi.attr_swiftness", fallback = "Swiftness" }
+description = { key = "tree.ooi.attr_swiftness.desc", fallback = "+2% Move Speed / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_swiftness.png", fallback = "minecraft:feather", alt = "Swiftness" }
+search_aliases = ["attribute"]
+enabled = true
+scope = "global"
+currency = "ooi:skill_points"
+dependency_policy = "cascade_refund"
+
+[[nodes]]
+id = "ooi:attr_swiftness/rank_1"
+display = { key = "node.ooi.attr_swiftness.rank_1", fallback = "Swiftness 1" }
+description = { key = "node.ooi.attr_swiftness.rank_1.desc", fallback = "+2% Move Speed / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_swiftness.png", fallback = "minecraft:feather", alt = "Swiftness 1" }
+cost = 1
+row = 0
+col = 0
+requires = []
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_swiftness/rank_1/grant"
+type = "attribute"
+attribute = "minecraft:generic.movement_speed"
+operation = "add_multiplied_base"
+value = 0.02
+
+[[nodes]]
+id = "ooi:attr_swiftness/rank_2"
+display = { key = "node.ooi.attr_swiftness.rank_2", fallback = "Swiftness 2" }
+description = { key = "node.ooi.attr_swiftness.rank_2.desc", fallback = "+2% Move Speed / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_swiftness.png", fallback = "minecraft:feather", alt = "Swiftness 2" }
+cost = 1
+row = 1
+col = 0
+requires = ["ooi:attr_swiftness/rank_1"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_swiftness/rank_2/grant"
+type = "attribute"
+attribute = "minecraft:generic.movement_speed"
+operation = "add_multiplied_base"
+value = 0.02
+
+[[nodes]]
+id = "ooi:attr_swiftness/rank_3"
+display = { key = "node.ooi.attr_swiftness.rank_3", fallback = "Swiftness 3" }
+description = { key = "node.ooi.attr_swiftness.rank_3.desc", fallback = "+2% Move Speed / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_swiftness.png", fallback = "minecraft:feather", alt = "Swiftness 3" }
+cost = 1
+row = 2
+col = 0
+requires = ["ooi:attr_swiftness/rank_2"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_swiftness/rank_3/grant"
+type = "attribute"
+attribute = "minecraft:generic.movement_speed"
+operation = "add_multiplied_base"
+value = 0.02
+
+[[nodes]]
+id = "ooi:attr_swiftness/rank_4"
+display = { key = "node.ooi.attr_swiftness.rank_4", fallback = "Swiftness 4" }
+description = { key = "node.ooi.attr_swiftness.rank_4.desc", fallback = "+2% Move Speed / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_swiftness.png", fallback = "minecraft:feather", alt = "Swiftness 4" }
+cost = 1
+row = 3
+col = 0
+requires = ["ooi:attr_swiftness/rank_3"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_swiftness/rank_4/grant"
+type = "attribute"
+attribute = "minecraft:generic.movement_speed"
+operation = "add_multiplied_base"
+value = 0.02
+
+[[nodes]]
+id = "ooi:attr_swiftness/rank_5"
+display = { key = "node.ooi.attr_swiftness.rank_5", fallback = "Swiftness 5" }
+description = { key = "node.ooi.attr_swiftness.rank_5.desc", fallback = "+2% Move Speed / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_swiftness.png", fallback = "minecraft:feather", alt = "Swiftness 5" }
+cost = 1
+row = 4
+col = 0
+requires = ["ooi:attr_swiftness/rank_4"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_swiftness/rank_5/grant"
+type = "attribute"
+attribute = "minecraft:generic.movement_speed"
+operation = "add_multiplied_base"
+value = 0.02
+
+[[nodes]]
+id = "ooi:attr_swiftness/rank_6"
+display = { key = "node.ooi.attr_swiftness.rank_6", fallback = "Swiftness 6" }
+description = { key = "node.ooi.attr_swiftness.rank_6.desc", fallback = "+2% Move Speed / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_swiftness.png", fallback = "minecraft:feather", alt = "Swiftness 6" }
+cost = 1
+row = 5
+col = 0
+requires = ["ooi:attr_swiftness/rank_5"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_swiftness/rank_6/grant"
+type = "attribute"
+attribute = "minecraft:generic.movement_speed"
+operation = "add_multiplied_base"
+value = 0.02
+
+[[nodes]]
+id = "ooi:attr_swiftness/rank_7"
+display = { key = "node.ooi.attr_swiftness.rank_7", fallback = "Swiftness 7" }
+description = { key = "node.ooi.attr_swiftness.rank_7.desc", fallback = "+2% Move Speed / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_swiftness.png", fallback = "minecraft:feather", alt = "Swiftness 7" }
+cost = 1
+row = 6
+col = 0
+requires = ["ooi:attr_swiftness/rank_6"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_swiftness/rank_7/grant"
+type = "attribute"
+attribute = "minecraft:generic.movement_speed"
+operation = "add_multiplied_base"
+value = 0.02
+
+[[nodes]]
+id = "ooi:attr_swiftness/rank_8"
+display = { key = "node.ooi.attr_swiftness.rank_8", fallback = "Swiftness 8" }
+description = { key = "node.ooi.attr_swiftness.rank_8.desc", fallback = "+2% Move Speed / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_swiftness.png", fallback = "minecraft:feather", alt = "Swiftness 8" }
+cost = 1
+row = 7
+col = 0
+requires = ["ooi:attr_swiftness/rank_7"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_swiftness/rank_8/grant"
+type = "attribute"
+attribute = "minecraft:generic.movement_speed"
+operation = "add_multiplied_base"
+value = 0.02
+
+[[nodes]]
+id = "ooi:attr_swiftness/rank_9"
+display = { key = "node.ooi.attr_swiftness.rank_9", fallback = "Swiftness 9" }
+description = { key = "node.ooi.attr_swiftness.rank_9.desc", fallback = "+2% Move Speed / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_swiftness.png", fallback = "minecraft:feather", alt = "Swiftness 9" }
+cost = 1
+row = 8
+col = 0
+requires = ["ooi:attr_swiftness/rank_8"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_swiftness/rank_9/grant"
+type = "attribute"
+attribute = "minecraft:generic.movement_speed"
+operation = "add_multiplied_base"
+value = 0.02
+
+[[nodes]]
+id = "ooi:attr_swiftness/rank_10"
+display = { key = "node.ooi.attr_swiftness.rank_10", fallback = "Swiftness 10" }
+description = { key = "node.ooi.attr_swiftness.rank_10.desc", fallback = "+2% Move Speed / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_swiftness.png", fallback = "minecraft:feather", alt = "Swiftness 10" }
+cost = 1
+row = 9
+col = 0
+requires = ["ooi:attr_swiftness/rank_9"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_swiftness/rank_10/grant"
+type = "attribute"
+attribute = "minecraft:generic.movement_speed"
+operation = "add_multiplied_base"
+value = 0.02

@@ -1,0 +1,88 @@
+schema_version = 2
+
+[tree]
+id = "ooi:monster_hunting_mastery"
+display = { key = "tree.ooi.monster_hunting_mastery", fallback = "Monster Hunting" }
+description = { key = "tree.ooi.monster_hunting_mastery.desc", fallback = "Tracking predators, trophy strikes, and battle grit." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_hunting.png", fallback = "minecraft:diamond_sword", alt = "Monster Hunting" }
+enabled = true
+scope = "skill"
+bind = "ooi:monster_hunting"
+currency = "ooi:skill_points"
+dependency_policy = "cascade_refund"
+
+[[nodes]]
+id = "ooi:monster_hunting_mastery/prey_sense"
+display = { key = "node.ooi.monster_hunting_mastery.prey_sense", fallback = "Prey Sense" }
+description = { key = "node.ooi.monster_hunting_mastery.prey_sense.desc", fallback = "+0.75 Attack Damage" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_hunting.png", fallback = "minecraft:diamond_sword", alt = "Prey Sense" }
+cost = 1
+row = 0
+col = 0
+requires = []
+requires_any = []
+min_level = { "ooi:monster_hunting" = 1 }
+
+[[nodes.grants]]
+id = "ooi:monster_hunting_mastery/prey_sense/grant"
+type = "attribute"
+attribute = "minecraft:generic.attack_damage"
+operation = "add_value"
+value = 0.75
+
+[[nodes]]
+id = "ooi:monster_hunting_mastery/hunters_edge"
+display = { key = "node.ooi.monster_hunting_mastery.hunters_edge", fallback = "Hunter's Edge" }
+description = { key = "node.ooi.monster_hunting_mastery.hunters_edge.desc", fallback = "+6% Attack Speed" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_hunting.png", fallback = "minecraft:diamond_sword", alt = "Hunter's Edge" }
+cost = 1
+row = 1
+col = 0
+requires = ["ooi:monster_hunting_mastery/prey_sense"]
+requires_any = []
+min_level = { "ooi:monster_hunting" = 3 }
+
+[[nodes.grants]]
+id = "ooi:monster_hunting_mastery/hunters_edge/grant"
+type = "attribute"
+attribute = "minecraft:generic.attack_speed"
+operation = "add_multiplied_base"
+value = 0.06
+
+[[nodes]]
+id = "ooi:monster_hunting_mastery/trophy_seeker"
+display = { key = "node.ooi.monster_hunting_mastery.trophy_seeker", fallback = "Trophy Seeker" }
+description = { key = "node.ooi.monster_hunting_mastery.trophy_seeker.desc", fallback = "+0.75 Luck" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_hunting.png", fallback = "minecraft:diamond_sword", alt = "Trophy Seeker" }
+cost = 1
+row = 2
+col = 0
+requires = ["ooi:monster_hunting_mastery/hunters_edge"]
+requires_any = []
+min_level = { "ooi:monster_hunting" = 5 }
+
+[[nodes.grants]]
+id = "ooi:monster_hunting_mastery/trophy_seeker/grant"
+type = "attribute"
+attribute = "minecraft:generic.luck"
+operation = "add_value"
+value = 0.75
+
+[[nodes]]
+id = "ooi:monster_hunting_mastery/apex_slayer"
+display = { key = "node.ooi.monster_hunting_mastery.apex_slayer", fallback = "Apex Slayer" }
+description = { key = "node.ooi.monster_hunting_mastery.apex_slayer.desc", fallback = "+2.0 Attack Damage" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_hunting.png", fallback = "minecraft:diamond_sword", alt = "Apex Slayer" }
+cost = 2
+row = 3
+col = 0
+requires = ["ooi:monster_hunting_mastery/trophy_seeker"]
+requires_any = []
+min_level = { "ooi:monster_hunting" = 8 }
+
+[[nodes.grants]]
+id = "ooi:monster_hunting_mastery/apex_slayer/grant"
+type = "attribute"
+attribute = "minecraft:generic.attack_damage"
+operation = "add_value"
+value = 2.0

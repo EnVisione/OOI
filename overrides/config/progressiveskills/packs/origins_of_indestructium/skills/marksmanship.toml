@@ -1,0 +1,40 @@
+schema_version = 2
+
+[skill]
+id = "ooi:marksmanship"
+display = { key = "skill.ooi.marksmanship", fallback = "Marksmanship" }
+description = { key = "skill.ooi.marksmanship.desc", fallback = "Ranged precision, fleet footwork, and calm focus." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_marksman.png", fallback = "minecraft:bow", alt = "Marksmanship" }
+max_level = 25
+enabled = true
+overflow = "bank"
+negative_xp_policy = "deny"
+
+[curve]
+type = "linear"
+base = 100
+step = 35
+rounding = "ceil"
+
+[[level_currency_awards]]
+id = "ooi:marksmanship/level_points"
+amount_per_level = 1
+currency = "ooi:skill_points"
+award_basis = "lifetime_highest_level"
+award_scope = "character"
+
+[[xp_sources]]
+id = "ooi:marksmanship/training"
+action = "custom"
+key = "ooi:marksmanship_xp"
+amount = 40
+repeat_policy = "always"
+
+[[scaling]]
+id = "ooi:marksmanship/scaling"
+type = "attribute"
+attribute = "minecraft:generic.movement_speed"
+operation = "add_multiplied_base"
+per_level = 0.006
+from_level = 2
+to_level = 25

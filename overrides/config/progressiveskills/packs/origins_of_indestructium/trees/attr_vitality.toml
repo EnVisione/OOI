@@ -1,0 +1,202 @@
+schema_version = 2
+
+[tree]
+id = "ooi:attr_vitality"
+display = { key = "tree.ooi.attr_vitality", fallback = "Vitality" }
+description = { key = "tree.ooi.attr_vitality.desc", fallback = "+2 Max Health / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_vitality.png", fallback = "minecraft:golden_apple", alt = "Vitality" }
+search_aliases = ["attribute"]
+enabled = true
+scope = "global"
+currency = "ooi:skill_points"
+dependency_policy = "cascade_refund"
+
+[[nodes]]
+id = "ooi:attr_vitality/rank_1"
+display = { key = "node.ooi.attr_vitality.rank_1", fallback = "Vitality 1" }
+description = { key = "node.ooi.attr_vitality.rank_1.desc", fallback = "+2 Max Health / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_vitality.png", fallback = "minecraft:golden_apple", alt = "Vitality 1" }
+cost = 1
+row = 0
+col = 0
+requires = []
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_vitality/rank_1/grant"
+type = "attribute"
+attribute = "minecraft:generic.max_health"
+operation = "add_value"
+value = 2.0
+
+[[nodes]]
+id = "ooi:attr_vitality/rank_2"
+display = { key = "node.ooi.attr_vitality.rank_2", fallback = "Vitality 2" }
+description = { key = "node.ooi.attr_vitality.rank_2.desc", fallback = "+2 Max Health / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_vitality.png", fallback = "minecraft:golden_apple", alt = "Vitality 2" }
+cost = 1
+row = 1
+col = 0
+requires = ["ooi:attr_vitality/rank_1"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_vitality/rank_2/grant"
+type = "attribute"
+attribute = "minecraft:generic.max_health"
+operation = "add_value"
+value = 2.0
+
+[[nodes]]
+id = "ooi:attr_vitality/rank_3"
+display = { key = "node.ooi.attr_vitality.rank_3", fallback = "Vitality 3" }
+description = { key = "node.ooi.attr_vitality.rank_3.desc", fallback = "+2 Max Health / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_vitality.png", fallback = "minecraft:golden_apple", alt = "Vitality 3" }
+cost = 1
+row = 2
+col = 0
+requires = ["ooi:attr_vitality/rank_2"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_vitality/rank_3/grant"
+type = "attribute"
+attribute = "minecraft:generic.max_health"
+operation = "add_value"
+value = 2.0
+
+[[nodes]]
+id = "ooi:attr_vitality/rank_4"
+display = { key = "node.ooi.attr_vitality.rank_4", fallback = "Vitality 4" }
+description = { key = "node.ooi.attr_vitality.rank_4.desc", fallback = "+2 Max Health / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_vitality.png", fallback = "minecraft:golden_apple", alt = "Vitality 4" }
+cost = 1
+row = 3
+col = 0
+requires = ["ooi:attr_vitality/rank_3"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_vitality/rank_4/grant"
+type = "attribute"
+attribute = "minecraft:generic.max_health"
+operation = "add_value"
+value = 2.0
+
+[[nodes]]
+id = "ooi:attr_vitality/rank_5"
+display = { key = "node.ooi.attr_vitality.rank_5", fallback = "Vitality 5" }
+description = { key = "node.ooi.attr_vitality.rank_5.desc", fallback = "+2 Max Health / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_vitality.png", fallback = "minecraft:golden_apple", alt = "Vitality 5" }
+cost = 1
+row = 4
+col = 0
+requires = ["ooi:attr_vitality/rank_4"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_vitality/rank_5/grant"
+type = "attribute"
+attribute = "minecraft:generic.max_health"
+operation = "add_value"
+value = 2.0
+
+[[nodes]]
+id = "ooi:attr_vitality/rank_6"
+display = { key = "node.ooi.attr_vitality.rank_6", fallback = "Vitality 6" }
+description = { key = "node.ooi.attr_vitality.rank_6.desc", fallback = "+2 Max Health / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_vitality.png", fallback = "minecraft:golden_apple", alt = "Vitality 6" }
+cost = 1
+row = 5
+col = 0
+requires = ["ooi:attr_vitality/rank_5"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_vitality/rank_6/grant"
+type = "attribute"
+attribute = "minecraft:generic.max_health"
+operation = "add_value"
+value = 2.0
+
+[[nodes]]
+id = "ooi:attr_vitality/rank_7"
+display = { key = "node.ooi.attr_vitality.rank_7", fallback = "Vitality 7" }
+description = { key = "node.ooi.attr_vitality.rank_7.desc", fallback = "+2 Max Health / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_vitality.png", fallback = "minecraft:golden_apple", alt = "Vitality 7" }
+cost = 1
+row = 6
+col = 0
+requires = ["ooi:attr_vitality/rank_6"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_vitality/rank_7/grant"
+type = "attribute"
+attribute = "minecraft:generic.max_health"
+operation = "add_value"
+value = 2.0
+
+[[nodes]]
+id = "ooi:attr_vitality/rank_8"
+display = { key = "node.ooi.attr_vitality.rank_8", fallback = "Vitality 8" }
+description = { key = "node.ooi.attr_vitality.rank_8.desc", fallback = "+2 Max Health / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_vitality.png", fallback = "minecraft:golden_apple", alt = "Vitality 8" }
+cost = 1
+row = 7
+col = 0
+requires = ["ooi:attr_vitality/rank_7"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_vitality/rank_8/grant"
+type = "attribute"
+attribute = "minecraft:generic.max_health"
+operation = "add_value"
+value = 2.0
+
+[[nodes]]
+id = "ooi:attr_vitality/rank_9"
+display = { key = "node.ooi.attr_vitality.rank_9", fallback = "Vitality 9" }
+description = { key = "node.ooi.attr_vitality.rank_9.desc", fallback = "+2 Max Health / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_vitality.png", fallback = "minecraft:golden_apple", alt = "Vitality 9" }
+cost = 1
+row = 8
+col = 0
+requires = ["ooi:attr_vitality/rank_8"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_vitality/rank_9/grant"
+type = "attribute"
+attribute = "minecraft:generic.max_health"
+operation = "add_value"
+value = 2.0
+
+[[nodes]]
+id = "ooi:attr_vitality/rank_10"
+display = { key = "node.ooi.attr_vitality.rank_10", fallback = "Vitality 10" }
+description = { key = "node.ooi.attr_vitality.rank_10.desc", fallback = "+2 Max Health / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_vitality.png", fallback = "minecraft:golden_apple", alt = "Vitality 10" }
+cost = 1
+row = 9
+col = 0
+requires = ["ooi:attr_vitality/rank_9"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_vitality/rank_10/grant"
+type = "attribute"
+attribute = "minecraft:generic.max_health"
+operation = "add_value"
+value = 2.0

@@ -1,0 +1,88 @@
+schema_version = 2
+
+[tree]
+id = "ooi:harvesting_mastery"
+display = { key = "tree.ooi.harvesting_mastery", fallback = "Harvesting" }
+description = { key = "tree.ooi.harvesting_mastery.desc", fallback = "Fertile cultivation, green vigor, and bountiful yields." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_harvest.png", fallback = "minecraft:golden_hoe", alt = "Harvesting" }
+enabled = true
+scope = "skill"
+bind = "ooi:harvesting"
+currency = "ooi:skill_points"
+dependency_policy = "cascade_refund"
+
+[[nodes]]
+id = "ooi:harvesting_mastery/green_thumb"
+display = { key = "node.ooi.harvesting_mastery.green_thumb", fallback = "Green Thumb" }
+description = { key = "node.ooi.harvesting_mastery.green_thumb.desc", fallback = "+0.5 Luck" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_harvest.png", fallback = "minecraft:golden_hoe", alt = "Green Thumb" }
+cost = 1
+row = 0
+col = 0
+requires = []
+requires_any = []
+min_level = { "ooi:harvesting" = 1 }
+
+[[nodes.grants]]
+id = "ooi:harvesting_mastery/green_thumb/grant"
+type = "attribute"
+attribute = "minecraft:generic.luck"
+operation = "add_value"
+value = 0.5
+
+[[nodes]]
+id = "ooi:harvesting_mastery/vital_harvest"
+display = { key = "node.ooi.harvesting_mastery.vital_harvest", fallback = "Vital Harvest" }
+description = { key = "node.ooi.harvesting_mastery.vital_harvest.desc", fallback = "+2 Max Health" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_harvest.png", fallback = "minecraft:golden_hoe", alt = "Vital Harvest" }
+cost = 1
+row = 1
+col = 0
+requires = ["ooi:harvesting_mastery/green_thumb"]
+requires_any = []
+min_level = { "ooi:harvesting" = 3 }
+
+[[nodes.grants]]
+id = "ooi:harvesting_mastery/vital_harvest/grant"
+type = "attribute"
+attribute = "minecraft:generic.max_health"
+operation = "add_value"
+value = 2.0
+
+[[nodes]]
+id = "ooi:harvesting_mastery/sunlit_step"
+display = { key = "node.ooi.harvesting_mastery.sunlit_step", fallback = "Sunlit Step" }
+description = { key = "node.ooi.harvesting_mastery.sunlit_step.desc", fallback = "+4% Move Speed" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_harvest.png", fallback = "minecraft:golden_hoe", alt = "Sunlit Step" }
+cost = 1
+row = 2
+col = 0
+requires = ["ooi:harvesting_mastery/vital_harvest"]
+requires_any = []
+min_level = { "ooi:harvesting" = 5 }
+
+[[nodes.grants]]
+id = "ooi:harvesting_mastery/sunlit_step/grant"
+type = "attribute"
+attribute = "minecraft:generic.movement_speed"
+operation = "add_multiplied_base"
+value = 0.04
+
+[[nodes]]
+id = "ooi:harvesting_mastery/bountiful_aura"
+display = { key = "node.ooi.harvesting_mastery.bountiful_aura", fallback = "Bountiful Aura" }
+description = { key = "node.ooi.harvesting_mastery.bountiful_aura.desc", fallback = "+1.0 Luck and +2 Health" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_harvest.png", fallback = "minecraft:golden_hoe", alt = "Bountiful Aura" }
+cost = 2
+row = 3
+col = 0
+requires = ["ooi:harvesting_mastery/sunlit_step"]
+requires_any = []
+min_level = { "ooi:harvesting" = 8 }
+
+[[nodes.grants]]
+id = "ooi:harvesting_mastery/bountiful_aura/grant"
+type = "attribute"
+attribute = "minecraft:generic.luck"
+operation = "add_value"
+value = 1.0

@@ -34,7 +34,7 @@ Verify:
 
 ### Phase 3 (Custom Suite `1.0.0` / `3.2.1` + Unified UI + Gate 1/2 Cleanup)
 - **Static Audit (`tools/audit_pack.py`):** `0` hard errors across `237` JARs (`235` top-level `modId`s, `345` total providers including Jar-in-Jar, `232` `.pw.toml` indices + `5` custom pack overrides, `245` CurseForge `manifest.json` entries incl. `14` resourcepacks/shaderpacks).
-- **Live Server/Client Stack:** `KubeJS` loads `1/1` startup + `1/1` client + `12/12` server scripts (`0` errors), `ProgressiveStages 3.2.1` loads `51` OOI stages, `ProgressiveSkills 1.0.0` loads `ooi:progression` (`50` definitions, `install_starter_pack = false`), `ProgressiveQuests 1.0.0` loads `40` chapters (`39` campaign + `Investigation Codex`), and `Quest Token API 1.0.0` + `Over Stars Content 1.0` initialize cleanly.
+- **Live Server/Client Stack:** `KubeJS` loads `1/1` startup + `1/1` client + `12/12` server scripts (`0` errors), `ProgressiveStages 3.2.1` loads `51` OOI stages, `ProgressiveSkills 1.0.0` loads `ooi:progression` (`74` definitions: `1` currency, `10` skills, `10` attribute trees, `10` skill perk trees, `43` rules; `install_starter_pack = false`), `ProgressiveQuests 1.0.0` loads `40` chapters (`39` campaign + `Investigation Codex`, `768` quests), and `Quest Token API 1.0.0` + `Over Stars Content 1.0` initialize cleanly.
 
 ### Phase 2 Verification (2026-12-15, Historical Snapshot Prior to FTB Removal)
 - **Static Audit (`tools/audit_pack.py`):** `0` hard errors across `244` JARs (`242` top-level `modId`s, `352` total providers including Jar-in-Jar, `240` `.pw.toml` indices + `4` custom pack overrides).

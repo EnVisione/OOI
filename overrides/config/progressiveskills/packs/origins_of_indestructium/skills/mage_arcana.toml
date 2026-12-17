@@ -4,7 +4,7 @@ schema_version = 2
 id = "ooi:mage_arcana"
 display = { key = "skill.ooi.mage_arcana", fallback = "Mage Conclave" }
 description = { key = "skill.ooi.mage_arcana.desc", fallback = "Mana reservoir expansion, spell potency, and rapid incantation tempo." }
-icon = { type = "item", value = "irons_spellbooks:iron_spell_book", fallback = "minecraft:book", alt = "Mage Conclave" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_mage.png", fallback = "minecraft:book", alt = "Mage Conclave" }
 max_level = 25
 enabled = true
 overflow = "bank"

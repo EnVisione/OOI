@@ -1,0 +1,88 @@
+schema_version = 2
+
+[tree]
+id = "ooi:expedition_mastery"
+display = { key = "tree.ooi.expedition_mastery", fallback = "Expedition" }
+description = { key = "tree.ooi.expedition_mastery.desc", fallback = "Long-range traversal, vaulting, and relic discovery." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_expedition.png", fallback = "minecraft:compass", alt = "Expedition" }
+enabled = true
+scope = "skill"
+bind = "ooi:expedition"
+currency = "ooi:skill_points"
+dependency_policy = "cascade_refund"
+
+[[nodes]]
+id = "ooi:expedition_mastery/pathfinder"
+display = { key = "node.ooi.expedition_mastery.pathfinder", fallback = "Pathfinder" }
+description = { key = "node.ooi.expedition_mastery.pathfinder.desc", fallback = "+5% Move Speed" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_expedition.png", fallback = "minecraft:compass", alt = "Pathfinder" }
+cost = 1
+row = 0
+col = 0
+requires = []
+requires_any = []
+min_level = { "ooi:expedition" = 1 }
+
+[[nodes.grants]]
+id = "ooi:expedition_mastery/pathfinder/grant"
+type = "attribute"
+attribute = "minecraft:generic.movement_speed"
+operation = "add_multiplied_base"
+value = 0.05
+
+[[nodes]]
+id = "ooi:expedition_mastery/featherweight"
+display = { key = "node.ooi.expedition_mastery.featherweight", fallback = "Featherweight" }
+description = { key = "node.ooi.expedition_mastery.featherweight.desc", fallback = "-20% Fall Damage" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_expedition.png", fallback = "minecraft:compass", alt = "Featherweight" }
+cost = 1
+row = 1
+col = 0
+requires = ["ooi:expedition_mastery/pathfinder"]
+requires_any = []
+min_level = { "ooi:expedition" = 3 }
+
+[[nodes.grants]]
+id = "ooi:expedition_mastery/featherweight/grant"
+type = "attribute"
+attribute = "minecraft:generic.safe_fall_distance"
+operation = "add_value"
+value = 2.0
+
+[[nodes]]
+id = "ooi:expedition_mastery/relic_hunter"
+display = { key = "node.ooi.expedition_mastery.relic_hunter", fallback = "Relic Hunter" }
+description = { key = "node.ooi.expedition_mastery.relic_hunter.desc", fallback = "+1.0 Luck" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_expedition.png", fallback = "minecraft:compass", alt = "Relic Hunter" }
+cost = 1
+row = 2
+col = 0
+requires = ["ooi:expedition_mastery/featherweight"]
+requires_any = []
+min_level = { "ooi:expedition" = 5 }
+
+[[nodes.grants]]
+id = "ooi:expedition_mastery/relic_hunter/grant"
+type = "attribute"
+attribute = "minecraft:generic.luck"
+operation = "add_value"
+value = 1.0
+
+[[nodes]]
+id = "ooi:expedition_mastery/worldstrider"
+display = { key = "node.ooi.expedition_mastery.worldstrider", fallback = "Worldstrider" }
+description = { key = "node.ooi.expedition_mastery.worldstrider.desc", fallback = "+0.5 Step Height" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_expedition.png", fallback = "minecraft:compass", alt = "Worldstrider" }
+cost = 2
+row = 3
+col = 0
+requires = ["ooi:expedition_mastery/relic_hunter"]
+requires_any = []
+min_level = { "ooi:expedition" = 8 }
+
+[[nodes.grants]]
+id = "ooi:expedition_mastery/worldstrider/grant"
+type = "attribute"
+attribute = "minecraft:generic.step_height"
+operation = "add_value"
+value = 0.5

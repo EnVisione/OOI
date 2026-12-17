@@ -4,7 +4,7 @@ schema_version = 2
 id = "ooi:shared_vitality"
 display = { key = "skill.ooi.shared_vitality", fallback = "Shared Vitality" }
 description = { key = "skill.ooi.shared_vitality.desc", fallback = "Core resilience, mobility, and relic capacity shared by all travelers." }
-icon = { type = "item", value = "minecraft:golden_apple", fallback = "minecraft:apple", alt = "Shared Vitality" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_vitality.png", fallback = "minecraft:golden_apple", alt = "Shared Vitality" }
 max_level = 25
 enabled = true
 overflow = "bank"

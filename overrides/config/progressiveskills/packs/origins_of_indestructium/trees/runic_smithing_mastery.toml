@@ -1,0 +1,88 @@
+schema_version = 2
+
+[tree]
+id = "ooi:runic_smithing_mastery"
+display = { key = "tree.ooi.runic_smithing_mastery", fallback = "Runic Smithing" }
+description = { key = "tree.ooi.runic_smithing_mastery.desc", fallback = "Reinforced alloys, forge resilience, and runic temper." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_smithing.png", fallback = "minecraft:anvil", alt = "Runic Smithing" }
+enabled = true
+scope = "skill"
+bind = "ooi:runic_smithing"
+currency = "ooi:skill_points"
+dependency_policy = "cascade_refund"
+
+[[nodes]]
+id = "ooi:runic_smithing_mastery/tempered_frame"
+display = { key = "node.ooi.runic_smithing_mastery.tempered_frame", fallback = "Tempered Frame" }
+description = { key = "node.ooi.runic_smithing_mastery.tempered_frame.desc", fallback = "+1.5 Armor" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_smithing.png", fallback = "minecraft:anvil", alt = "Tempered Frame" }
+cost = 1
+row = 0
+col = 0
+requires = []
+requires_any = []
+min_level = { "ooi:runic_smithing" = 1 }
+
+[[nodes.grants]]
+id = "ooi:runic_smithing_mastery/tempered_frame/grant"
+type = "attribute"
+attribute = "minecraft:generic.armor"
+operation = "add_value"
+value = 1.5
+
+[[nodes]]
+id = "ooi:runic_smithing_mastery/forge_resilience"
+display = { key = "node.ooi.runic_smithing_mastery.forge_resilience", fallback = "Forge Resilience" }
+description = { key = "node.ooi.runic_smithing_mastery.forge_resilience.desc", fallback = "+1.0 Armor Toughness" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_smithing.png", fallback = "minecraft:anvil", alt = "Forge Resilience" }
+cost = 1
+row = 1
+col = 0
+requires = ["ooi:runic_smithing_mastery/tempered_frame"]
+requires_any = []
+min_level = { "ooi:runic_smithing" = 3 }
+
+[[nodes.grants]]
+id = "ooi:runic_smithing_mastery/forge_resilience/grant"
+type = "attribute"
+attribute = "minecraft:generic.armor_toughness"
+operation = "add_value"
+value = 1.0
+
+[[nodes]]
+id = "ooi:runic_smithing_mastery/runic_polish"
+display = { key = "node.ooi.runic_smithing_mastery.runic_polish", fallback = "Runic Polish" }
+description = { key = "node.ooi.runic_smithing_mastery.runic_polish.desc", fallback = "+10% Knockback Resist" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_smithing.png", fallback = "minecraft:anvil", alt = "Runic Polish" }
+cost = 1
+row = 2
+col = 0
+requires = ["ooi:runic_smithing_mastery/forge_resilience"]
+requires_any = []
+min_level = { "ooi:runic_smithing" = 5 }
+
+[[nodes.grants]]
+id = "ooi:runic_smithing_mastery/runic_polish/grant"
+type = "attribute"
+attribute = "minecraft:generic.knockback_resistance"
+operation = "add_value"
+value = 0.1
+
+[[nodes]]
+id = "ooi:runic_smithing_mastery/masterwork_plate"
+display = { key = "node.ooi.runic_smithing_mastery.masterwork_plate", fallback = "Masterwork Plate" }
+description = { key = "node.ooi.runic_smithing_mastery.masterwork_plate.desc", fallback = "+3.0 Armor" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_smithing.png", fallback = "minecraft:anvil", alt = "Masterwork Plate" }
+cost = 2
+row = 3
+col = 0
+requires = ["ooi:runic_smithing_mastery/runic_polish"]
+requires_any = []
+min_level = { "ooi:runic_smithing" = 8 }
+
+[[nodes.grants]]
+id = "ooi:runic_smithing_mastery/masterwork_plate/grant"
+type = "attribute"
+attribute = "minecraft:generic.armor"
+operation = "add_value"
+value = 3.0

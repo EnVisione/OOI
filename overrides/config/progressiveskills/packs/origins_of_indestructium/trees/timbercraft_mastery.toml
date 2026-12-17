@@ -1,0 +1,88 @@
+schema_version = 2
+
+[tree]
+id = "ooi:timbercraft_mastery"
+display = { key = "tree.ooi.timbercraft_mastery", fallback = "Timbercraft" }
+description = { key = "tree.ooi.timbercraft_mastery.desc", fallback = "Forestry mastery, swift felling, and woodland stride." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_timber.png", fallback = "minecraft:iron_axe", alt = "Timbercraft" }
+enabled = true
+scope = "skill"
+bind = "ooi:timbercraft"
+currency = "ooi:skill_points"
+dependency_policy = "cascade_refund"
+
+[[nodes]]
+id = "ooi:timbercraft_mastery/keen_edge"
+display = { key = "node.ooi.timbercraft_mastery.keen_edge", fallback = "Keen Edge" }
+description = { key = "node.ooi.timbercraft_mastery.keen_edge.desc", fallback = "+6% Swing Speed" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_timber.png", fallback = "minecraft:iron_axe", alt = "Keen Edge" }
+cost = 1
+row = 0
+col = 0
+requires = []
+requires_any = []
+min_level = { "ooi:timbercraft" = 1 }
+
+[[nodes.grants]]
+id = "ooi:timbercraft_mastery/keen_edge/grant"
+type = "attribute"
+attribute = "minecraft:generic.attack_speed"
+operation = "add_multiplied_base"
+value = 0.06
+
+[[nodes]]
+id = "ooi:timbercraft_mastery/forest_stride"
+display = { key = "node.ooi.timbercraft_mastery.forest_stride", fallback = "Forest Stride" }
+description = { key = "node.ooi.timbercraft_mastery.forest_stride.desc", fallback = "+4% Move Speed" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_timber.png", fallback = "minecraft:iron_axe", alt = "Forest Stride" }
+cost = 1
+row = 1
+col = 0
+requires = ["ooi:timbercraft_mastery/keen_edge"]
+requires_any = []
+min_level = { "ooi:timbercraft" = 3 }
+
+[[nodes.grants]]
+id = "ooi:timbercraft_mastery/forest_stride/grant"
+type = "attribute"
+attribute = "minecraft:generic.movement_speed"
+operation = "add_multiplied_base"
+value = 0.04
+
+[[nodes]]
+id = "ooi:timbercraft_mastery/canopy_reach"
+display = { key = "node.ooi.timbercraft_mastery.canopy_reach", fallback = "Canopy Reach" }
+description = { key = "node.ooi.timbercraft_mastery.canopy_reach.desc", fallback = "+0.5 Block Reach" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_timber.png", fallback = "minecraft:iron_axe", alt = "Canopy Reach" }
+cost = 1
+row = 2
+col = 0
+requires = ["ooi:timbercraft_mastery/forest_stride"]
+requires_any = []
+min_level = { "ooi:timbercraft" = 5 }
+
+[[nodes.grants]]
+id = "ooi:timbercraft_mastery/canopy_reach/grant"
+type = "attribute"
+attribute = "minecraft:player.block_interaction_range"
+operation = "add_value"
+value = 0.5
+
+[[nodes]]
+id = "ooi:timbercraft_mastery/lumberjack_might"
+display = { key = "node.ooi.timbercraft_mastery.lumberjack_might", fallback = "Lumberjack Might" }
+description = { key = "node.ooi.timbercraft_mastery.lumberjack_might.desc", fallback = "+1.5 Melee Damage" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_timber.png", fallback = "minecraft:iron_axe", alt = "Lumberjack Might" }
+cost = 2
+row = 3
+col = 0
+requires = ["ooi:timbercraft_mastery/canopy_reach"]
+requires_any = []
+min_level = { "ooi:timbercraft" = 8 }
+
+[[nodes.grants]]
+id = "ooi:timbercraft_mastery/lumberjack_might/grant"
+type = "attribute"
+attribute = "minecraft:generic.attack_damage"
+operation = "add_value"
+value = 1.5

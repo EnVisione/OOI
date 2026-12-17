@@ -1,0 +1,202 @@
+schema_version = 2
+
+[tree]
+id = "ooi:attr_resilience"
+display = { key = "tree.ooi.attr_resilience", fallback = "Resilience" }
+description = { key = "tree.ooi.attr_resilience.desc", fallback = "+0.5 Armor Toughness / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_resilience.png", fallback = "minecraft:iron_chestplate", alt = "Resilience" }
+search_aliases = ["attribute"]
+enabled = true
+scope = "global"
+currency = "ooi:skill_points"
+dependency_policy = "cascade_refund"
+
+[[nodes]]
+id = "ooi:attr_resilience/rank_1"
+display = { key = "node.ooi.attr_resilience.rank_1", fallback = "Resilience 1" }
+description = { key = "node.ooi.attr_resilience.rank_1.desc", fallback = "+0.5 Armor Toughness / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_resilience.png", fallback = "minecraft:iron_chestplate", alt = "Resilience 1" }
+cost = 1
+row = 0
+col = 0
+requires = []
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_resilience/rank_1/grant"
+type = "attribute"
+attribute = "minecraft:generic.armor_toughness"
+operation = "add_value"
+value = 0.5
+
+[[nodes]]
+id = "ooi:attr_resilience/rank_2"
+display = { key = "node.ooi.attr_resilience.rank_2", fallback = "Resilience 2" }
+description = { key = "node.ooi.attr_resilience.rank_2.desc", fallback = "+0.5 Armor Toughness / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_resilience.png", fallback = "minecraft:iron_chestplate", alt = "Resilience 2" }
+cost = 1
+row = 1
+col = 0
+requires = ["ooi:attr_resilience/rank_1"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_resilience/rank_2/grant"
+type = "attribute"
+attribute = "minecraft:generic.armor_toughness"
+operation = "add_value"
+value = 0.5
+
+[[nodes]]
+id = "ooi:attr_resilience/rank_3"
+display = { key = "node.ooi.attr_resilience.rank_3", fallback = "Resilience 3" }
+description = { key = "node.ooi.attr_resilience.rank_3.desc", fallback = "+0.5 Armor Toughness / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_resilience.png", fallback = "minecraft:iron_chestplate", alt = "Resilience 3" }
+cost = 1
+row = 2
+col = 0
+requires = ["ooi:attr_resilience/rank_2"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_resilience/rank_3/grant"
+type = "attribute"
+attribute = "minecraft:generic.armor_toughness"
+operation = "add_value"
+value = 0.5
+
+[[nodes]]
+id = "ooi:attr_resilience/rank_4"
+display = { key = "node.ooi.attr_resilience.rank_4", fallback = "Resilience 4" }
+description = { key = "node.ooi.attr_resilience.rank_4.desc", fallback = "+0.5 Armor Toughness / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_resilience.png", fallback = "minecraft:iron_chestplate", alt = "Resilience 4" }
+cost = 1
+row = 3
+col = 0
+requires = ["ooi:attr_resilience/rank_3"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_resilience/rank_4/grant"
+type = "attribute"
+attribute = "minecraft:generic.armor_toughness"
+operation = "add_value"
+value = 0.5
+
+[[nodes]]
+id = "ooi:attr_resilience/rank_5"
+display = { key = "node.ooi.attr_resilience.rank_5", fallback = "Resilience 5" }
+description = { key = "node.ooi.attr_resilience.rank_5.desc", fallback = "+0.5 Armor Toughness / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_resilience.png", fallback = "minecraft:iron_chestplate", alt = "Resilience 5" }
+cost = 1
+row = 4
+col = 0
+requires = ["ooi:attr_resilience/rank_4"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_resilience/rank_5/grant"
+type = "attribute"
+attribute = "minecraft:generic.armor_toughness"
+operation = "add_value"
+value = 0.5
+
+[[nodes]]
+id = "ooi:attr_resilience/rank_6"
+display = { key = "node.ooi.attr_resilience.rank_6", fallback = "Resilience 6" }
+description = { key = "node.ooi.attr_resilience.rank_6.desc", fallback = "+0.5 Armor Toughness / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_resilience.png", fallback = "minecraft:iron_chestplate", alt = "Resilience 6" }
+cost = 1
+row = 5
+col = 0
+requires = ["ooi:attr_resilience/rank_5"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_resilience/rank_6/grant"
+type = "attribute"
+attribute = "minecraft:generic.armor_toughness"
+operation = "add_value"
+value = 0.5
+
+[[nodes]]
+id = "ooi:attr_resilience/rank_7"
+display = { key = "node.ooi.attr_resilience.rank_7", fallback = "Resilience 7" }
+description = { key = "node.ooi.attr_resilience.rank_7.desc", fallback = "+0.5 Armor Toughness / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_resilience.png", fallback = "minecraft:iron_chestplate", alt = "Resilience 7" }
+cost = 1
+row = 6
+col = 0
+requires = ["ooi:attr_resilience/rank_6"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_resilience/rank_7/grant"
+type = "attribute"
+attribute = "minecraft:generic.armor_toughness"
+operation = "add_value"
+value = 0.5
+
+[[nodes]]
+id = "ooi:attr_resilience/rank_8"
+display = { key = "node.ooi.attr_resilience.rank_8", fallback = "Resilience 8" }
+description = { key = "node.ooi.attr_resilience.rank_8.desc", fallback = "+0.5 Armor Toughness / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_resilience.png", fallback = "minecraft:iron_chestplate", alt = "Resilience 8" }
+cost = 1
+row = 7
+col = 0
+requires = ["ooi:attr_resilience/rank_7"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_resilience/rank_8/grant"
+type = "attribute"
+attribute = "minecraft:generic.armor_toughness"
+operation = "add_value"
+value = 0.5
+
+[[nodes]]
+id = "ooi:attr_resilience/rank_9"
+display = { key = "node.ooi.attr_resilience.rank_9", fallback = "Resilience 9" }
+description = { key = "node.ooi.attr_resilience.rank_9.desc", fallback = "+0.5 Armor Toughness / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_resilience.png", fallback = "minecraft:iron_chestplate", alt = "Resilience 9" }
+cost = 1
+row = 8
+col = 0
+requires = ["ooi:attr_resilience/rank_8"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_resilience/rank_9/grant"
+type = "attribute"
+attribute = "minecraft:generic.armor_toughness"
+operation = "add_value"
+value = 0.5
+
+[[nodes]]
+id = "ooi:attr_resilience/rank_10"
+display = { key = "node.ooi.attr_resilience.rank_10", fallback = "Resilience 10" }
+description = { key = "node.ooi.attr_resilience.rank_10.desc", fallback = "+0.5 Armor Toughness / rank" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/attr_resilience.png", fallback = "minecraft:iron_chestplate", alt = "Resilience 10" }
+cost = 1
+row = 9
+col = 0
+requires = ["ooi:attr_resilience/rank_9"]
+requires_any = []
+min_level = {}
+
+[[nodes.grants]]
+id = "ooi:attr_resilience/rank_10/grant"
+type = "attribute"
+attribute = "minecraft:generic.armor_toughness"
+operation = "add_value"
+value = 0.5

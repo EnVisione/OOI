@@ -1,0 +1,40 @@
+schema_version = 2
+
+[skill]
+id = "ooi:monster_hunting"
+display = { key = "skill.ooi.monster_hunting", fallback = "Monster Hunting" }
+description = { key = "skill.ooi.monster_hunting.desc", fallback = "Tracking predators, trophy strikes, and battle grit." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_hunting.png", fallback = "minecraft:diamond_sword", alt = "Monster Hunting" }
+max_level = 25
+enabled = true
+overflow = "bank"
+negative_xp_policy = "deny"
+
+[curve]
+type = "linear"
+base = 100
+step = 35
+rounding = "ceil"
+
+[[level_currency_awards]]
+id = "ooi:monster_hunting/level_points"
+amount_per_level = 1
+currency = "ooi:skill_points"
+award_basis = "lifetime_highest_level"
+award_scope = "character"
+
+[[xp_sources]]
+id = "ooi:monster_hunting/training"
+action = "custom"
+key = "ooi:monster_hunting_xp"
+amount = 40
+repeat_policy = "always"
+
+[[scaling]]
+id = "ooi:monster_hunting/scaling"
+type = "attribute"
+attribute = "minecraft:generic.attack_damage"
+operation = "add_value"
+per_level = 0.15
+from_level = 2
+to_level = 25

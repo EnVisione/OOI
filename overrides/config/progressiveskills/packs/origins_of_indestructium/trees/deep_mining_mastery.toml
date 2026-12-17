@@ -1,0 +1,88 @@
+schema_version = 2
+
+[tree]
+id = "ooi:deep_mining_mastery"
+display = { key = "tree.ooi.deep_mining_mastery", fallback = "Deep Mining" }
+description = { key = "tree.ooi.deep_mining_mastery.desc", fallback = "Subterranean excavation, ore sense, and tunnel haste." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_mining.png", fallback = "minecraft:diamond_pickaxe", alt = "Deep Mining" }
+enabled = true
+scope = "skill"
+bind = "ooi:deep_mining"
+currency = "ooi:skill_points"
+dependency_policy = "cascade_refund"
+
+[[nodes]]
+id = "ooi:deep_mining_mastery/vein_sense"
+display = { key = "node.ooi.deep_mining_mastery.vein_sense", fallback = "Vein Sense" }
+description = { key = "node.ooi.deep_mining_mastery.vein_sense.desc", fallback = "+8% Block Break Speed" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_mining.png", fallback = "minecraft:diamond_pickaxe", alt = "Vein Sense" }
+cost = 1
+row = 0
+col = 0
+requires = []
+requires_any = []
+min_level = { "ooi:deep_mining" = 1 }
+
+[[nodes.grants]]
+id = "ooi:deep_mining_mastery/vein_sense/grant"
+type = "attribute"
+attribute = "minecraft:player.block_break_speed"
+operation = "add_multiplied_base"
+value = 0.08
+
+[[nodes]]
+id = "ooi:deep_mining_mastery/haste_strike"
+display = { key = "node.ooi.deep_mining_mastery.haste_strike", fallback = "Haste Strike" }
+description = { key = "node.ooi.deep_mining_mastery.haste_strike.desc", fallback = "+0.5 Luck on Excavation" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_mining.png", fallback = "minecraft:diamond_pickaxe", alt = "Haste Strike" }
+cost = 1
+row = 1
+col = 0
+requires = ["ooi:deep_mining_mastery/vein_sense"]
+requires_any = []
+min_level = { "ooi:deep_mining" = 3 }
+
+[[nodes.grants]]
+id = "ooi:deep_mining_mastery/haste_strike/grant"
+type = "attribute"
+attribute = "minecraft:generic.luck"
+operation = "add_value"
+value = 0.5
+
+[[nodes]]
+id = "ooi:deep_mining_mastery/tunnel_vision"
+display = { key = "node.ooi.deep_mining_mastery.tunnel_vision", fallback = "Tunnel Vision" }
+description = { key = "node.ooi.deep_mining_mastery.tunnel_vision.desc", fallback = "+0.5 Block Reach" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_mining.png", fallback = "minecraft:diamond_pickaxe", alt = "Tunnel Vision" }
+cost = 1
+row = 2
+col = 0
+requires = ["ooi:deep_mining_mastery/haste_strike"]
+requires_any = []
+min_level = { "ooi:deep_mining" = 5 }
+
+[[nodes.grants]]
+id = "ooi:deep_mining_mastery/tunnel_vision/grant"
+type = "attribute"
+attribute = "minecraft:player.block_interaction_range"
+operation = "add_value"
+value = 0.5
+
+[[nodes]]
+id = "ooi:deep_mining_mastery/core_breaker"
+display = { key = "node.ooi.deep_mining_mastery.core_breaker", fallback = "Core Breaker" }
+description = { key = "node.ooi.deep_mining_mastery.core_breaker.desc", fallback = "+15% Block Break Speed" }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/skill_mining.png", fallback = "minecraft:diamond_pickaxe", alt = "Core Breaker" }
+cost = 2
+row = 3
+col = 0
+requires = ["ooi:deep_mining_mastery/tunnel_vision"]
+requires_any = []
+min_level = { "ooi:deep_mining" = 8 }
+
+[[nodes.grants]]
+id = "ooi:deep_mining_mastery/core_breaker/grant"
+type = "attribute"
+attribute = "minecraft:player.block_break_speed"
+operation = "add_multiplied_base"
+value = 0.15
