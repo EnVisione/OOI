@@ -2,8 +2,8 @@
   "objects": [
     {
       "children": [
-        "progressivequests:default/ftb/61faa6598dd00ad6",
-        "progressivequests:default/ftb/01ee4fcaa255cc9c",
+        "progressivequests:default/ooi/group_ways_of_the_mage",
+        "progressivequests:default/ooi/group_ways_of_the_knight",
         "progressivequests:default/ftb/651cce2990c46a52"
       ],
       "id": "progressivequests:default/ftb/0852356ba522c1eb",
@@ -12,7 +12,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter_group/0852356ba522c1eb/title"
-        }
+        },
+        "icon": "minecraft:nether_star"
       },
       "source": {
         "column": 0,
@@ -37,7 +38,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter_group/284bbcfa674d5f8a/title"
-        }
+        },
+        "icon": "minecraft:ender_eye"
       },
       "source": {
         "column": 0,
@@ -59,7 +61,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter_group/6b2535b944010482/title"
-        }
+        },
+        "icon": "create:cogwheel"
       },
       "source": {
         "column": 0,
@@ -104,7 +107,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter_group/1f4a8b9c0d2e3f41/title"
-        }
+        },
+        "icon": "minecraft:emerald"
       },
       "source": {
         "column": 0,
@@ -222,7 +226,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/5144c52fe7ceaff7/title"
-        }
+        },
+        "icon": "create:mechanical_arm"
       },
       "settings": {
         "hide_details_until_startable": {

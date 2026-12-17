@@ -1567,7 +1567,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/7534c671beed1dc4/title"
-        }
+        },
+        "icon": "minecraft:kelp"
       },
       "settings": {
         "consume_items": {
@@ -1771,7 +1772,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/1e58bdf05d8f18cc/title"
-        }
+        },
+        "icon": "minecraft:iron_chestplate"
       },
       "settings": {
         "hide_details_until_startable": {
@@ -2005,7 +2007,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/5feec11c65885da5/title"
-        }
+        },
+        "icon": "minecraft:cooked_beef"
       },
       "settings": {
         "consume_items": {
@@ -2258,7 +2261,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/65af49f0ed58d14b/title"
-        }
+        },
+        "icon": "minecraft:iron_sword"
       },
       "settings": {
         "consume_items": {
@@ -2543,7 +2547,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/5c875a7e88ad71ac/title"
-        }
+        },
+        "icon": "minecraft:iron_axe"
       },
       "settings": {
         "consume_items": {
@@ -2796,7 +2801,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/6f76154bb734a21f/title"
-        }
+        },
+        "icon": "minecraft:porkchop"
       },
       "settings": {
         "consume_items": {
@@ -3053,7 +3059,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/2fa0e3d694bab272/title"
-        }
+        },
+        "icon": "minecraft:campfire"
       },
       "source": {
         "column": 0,
@@ -3862,7 +3869,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/294c4732c7402a98/title"
-        }
+        },
+        "icon": "minecraft:compass"
       },
       "source": {
         "column": 0,

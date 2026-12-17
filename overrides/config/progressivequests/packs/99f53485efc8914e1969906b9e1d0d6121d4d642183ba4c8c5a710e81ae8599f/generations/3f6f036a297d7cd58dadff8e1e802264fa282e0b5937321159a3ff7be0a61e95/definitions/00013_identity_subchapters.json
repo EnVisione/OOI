@@ -1,0 +1,472 @@
+{
+  "objects": [
+    {
+      "id": "progressivequests:default/ooi/mage_foundations",
+      "type": "progressivequests:chapter",
+      "parent": "progressivequests:default/ooi/group_ways_of_the_mage",
+      "children": [
+        "progressivequests:default/ftb/7e0a20757b9f98c3",
+        "progressivequests:default/ftb/57df2d127220cdc6",
+        "progressivequests:default/ftb/221ec5dcd5d6f6a7",
+        "progressivequests:default/ftb/7e84fba63134ff3c",
+        "progressivequests:default/ftb/662f89225f3c4afd",
+        "progressivequests:default/ftb/42c3bb895536b0cc",
+        "progressivequests:default/ftb/426958b0ec6c505b",
+        "progressivequests:default/ftb/6bb8f5074c2e967b",
+        "progressivequests:default/ftb/4dc82d4c1c3bba22",
+        "progressivequests:default/ftb/7549bfef252e81c2",
+        "progressivequests:default/ftb/721fc43ec3e97e23",
+        "progressivequests:default/ftb/072234d0c8e1d17e",
+        "progressivequests:default/ftb/7c1e51ee0fea5e8c",
+        "progressivequests:default/ftb/65fef0e77ffffede",
+        "progressivequests:default/ftb/0d1af9b500c7b798",
+        "progressivequests:default/ftb/13ce514e8257ab65",
+        "progressivequests:default/ftb/155b8e4ff2548caf",
+        "progressivequests:default/ftb/2077490e84a96604",
+        "progressivequests:default/ftb/6852e334df55e23f",
+        "progressivequests:default/ftb/436ce472a51b36ec",
+        "progressivequests:default/ftb/37ac6cb46e569a56",
+        "progressivequests:default/ftb/7ffaef1a489511a1",
+        "progressivequests:default/ftb/14dc987cd30a3b60",
+        "progressivequests:default/ftb/0163679d2e1b5863",
+        "progressivequests:default/ftb/62aaf019e35bb45e",
+        "progressivequests:default/ftb/2a6a3a61408c46c2",
+        "progressivequests:default/ftb/680069d3624511fe",
+        "progressivequests:default/ftb/619f7b6c8380992c",
+        "progressivequests:default/ftb/7e995fd405a53691",
+        "progressivequests:default/ftb/05056ab62cd20cd7",
+        "progressivequests:default/ftb/1de94df3878c6dda",
+        "progressivequests:default/ftb/2325282d984df0b9",
+        "progressivequests:default/ftb/6d1436cd35c06d93",
+        "progressivequests:default/ftb/70c571487306886e",
+        "progressivequests:default/ftb/0f58c1901847f528",
+        "progressivequests:default/ftb/35f0f5ed5297ad27",
+        "progressivequests:default/ftb/3136e119fe21819e"
+      ],
+      "settings": {
+        "progression_mode": {
+          "value": "flexible"
+        }
+      },
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "icon": "irons_spellbooks:copper_spell_book",
+        "title": {
+          "key": "progressivequests:ooi/chapter/mage_foundations/title",
+          "fallback": "Mage Foundations"
+        },
+        "subtitle": {
+          "key": "progressivequests:ooi/chapter/mage_foundations/subtitle",
+          "fallback": "Core spellbooks, scroll crafting, inks, wizard robes, and arcane orbs."
+        }
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/fire_mage",
+      "type": "progressivequests:chapter",
+      "parent": "progressivequests:default/ooi/group_ways_of_the_mage",
+      "children": [
+        "progressivequests:default/ftb/3d4742eface6c43c",
+        "progressivequests:default/ftb/4e1edab245c53c8f",
+        "progressivequests:default/ftb/49977573bd33789d",
+        "progressivequests:default/ftb/49988cd9d788c009",
+        "progressivequests:default/ftb/6b139180c6733216",
+        "progressivequests:default/ftb/47e016a42c9ab051",
+        "progressivequests:default/ftb/599ee68d08eb499c",
+        "progressivequests:default/ftb/17ef7778766501d2",
+        "progressivequests:default/ftb/5a1d6fd1fc8ff69e",
+        "progressivequests:default/ftb/1caaa51858835244",
+        "progressivequests:default/ftb/1dd7f4b494b7b461",
+        "progressivequests:default/ftb/2f08fad691a71037",
+        "progressivequests:default/ftb/6720f74830914a4e",
+        "progressivequests:default/ftb/52288835eb26c44b",
+        "progressivequests:default/ftb/3af971628d64d571",
+        "progressivequests:default/ftb/24c8c2f67ad17c8d",
+        "progressivequests:default/ftb/4281179bdd85b8ac"
+      ],
+      "settings": {
+        "progression_mode": {
+          "value": "flexible"
+        }
+      },
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "icon": "irons_spellbooks:pyromancer_helmet",
+        "title": {
+          "key": "progressivequests:ooi/chapter/fire_mage/title",
+          "fallback": "Fire Mage"
+        },
+        "subtitle": {
+          "key": "progressivequests:ooi/chapter/fire_mage/subtitle",
+          "fallback": "Pyromancer robes, Fire Knight plate, pyrium staves, blaze tomes, and flame relics."
+        }
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/ice_mage",
+      "type": "progressivequests:chapter",
+      "parent": "progressivequests:default/ooi/group_ways_of_the_mage",
+      "children": [
+        "progressivequests:default/ftb/5b43ef8fd3703b56",
+        "progressivequests:default/ftb/5193fd7653a1a580",
+        "progressivequests:default/ftb/2b137bad8839c8aa",
+        "progressivequests:default/ftb/5e7f02507e94ebfe",
+        "progressivequests:default/ftb/6a2d3de5ae51e1fa",
+        "progressivequests:default/ftb/7a4c293b6c1bbb89",
+        "progressivequests:default/ftb/3cbaf7b27e9ca7c1",
+        "progressivequests:default/ftb/71668b8b1ced33f8",
+        "progressivequests:default/ftb/45b9c173c092b8fc",
+        "progressivequests:default/ftb/7c92303198df3e3b",
+        "progressivequests:default/ftb/59fd88eee1358b71",
+        "progressivequests:default/ftb/74ed9d45f06ba12b",
+        "progressivequests:default/ftb/07a86de1913049dd",
+        "progressivequests:default/ftb/17d790002839e851",
+        "progressivequests:default/ftb/559a2ea82aacf30b",
+        "progressivequests:default/ftb/5855feafff333345",
+        "progressivequests:default/ftb/29c864e142afb714"
+      ],
+      "settings": {
+        "progression_mode": {
+          "value": "flexible"
+        }
+      },
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "icon": "irons_spellbooks:cryomancer_helmet",
+        "title": {
+          "key": "progressivequests:ooi/chapter/ice_mage/title",
+          "fallback": "Ice Mage"
+        },
+        "subtitle": {
+          "key": "progressivequests:ooi/chapter/ice_mage/subtitle",
+          "fallback": "Cryomancer vestments, Ice Knight armor, frost staves, glacial hammers, and winter tomes."
+        }
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/lightning_mage",
+      "type": "progressivequests:chapter",
+      "parent": "progressivequests:default/ooi/group_ways_of_the_mage",
+      "children": [
+        "progressivequests:default/ftb/2a37c456670d38a0",
+        "progressivequests:default/ftb/43f25a33d1fc8457",
+        "progressivequests:default/ftb/56082f6d07bdb91f",
+        "progressivequests:default/ftb/7c6ef4f5ccceed1d",
+        "progressivequests:default/ftb/7f1ceb19d707b590",
+        "progressivequests:default/ftb/03e6b4e01c7d7007",
+        "progressivequests:default/ftb/2a0ad8ecc44809ae",
+        "progressivequests:default/ftb/2cefb59958ec164e",
+        "progressivequests:default/ftb/1eccb5c165cd4e70",
+        "progressivequests:default/ftb/4f212c7b2592900f",
+        "progressivequests:default/ftb/1e5fb15bc8716f27",
+        "progressivequests:default/ftb/00efbf6e3a9e5838",
+        "progressivequests:default/ftb/61c676fb937c967a",
+        "progressivequests:default/ftb/55f28ffde46c8380",
+        "progressivequests:default/ftb/005c8ddd453a4323"
+      ],
+      "settings": {
+        "progression_mode": {
+          "value": "flexible"
+        }
+      },
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "icon": "irons_spellbooks:electromancer_helmet",
+        "title": {
+          "key": "progressivequests:ooi/chapter/lightning_mage/title",
+          "fallback": "Lightning Mage"
+        },
+        "subtitle": {
+          "key": "progressivequests:ooi/chapter/lightning_mage/subtitle",
+          "fallback": "Electromancer gear, Lightning Knight plate, storm bidents, rods, and voltaic relics."
+        }
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/nature_mage",
+      "type": "progressivequests:chapter",
+      "parent": "progressivequests:default/ooi/group_ways_of_the_mage",
+      "children": [
+        "progressivequests:default/ftb/452fb3866087fe0a",
+        "progressivequests:default/ftb/6ac2397ff8c515f8",
+        "progressivequests:default/ftb/59abb3c3f0854abb",
+        "progressivequests:default/ftb/3a3378362acaaf82",
+        "progressivequests:default/ftb/3cfd63ec53ad3e42",
+        "progressivequests:default/ftb/1f0669fd6e4bfbe3",
+        "progressivequests:default/ftb/520e8a22928594d4",
+        "progressivequests:default/ftb/117153203081d6a6",
+        "progressivequests:default/ftb/2c5544a6d5c55b1f",
+        "progressivequests:default/ftb/33238764d33b87bb",
+        "progressivequests:default/ftb/485fbeeb12f49561",
+        "progressivequests:default/ftb/492b1fd07749d050",
+        "progressivequests:default/ftb/65319fa078cefc33",
+        "progressivequests:default/ftb/4b0123e344c9bc50",
+        "progressivequests:default/ftb/3435ae919078003c"
+      ],
+      "settings": {
+        "progression_mode": {
+          "value": "flexible"
+        }
+      },
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "icon": "irons_spellbooks:plagued_helmet",
+        "title": {
+          "key": "progressivequests:ooi/chapter/nature_mage/title",
+          "fallback": "Nature Mage"
+        },
+        "subtitle": {
+          "key": "progressivequests:ooi/chapter/nature_mage/subtitle",
+          "fallback": "Plagued robes, Nature Knight armor, druidic tomes, bloom staves, and verdant spears."
+        }
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/evocation_mage",
+      "type": "progressivequests:chapter",
+      "parent": "progressivequests:default/ooi/group_ways_of_the_mage",
+      "children": [
+        "progressivequests:default/ftb/3e8e998dc4e65b2d",
+        "progressivequests:default/ftb/76443b28ebb09ae9",
+        "progressivequests:default/ftb/013f515bd5bf96ed",
+        "progressivequests:default/ftb/470a111d928d1433",
+        "progressivequests:default/ftb/7db0b7a0aeb7a6b9",
+        "progressivequests:default/ftb/241e1cd1e3351cea",
+        "progressivequests:default/ftb/11def911ec1506dd",
+        "progressivequests:default/ftb/47a49186072d50ec",
+        "progressivequests:default/ftb/32c496fa11851ec4",
+        "progressivequests:default/ftb/5f9db5b6f94664a6",
+        "progressivequests:default/ftb/42a112d0319594a2",
+        "progressivequests:default/ftb/1f771f97e68996e4"
+      ],
+      "settings": {
+        "progression_mode": {
+          "value": "flexible"
+        }
+      },
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "icon": "irons_spellbooks:archevoker_helmet",
+        "title": {
+          "key": "progressivequests:ooi/chapter/evocation_mage/title",
+          "fallback": "Evocation Mage"
+        },
+        "subtitle": {
+          "key": "progressivequests:ooi/chapter/evocation_mage/subtitle",
+          "fallback": "Archevoker attire, Evocation Knight armor, twinblades, and invocation relics."
+        }
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/ender_mage",
+      "type": "progressivequests:chapter",
+      "parent": "progressivequests:default/ooi/group_ways_of_the_mage",
+      "children": [
+        "progressivequests:default/ftb/6d790b1557417c2e",
+        "progressivequests:default/ftb/2926bc55aa257a19",
+        "progressivequests:default/ftb/5072645a865a8fd3",
+        "progressivequests:default/ftb/2e3001f47acb113f",
+        "progressivequests:default/ftb/4c929e4f5507e898",
+        "progressivequests:default/ftb/5e6e22e8a2a20177",
+        "progressivequests:default/ftb/30f86d967ecf6ac9",
+        "progressivequests:default/ftb/5366177e9b43d70d",
+        "progressivequests:default/ftb/4c029f84a935c19e",
+        "progressivequests:default/ftb/2630a9f6dd8f202b",
+        "progressivequests:default/ftb/6597b2c3782e771c",
+        "progressivequests:default/ftb/3b0be4fc0b2479a5",
+        "progressivequests:default/ftb/1d98072d1b6a0e68",
+        "progressivequests:default/ftb/561156071e7976d4",
+        "progressivequests:default/ftb/180430b5fd4dc813"
+      ],
+      "settings": {
+        "progression_mode": {
+          "value": "flexible"
+        }
+      },
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "icon": "irons_spellbooks:shadowwalker_helmet",
+        "title": {
+          "key": "progressivequests:ooi/chapter/ender_mage/title",
+          "fallback": "Ender Mage"
+        },
+        "subtitle": {
+          "key": "progressivequests:ooi/chapter/ender_mage/subtitle",
+          "fallback": "Shadowwalker garments, Ender Mage plate, void staves, sickles, and dragonskin tomes."
+        }
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/abyssal_mage",
+      "type": "progressivequests:chapter",
+      "parent": "progressivequests:default/ooi/group_ways_of_the_mage",
+      "children": [
+        "progressivequests:default/ftb/7d550c099eb6409d",
+        "progressivequests:default/ftb/7cc6718e6388bbbd",
+        "progressivequests:default/ftb/16602854f8c44e9a",
+        "progressivequests:default/ftb/0db3e29c9985d4f0",
+        "progressivequests:default/ftb/4a51bad2d3ed19e3",
+        "progressivequests:default/ftb/7c1a7958b2252ce1",
+        "progressivequests:default/ftb/0efccd28a56efbda",
+        "progressivequests:default/ftb/77fc418a98f03bf5",
+        "progressivequests:default/ftb/02adfaee261186e0",
+        "progressivequests:default/ftb/7567bfe79b3bbd5d"
+      ],
+      "settings": {
+        "progression_mode": {
+          "value": "flexible"
+        }
+      },
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "icon": "cataclysm_spellbooks:abyssal_warlock_helmet",
+        "title": {
+          "key": "progressivequests:ooi/chapter/abyssal_mage/title",
+          "fallback": "Abyssal Mage"
+        },
+        "subtitle": {
+          "key": "progressivequests:ooi/chapter/abyssal_mage/subtitle",
+          "fallback": "Abyssal Warlock vestments, coral staves, Leviathan's Blessing, and deep-sea tomes."
+        }
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/group_ways_of_the_mage",
+      "type": "progressivequests:group",
+      "parent": "progressivequests:default/ftb/0852356ba522c1eb",
+      "children": [
+        "progressivequests:default/ooi/mage_foundations",
+        "progressivequests:default/ooi/fire_mage",
+        "progressivequests:default/ooi/ice_mage",
+        "progressivequests:default/ooi/lightning_mage",
+        "progressivequests:default/ooi/nature_mage",
+        "progressivequests:default/ooi/evocation_mage",
+        "progressivequests:default/ooi/ender_mage",
+        "progressivequests:default/ooi/abyssal_mage"
+      ],
+      "properties": {
+        "icon": "irons_spellbooks:netherite_spell_book",
+        "title": {
+          "key": "progressivequests:ooi/group/ways_of_the_mage/title",
+          "fallback": "Ways of the Mage"
+        }
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/knight_foundations",
+      "type": "progressivequests:chapter",
+      "parent": "progressivequests:default/ooi/group_ways_of_the_knight",
+      "children": [
+        "progressivequests:default/ftb/51b6ed7869f8f80d",
+        "progressivequests:default/ftb/7eada462b32668dd",
+        "progressivequests:default/ftb/3cf39dbcadf0cccb",
+        "progressivequests:default/ftb/2d664c2184e2cd0b",
+        "progressivequests:default/ftb/2b6ab37e6f3d8c1a",
+        "progressivequests:default/ftb/2b17d03731256d52",
+        "progressivequests:default/ftb/40249ac4f89ded67",
+        "progressivequests:default/ftb/0cf84969b01d9c67",
+        "progressivequests:default/ftb/41bf6f0ff6a53def",
+        "progressivequests:default/ftb/271d3d5f0b3e4220",
+        "progressivequests:default/ftb/503d94ccd7858bb6",
+        "progressivequests:default/ftb/1172aa4e8a272b68",
+        "progressivequests:default/ftb/42518930d8ec98a8",
+        "progressivequests:default/ftb/03d0e9f88ded3cc8",
+        "progressivequests:default/ftb/6d46aa4f5f34536b",
+        "progressivequests:default/ftb/540ac4da5893a833",
+        "progressivequests:default/ftb/42222bb1eebbe158",
+        "progressivequests:default/ftb/42ed03f1aada1d03"
+      ],
+      "settings": {
+        "progression_mode": {
+          "value": "flexible"
+        }
+      },
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "icon": "minecraft:shield",
+        "title": {
+          "key": "progressivequests:ooi/chapter/knight_foundations/title",
+          "fallback": "Knight Foundations"
+        },
+        "subtitle": {
+          "key": "progressivequests:ooi/chapter/knight_foundations/subtitle",
+          "fallback": "Shields, Diamond & Netherite gear, Runic weapons, KnightLib Grail, and Epic Fight mastery."
+        }
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/armageddon_knights",
+      "type": "progressivequests:chapter",
+      "parent": "progressivequests:default/ooi/group_ways_of_the_knight",
+      "children": [
+        "progressivequests:default/ftb/7c824548616ce9f8",
+        "progressivequests:default/ftb/6a304819f7b8ecad",
+        "progressivequests:default/ftb/066fd856280e1e7e",
+        "progressivequests:default/ftb/741e63371d72b71c",
+        "progressivequests:default/ftb/7f9eaff5f50cc69c",
+        "progressivequests:default/ftb/20b003ed256d4ba7",
+        "progressivequests:default/ftb/09d0e20b7c9bd830",
+        "progressivequests:default/ftb/17e14c39ab177128",
+        "progressivequests:default/ftb/602ef7318a166019",
+        "progressivequests:default/ftb/1b577691c4f86f42",
+        "progressivequests:default/ftb/5a297b7adc733169",
+        "progressivequests:default/ftb/79abe954c2109999",
+        "progressivequests:default/ftb/6c832963bc5e2f24",
+        "progressivequests:default/ftb/541023dcd2e54f1f",
+        "progressivequests:default/ftb/42f152c2cda3f8a3",
+        "progressivequests:default/ftb/76be9dff4ddd686e",
+        "progressivequests:default/ftb/0e9fc13557cc43b3",
+        "progressivequests:default/ftb/72fd2f9405c2f0fa",
+        "progressivequests:default/ftb/2b499567c4cd48ed",
+        "progressivequests:default/ftb/74db141c2eacb2d2",
+        "progressivequests:default/ftb/2f31358f0d7094f9",
+        "progressivequests:default/ftb/35e74b88f9efd5b2",
+        "progressivequests:default/ftb/7e942ab10812231e",
+        "progressivequests:default/ftb/7ce7bdce773a3a19"
+      ],
+      "settings": {
+        "progression_mode": {
+          "value": "flexible"
+        }
+      },
+      "properties": {
+        "default_hide_dependency_lines": false,
+        "default_quest_size": 24,
+        "icon": "armageddon_mod:helionite_armor_helmet",
+        "title": {
+          "key": "progressivequests:ooi/chapter/armageddon_knights/title",
+          "fallback": "Armageddon Knight Sets"
+        },
+        "subtitle": {
+          "key": "progressivequests:ooi/chapter/armageddon_knights/subtitle",
+          "fallback": "Elvenite, Voiderite, Calamitous, Bloody, and Helionite warrior arms and armor."
+        }
+      }
+    },
+    {
+      "id": "progressivequests:default/ooi/group_ways_of_the_knight",
+      "type": "progressivequests:group",
+      "parent": "progressivequests:default/ftb/0852356ba522c1eb",
+      "children": [
+        "progressivequests:default/ooi/knight_foundations",
+        "progressivequests:default/ooi/armageddon_knights"
+      ],
+      "properties": {
+        "icon": "simplyswords:iron_warglaive",
+        "title": {
+          "key": "progressivequests:ooi/group/ways_of_the_knight/title",
+          "fallback": "Ways of the Knight"
+        }
+      }
+    }
+  ]
+}

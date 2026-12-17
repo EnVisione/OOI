@@ -5,10 +5,10 @@
         "progressivequests:default/ftb/2077490e84a96604"
       ],
       "id": "progressivequests:default/ftb/6852e334df55e23f",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/mage_foundations",
       "properties": {
-        "x": 168,
-        "y": 14
+        "x": 160,
+        "y": -160
       },
       "source": {
         "column": 0,
@@ -38,10 +38,10 @@
     },
     {
       "id": "progressivequests:default/ftb/4e1edab245c53c8f",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/fire_mage",
       "properties": {
-        "x": 336,
-        "y": -238
+        "x": -140,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -52,7 +52,10 @@
       "tasks": [
         "progressivequests:default/ftb/3a98695a63d832ee"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/599ee68d08eb499c"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/3a98695a63d832ee",
@@ -71,10 +74,10 @@
     },
     {
       "id": "progressivequests:default/ftb/49977573bd33789d",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/fire_mage",
       "properties": {
-        "x": 336,
-        "y": -210
+        "x": -140,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -85,7 +88,10 @@
       "tasks": [
         "progressivequests:default/ftb/1d27926f42f33232"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/4e1edab245c53c8f"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/1d27926f42f33232",
@@ -104,10 +110,10 @@
     },
     {
       "id": "progressivequests:default/ftb/49988cd9d788c009",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/fire_mage",
       "properties": {
-        "x": 336,
-        "y": -182
+        "x": -140,
+        "y": 88
       },
       "source": {
         "column": 0,
@@ -118,7 +124,10 @@
       "tasks": [
         "progressivequests:default/ftb/07342a9ae148b44b"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/49977573bd33789d"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/07342a9ae148b44b",
@@ -137,10 +146,10 @@
     },
     {
       "id": "progressivequests:default/ftb/6b139180c6733216",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/fire_mage",
       "properties": {
-        "x": 336,
-        "y": -154
+        "x": -140,
+        "y": 152
       },
       "source": {
         "column": 0,
@@ -151,7 +160,10 @@
       "tasks": [
         "progressivequests:default/ftb/695ae2b4795eeb27"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/49988cd9d788c009"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/695ae2b4795eeb27",
@@ -170,10 +182,10 @@
     },
     {
       "id": "progressivequests:default/ftb/47e016a42c9ab051",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/fire_mage",
       "properties": {
-        "x": 364,
-        "y": -238
+        "x": -38,
+        "y": 88
       },
       "source": {
         "column": 0,
@@ -184,7 +196,10 @@
       "tasks": [
         "progressivequests:default/ftb/0922e5c24a39744c"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/4281179bdd85b8ac"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/0922e5c24a39744c",
@@ -203,10 +218,10 @@
     },
     {
       "id": "progressivequests:default/ftb/599ee68d08eb499c",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/fire_mage",
       "properties": {
-        "x": 392,
-        "y": -238
+        "x": 0,
+        "y": -140
       },
       "source": {
         "column": 0,
@@ -236,10 +251,10 @@
     },
     {
       "id": "progressivequests:default/ftb/17ef7778766501d2",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/fire_mage",
       "properties": {
-        "x": 364,
-        "y": -182
+        "x": -38,
+        "y": 152
       },
       "source": {
         "column": 0,
@@ -250,7 +265,10 @@
       "tasks": [
         "progressivequests:default/ftb/72fc92ae0732b8b1"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/47e016a42c9ab051"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/72fc92ae0732b8b1",
@@ -269,10 +287,10 @@
     },
     {
       "id": "progressivequests:default/ftb/5a1d6fd1fc8ff69e",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/fire_mage",
       "properties": {
-        "x": 392,
-        "y": -154
+        "x": 38,
+        "y": 88
       },
       "source": {
         "column": 0,
@@ -283,7 +301,10 @@
       "tasks": [
         "progressivequests:default/ftb/130b2698145c7f6e"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/52288835eb26c44b"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/130b2698145c7f6e",
@@ -302,10 +323,10 @@
     },
     {
       "id": "progressivequests:default/ftb/1caaa51858835244",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/fire_mage",
       "properties": {
-        "x": 308,
-        "y": -238
+        "x": 140,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -316,7 +337,10 @@
       "tasks": [
         "progressivequests:default/ftb/4acd073ff1f4d20d"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/599ee68d08eb499c"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/4acd073ff1f4d20d",
@@ -335,10 +359,10 @@
     },
     {
       "id": "progressivequests:default/ftb/1dd7f4b494b7b461",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/fire_mage",
       "properties": {
-        "x": 308,
-        "y": -210
+        "x": 140,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -349,7 +373,10 @@
       "tasks": [
         "progressivequests:default/ftb/3d7d8f0cff89e663"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/1caaa51858835244"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/3d7d8f0cff89e663",
@@ -368,10 +395,10 @@
     },
     {
       "id": "progressivequests:default/ftb/2f08fad691a71037",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/fire_mage",
       "properties": {
-        "x": 308,
-        "y": -182
+        "x": 140,
+        "y": 88
       },
       "source": {
         "column": 0,
@@ -382,7 +409,10 @@
       "tasks": [
         "progressivequests:default/ftb/52632f30ceb8d761"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/1dd7f4b494b7b461"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/52632f30ceb8d761",
@@ -401,10 +431,10 @@
     },
     {
       "id": "progressivequests:default/ftb/6720f74830914a4e",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/fire_mage",
       "properties": {
-        "x": 308,
-        "y": -154
+        "x": 140,
+        "y": 152
       },
       "source": {
         "column": 0,
@@ -415,7 +445,10 @@
       "tasks": [
         "progressivequests:default/ftb/4834438070232c36"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/2f08fad691a71037"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/4834438070232c36",
@@ -434,10 +467,10 @@
     },
     {
       "id": "progressivequests:default/ftb/43f25a33d1fc8457",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/lightning_mage",
       "properties": {
-        "x": 364,
-        "y": -98
+        "x": -140,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -448,7 +481,10 @@
       "tasks": [
         "progressivequests:default/ftb/4a65589e8a8a5bff"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/61c676fb937c967a"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/4a65589e8a8a5bff",
@@ -467,10 +503,10 @@
     },
     {
       "id": "progressivequests:default/ftb/56082f6d07bdb91f",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/lightning_mage",
       "properties": {
-        "x": 364,
-        "y": -70
+        "x": -140,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -481,7 +517,10 @@
       "tasks": [
         "progressivequests:default/ftb/7de3a9af9f32d14c"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/43f25a33d1fc8457"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/7de3a9af9f32d14c",
@@ -500,10 +539,10 @@
     },
     {
       "id": "progressivequests:default/ftb/7c6ef4f5ccceed1d",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/lightning_mage",
       "properties": {
-        "x": 364,
-        "y": -42
+        "x": -140,
+        "y": 88
       },
       "source": {
         "column": 0,
@@ -514,7 +553,10 @@
       "tasks": [
         "progressivequests:default/ftb/242b3e4fb2ac8e14"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/56082f6d07bdb91f"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/242b3e4fb2ac8e14",
@@ -533,10 +575,10 @@
     },
     {
       "id": "progressivequests:default/ftb/7f1ceb19d707b590",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/lightning_mage",
       "properties": {
-        "x": 364,
-        "y": -14
+        "x": -140,
+        "y": 152
       },
       "source": {
         "column": 0,
@@ -547,7 +589,10 @@
       "tasks": [
         "progressivequests:default/ftb/605adbf8c49c0a20"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/7c6ef4f5ccceed1d"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/605adbf8c49c0a20",
@@ -566,10 +611,10 @@
     },
     {
       "id": "progressivequests:default/ftb/03e6b4e01c7d7007",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/lightning_mage",
       "properties": {
-        "x": 336,
-        "y": -98
+        "x": 140,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -580,7 +625,10 @@
       "tasks": [
         "progressivequests:default/ftb/18b804a547a66d15"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/61c676fb937c967a"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/18b804a547a66d15",
@@ -599,10 +647,10 @@
     },
     {
       "id": "progressivequests:default/ftb/2a0ad8ecc44809ae",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/lightning_mage",
       "properties": {
-        "x": 336,
-        "y": -70
+        "x": 140,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -613,7 +661,10 @@
       "tasks": [
         "progressivequests:default/ftb/35180c947cdcb678"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/03e6b4e01c7d7007"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/35180c947cdcb678",
@@ -632,10 +683,10 @@
     },
     {
       "id": "progressivequests:default/ftb/2cefb59958ec164e",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/lightning_mage",
       "properties": {
-        "x": 336,
-        "y": -42
+        "x": 140,
+        "y": 88
       },
       "source": {
         "column": 0,
@@ -646,7 +697,10 @@
       "tasks": [
         "progressivequests:default/ftb/3f7fedab49daf055"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/2a0ad8ecc44809ae"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/3f7fedab49daf055",
@@ -665,10 +719,10 @@
     },
     {
       "id": "progressivequests:default/ftb/1eccb5c165cd4e70",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/lightning_mage",
       "properties": {
-        "x": 336,
-        "y": -14
+        "x": 140,
+        "y": 152
       },
       "source": {
         "column": 0,
@@ -679,7 +733,10 @@
       "tasks": [
         "progressivequests:default/ftb/71c041ab52817cee"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/2cefb59958ec164e"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/71c041ab52817cee",
@@ -698,10 +755,10 @@
     },
     {
       "id": "progressivequests:default/ftb/4f212c7b2592900f",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/lightning_mage",
       "properties": {
-        "x": 392,
-        "y": -98
+        "x": -38,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -712,7 +769,10 @@
       "tasks": [
         "progressivequests:default/ftb/1951ffce9e7c4576"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/55f28ffde46c8380"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/1951ffce9e7c4576",
@@ -731,10 +791,10 @@
     },
     {
       "id": "progressivequests:default/ftb/1e5fb15bc8716f27",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/lightning_mage",
       "properties": {
-        "x": 406,
-        "y": -70
+        "x": -38,
+        "y": 88
       },
       "source": {
         "column": 0,
@@ -745,7 +805,10 @@
       "tasks": [
         "progressivequests:default/ftb/5ee22609b7bd2fb1"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/4f212c7b2592900f"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/5ee22609b7bd2fb1",
@@ -764,10 +827,10 @@
     },
     {
       "id": "progressivequests:default/ftb/52288835eb26c44b",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/fire_mage",
       "properties": {
-        "x": 420,
-        "y": -182
+        "x": 38,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -778,7 +841,10 @@
       "tasks": [
         "progressivequests:default/ftb/29a7152334610ef1"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/3af971628d64d571"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/29a7152334610ef1",
@@ -797,10 +863,10 @@
     },
     {
       "id": "progressivequests:default/ftb/00efbf6e3a9e5838",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/lightning_mage",
       "properties": {
-        "x": 392,
-        "y": -28
+        "x": 38,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -811,7 +877,10 @@
       "tasks": [
         "progressivequests:default/ftb/34f171604ee1f1fd"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/005c8ddd453a4323"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/34f171604ee1f1fd",
@@ -830,10 +899,10 @@
     },
     {
       "id": "progressivequests:default/ftb/61c676fb937c967a",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/lightning_mage",
       "properties": {
-        "x": 420,
-        "y": -28
+        "x": 0,
+        "y": -140
       },
       "source": {
         "column": 0,
@@ -863,10 +932,10 @@
     },
     {
       "id": "progressivequests:default/ftb/76443b28ebb09ae9",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/evocation_mage",
       "properties": {
-        "x": 490,
-        "y": -224
+        "x": -140,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -877,7 +946,10 @@
       "tasks": [
         "progressivequests:default/ftb/4c7d809f495fd322"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/42a112d0319594a2"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/4c7d809f495fd322",
@@ -896,10 +968,10 @@
     },
     {
       "id": "progressivequests:default/ftb/013f515bd5bf96ed",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/evocation_mage",
       "properties": {
-        "x": 490,
-        "y": -196
+        "x": -140,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -910,7 +982,10 @@
       "tasks": [
         "progressivequests:default/ftb/770046d9d0a5c7f6"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/76443b28ebb09ae9"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/770046d9d0a5c7f6",
@@ -929,10 +1004,10 @@
     },
     {
       "id": "progressivequests:default/ftb/470a111d928d1433",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/evocation_mage",
       "properties": {
-        "x": 490,
-        "y": -168
+        "x": -140,
+        "y": 88
       },
       "source": {
         "column": 0,
@@ -943,7 +1018,10 @@
       "tasks": [
         "progressivequests:default/ftb/508859ab29031916"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/013f515bd5bf96ed"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/508859ab29031916",
@@ -962,10 +1040,10 @@
     },
     {
       "id": "progressivequests:default/ftb/7db0b7a0aeb7a6b9",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/evocation_mage",
       "properties": {
-        "x": 490,
-        "y": -140
+        "x": -140,
+        "y": 152
       },
       "source": {
         "column": 0,
@@ -976,7 +1054,10 @@
       "tasks": [
         "progressivequests:default/ftb/6e5b21ea966cb0ec"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/470a111d928d1433"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/6e5b21ea966cb0ec",
@@ -995,10 +1076,10 @@
     },
     {
       "id": "progressivequests:default/ftb/241e1cd1e3351cea",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/evocation_mage",
       "properties": {
-        "x": 518,
-        "y": -224
+        "x": 140,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -1009,7 +1090,10 @@
       "tasks": [
         "progressivequests:default/ftb/3e53abfcdf2e6fb0"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/42a112d0319594a2"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/3e53abfcdf2e6fb0",
@@ -1028,10 +1112,10 @@
     },
     {
       "id": "progressivequests:default/ftb/11def911ec1506dd",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/evocation_mage",
       "properties": {
-        "x": 518,
-        "y": -196
+        "x": 140,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -1042,7 +1126,10 @@
       "tasks": [
         "progressivequests:default/ftb/29e7df30626796b1"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/241e1cd1e3351cea"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/29e7df30626796b1",
@@ -1061,10 +1148,10 @@
     },
     {
       "id": "progressivequests:default/ftb/47a49186072d50ec",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/evocation_mage",
       "properties": {
-        "x": 518,
-        "y": -168
+        "x": 140,
+        "y": 88
       },
       "source": {
         "column": 0,
@@ -1075,7 +1162,10 @@
       "tasks": [
         "progressivequests:default/ftb/476901fc16761ed2"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/11def911ec1506dd"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/476901fc16761ed2",
@@ -1094,10 +1184,10 @@
     },
     {
       "id": "progressivequests:default/ftb/32c496fa11851ec4",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/evocation_mage",
       "properties": {
-        "x": 518,
-        "y": -140
+        "x": 140,
+        "y": 152
       },
       "source": {
         "column": 0,
@@ -1108,7 +1198,10 @@
       "tasks": [
         "progressivequests:default/ftb/67843df2c725eaea"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/47a49186072d50ec"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/67843df2c725eaea",
@@ -1127,10 +1220,10 @@
     },
     {
       "id": "progressivequests:default/ftb/5f9db5b6f94664a6",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/evocation_mage",
       "properties": {
-        "x": 546,
-        "y": -224
+        "x": 0,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -1141,7 +1234,10 @@
       "tasks": [
         "progressivequests:default/ftb/2d85de5a4e69c284"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/1f771f97e68996e4"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/2d85de5a4e69c284",
@@ -1160,10 +1256,10 @@
     },
     {
       "id": "progressivequests:default/ftb/42a112d0319594a2",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/evocation_mage",
       "properties": {
-        "x": 560,
-        "y": -168
+        "x": 0,
+        "y": -140
       },
       "source": {
         "column": 0,
@@ -1193,10 +1289,10 @@
     },
     {
       "id": "progressivequests:default/ftb/3af971628d64d571",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/fire_mage",
       "properties": {
-        "x": 420,
-        "y": -224
+        "x": 38,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -1207,7 +1303,10 @@
       "tasks": [
         "progressivequests:default/ftb/64251bfb4d73a1ef"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/599ee68d08eb499c"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/64251bfb4d73a1ef",
@@ -1226,10 +1325,10 @@
     },
     {
       "id": "progressivequests:default/ftb/5193fd7653a1a580",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ice_mage",
       "properties": {
-        "x": 602,
-        "y": -70
+        "x": -38,
+        "y": 88
       },
       "source": {
         "column": 0,
@@ -1240,7 +1339,10 @@
       "tasks": [
         "progressivequests:default/ftb/0d04aac5bc7bf4bf"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/29c864e142afb714"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/0d04aac5bc7bf4bf",
@@ -1259,10 +1361,10 @@
     },
     {
       "id": "progressivequests:default/ftb/2b137bad8839c8aa",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ice_mage",
       "properties": {
-        "x": 574,
-        "y": -56
+        "x": 38,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -1273,7 +1375,10 @@
       "tasks": [
         "progressivequests:default/ftb/0cde5b4c71d03856"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/74ed9d45f06ba12b"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/0cde5b4c71d03856",
@@ -1292,10 +1397,10 @@
     },
     {
       "id": "progressivequests:default/ftb/5e7f02507e94ebfe",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ice_mage",
       "properties": {
-        "x": 518,
-        "y": -70
+        "x": -140,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -1306,7 +1411,10 @@
       "tasks": [
         "progressivequests:default/ftb/1dadf7815f0eab45"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/74ed9d45f06ba12b"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/1dadf7815f0eab45",
@@ -1325,10 +1433,10 @@
     },
     {
       "id": "progressivequests:default/ftb/6a2d3de5ae51e1fa",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ice_mage",
       "properties": {
-        "x": 518,
-        "y": -42
+        "x": -140,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -1339,7 +1447,10 @@
       "tasks": [
         "progressivequests:default/ftb/07d2059e0823c5bb"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/5e7f02507e94ebfe"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/07d2059e0823c5bb",
@@ -1358,10 +1469,10 @@
     },
     {
       "id": "progressivequests:default/ftb/7a4c293b6c1bbb89",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ice_mage",
       "properties": {
-        "x": 518,
-        "y": -14
+        "x": -140,
+        "y": 88
       },
       "source": {
         "column": 0,
@@ -1372,7 +1483,10 @@
       "tasks": [
         "progressivequests:default/ftb/026e1feac294e287"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/6a2d3de5ae51e1fa"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/026e1feac294e287",
@@ -1391,10 +1505,10 @@
     },
     {
       "id": "progressivequests:default/ftb/3cbaf7b27e9ca7c1",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ice_mage",
       "properties": {
-        "x": 518,
-        "y": 14
+        "x": -140,
+        "y": 152
       },
       "source": {
         "column": 0,
@@ -1405,7 +1519,10 @@
       "tasks": [
         "progressivequests:default/ftb/72b13de08d2e9d64"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/7a4c293b6c1bbb89"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/72b13de08d2e9d64",
@@ -1424,10 +1541,10 @@
     },
     {
       "id": "progressivequests:default/ftb/71668b8b1ced33f8",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ice_mage",
       "properties": {
-        "x": 546,
-        "y": -70
+        "x": 140,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -1438,7 +1555,10 @@
       "tasks": [
         "progressivequests:default/ftb/1ef0d57a30809ce5"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/74ed9d45f06ba12b"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/1ef0d57a30809ce5",
@@ -1457,10 +1577,10 @@
     },
     {
       "id": "progressivequests:default/ftb/45b9c173c092b8fc",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ice_mage",
       "properties": {
-        "x": 546,
-        "y": -42
+        "x": 140,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -1471,7 +1591,10 @@
       "tasks": [
         "progressivequests:default/ftb/727e51443e76ea4b"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/71668b8b1ced33f8"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/727e51443e76ea4b",
@@ -1490,10 +1613,10 @@
     },
     {
       "id": "progressivequests:default/ftb/7c92303198df3e3b",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ice_mage",
       "properties": {
-        "x": 546,
-        "y": -14
+        "x": 140,
+        "y": 88
       },
       "source": {
         "column": 0,
@@ -1504,7 +1627,10 @@
       "tasks": [
         "progressivequests:default/ftb/55ab9c46a9d51868"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/45b9c173c092b8fc"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/55ab9c46a9d51868",
@@ -1523,10 +1649,10 @@
     },
     {
       "id": "progressivequests:default/ftb/59fd88eee1358b71",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ice_mage",
       "properties": {
-        "x": 546,
-        "y": 14
+        "x": 140,
+        "y": 152
       },
       "source": {
         "column": 0,
@@ -1537,7 +1663,10 @@
       "tasks": [
         "progressivequests:default/ftb/29bc7895233eb8d6"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/7c92303198df3e3b"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/29bc7895233eb8d6",
@@ -1556,10 +1685,10 @@
     },
     {
       "id": "progressivequests:default/ftb/74ed9d45f06ba12b",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ice_mage",
       "properties": {
-        "x": 588,
-        "y": -28
+        "x": 0,
+        "y": -140
       },
       "source": {
         "column": 0,
@@ -1589,10 +1718,10 @@
     },
     {
       "id": "progressivequests:default/ftb/07a86de1913049dd",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ice_mage",
       "properties": {
-        "x": 588,
-        "y": 0
+        "x": 38,
+        "y": 88
       },
       "source": {
         "column": 0,
@@ -1603,7 +1732,10 @@
       "tasks": [
         "progressivequests:default/ftb/39c89ce53eb2e9c0"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/17d790002839e851"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/39c89ce53eb2e9c0",
@@ -1622,10 +1754,10 @@
     },
     {
       "id": "progressivequests:default/ftb/17d790002839e851",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ice_mage",
       "properties": {
-        "x": 616,
-        "y": -28
+        "x": 38,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -1636,7 +1768,10 @@
       "tasks": [
         "progressivequests:default/ftb/2c4d25316e616630"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/2b137bad8839c8aa"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/2c4d25316e616630",
@@ -1655,10 +1790,10 @@
     },
     {
       "id": "progressivequests:default/ftb/559a2ea82aacf30b",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ice_mage",
       "properties": {
-        "x": 616,
-        "y": 14
+        "x": -38,
+        "y": 152
       },
       "source": {
         "column": 0,
@@ -1669,7 +1804,10 @@
       "tasks": [
         "progressivequests:default/ftb/02d12f7bc128e465"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/5193fd7653a1a580"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/02d12f7bc128e465",
@@ -1688,10 +1826,10 @@
     },
     {
       "id": "progressivequests:default/ftb/2926bc55aa257a19",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ender_mage",
       "properties": {
-        "x": 644,
-        "y": -224
+        "x": -140,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -1702,7 +1840,10 @@
       "tasks": [
         "progressivequests:default/ftb/044faaf8a5b92101"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/1d98072d1b6a0e68"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/044faaf8a5b92101",
@@ -1721,10 +1862,10 @@
     },
     {
       "id": "progressivequests:default/ftb/5072645a865a8fd3",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ender_mage",
       "properties": {
-        "x": 644,
-        "y": -196
+        "x": -140,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -1735,7 +1876,10 @@
       "tasks": [
         "progressivequests:default/ftb/3bcc289965eda781"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/2926bc55aa257a19"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/3bcc289965eda781",
@@ -1754,10 +1898,10 @@
     },
     {
       "id": "progressivequests:default/ftb/2e3001f47acb113f",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ender_mage",
       "properties": {
-        "x": 644,
-        "y": -168
+        "x": -140,
+        "y": 88
       },
       "source": {
         "column": 0,
@@ -1768,7 +1912,10 @@
       "tasks": [
         "progressivequests:default/ftb/0423f1bbe7fb9712"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/5072645a865a8fd3"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/0423f1bbe7fb9712",
@@ -1787,10 +1934,10 @@
     },
     {
       "id": "progressivequests:default/ftb/4c929e4f5507e898",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ender_mage",
       "properties": {
-        "x": 644,
-        "y": -140
+        "x": -140,
+        "y": 152
       },
       "source": {
         "column": 0,
@@ -1801,7 +1948,10 @@
       "tasks": [
         "progressivequests:default/ftb/67c8cc1cedccb2ee"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/2e3001f47acb113f"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/67c8cc1cedccb2ee",
@@ -1820,10 +1970,10 @@
     },
     {
       "id": "progressivequests:default/ftb/5e6e22e8a2a20177",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ender_mage",
       "properties": {
-        "x": 672,
-        "y": -224
+        "x": 140,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -1834,7 +1984,10 @@
       "tasks": [
         "progressivequests:default/ftb/3860a2ff134faab2"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/1d98072d1b6a0e68"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/3860a2ff134faab2",
@@ -1853,10 +2006,10 @@
     },
     {
       "id": "progressivequests:default/ftb/30f86d967ecf6ac9",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ender_mage",
       "properties": {
-        "x": 672,
-        "y": -196
+        "x": 140,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -1867,7 +2020,10 @@
       "tasks": [
         "progressivequests:default/ftb/2e9328ae319898ab"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/5e6e22e8a2a20177"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/2e9328ae319898ab",
@@ -1886,10 +2042,10 @@
     },
     {
       "id": "progressivequests:default/ftb/5366177e9b43d70d",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ender_mage",
       "properties": {
-        "x": 672,
-        "y": -168
+        "x": 140,
+        "y": 88
       },
       "source": {
         "column": 0,
@@ -1900,7 +2056,10 @@
       "tasks": [
         "progressivequests:default/ftb/33659ba762426d2e"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/30f86d967ecf6ac9"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/33659ba762426d2e",
@@ -1919,10 +2078,10 @@
     },
     {
       "id": "progressivequests:default/ftb/4c029f84a935c19e",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ender_mage",
       "properties": {
-        "x": 672,
-        "y": -140
+        "x": 140,
+        "y": 152
       },
       "source": {
         "column": 0,
@@ -1933,7 +2092,10 @@
       "tasks": [
         "progressivequests:default/ftb/4a41a8b2f578526f"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/5366177e9b43d70d"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/4a41a8b2f578526f",
@@ -1952,10 +2114,10 @@
     },
     {
       "id": "progressivequests:default/ftb/2630a9f6dd8f202b",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ender_mage",
       "properties": {
-        "x": 700,
-        "y": -224
+        "x": 38,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -1966,7 +2128,10 @@
       "tasks": [
         "progressivequests:default/ftb/3e335b4f33df716c"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/1d98072d1b6a0e68"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/3e335b4f33df716c",
@@ -1985,10 +2150,10 @@
     },
     {
       "id": "progressivequests:default/ftb/5855feafff333345",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ice_mage",
       "properties": {
-        "x": 630,
-        "y": -56
+        "x": -38,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -1999,7 +2164,10 @@
       "tasks": [
         "progressivequests:default/ftb/55f8c0812ddafa7e"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/74ed9d45f06ba12b"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/55f8c0812ddafa7e",
@@ -2018,10 +2186,10 @@
     },
     {
       "id": "progressivequests:default/ftb/24c8c2f67ad17c8d",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/fire_mage",
       "properties": {
-        "x": 364,
-        "y": -210
+        "x": -38,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -2032,7 +2200,10 @@
       "tasks": [
         "progressivequests:default/ftb/430aa144d896ac91"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/599ee68d08eb499c"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/430aa144d896ac91",
@@ -2051,10 +2222,10 @@
     },
     {
       "id": "progressivequests:default/ftb/6597b2c3782e771c",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ender_mage",
       "properties": {
-        "x": 700,
-        "y": -154
+        "x": -38,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -2065,7 +2236,10 @@
       "tasks": [
         "progressivequests:default/ftb/22cc6a04f263dcd6"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/1d98072d1b6a0e68"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/22cc6a04f263dcd6",
@@ -2084,10 +2258,10 @@
     },
     {
       "id": "progressivequests:default/ftb/3b0be4fc0b2479a5",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ender_mage",
       "properties": {
-        "x": 728,
-        "y": -210
+        "x": -38,
+        "y": 88
       },
       "source": {
         "column": 0,
@@ -2098,7 +2272,10 @@
       "tasks": [
         "progressivequests:default/ftb/4e3fee2f6ee25fc8"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/561156071e7976d4"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/4e3fee2f6ee25fc8",
@@ -2117,10 +2294,10 @@
     },
     {
       "id": "progressivequests:default/ftb/1d98072d1b6a0e68",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ender_mage",
       "properties": {
-        "x": 728,
-        "y": -154
+        "x": 0,
+        "y": -140
       },
       "source": {
         "column": 0,
@@ -2150,10 +2327,10 @@
     },
     {
       "id": "progressivequests:default/ftb/6ac2397ff8c515f8",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/nature_mage",
       "properties": {
-        "x": 700,
-        "y": -70
+        "x": -140,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -2164,7 +2341,10 @@
       "tasks": [
         "progressivequests:default/ftb/476cbac6cad27a31"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/492b1fd07749d050"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/476cbac6cad27a31",
@@ -2183,10 +2363,10 @@
     },
     {
       "id": "progressivequests:default/ftb/59abb3c3f0854abb",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/nature_mage",
       "properties": {
-        "x": 700,
-        "y": -42
+        "x": -140,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -2197,7 +2377,10 @@
       "tasks": [
         "progressivequests:default/ftb/302692bf416babda"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/6ac2397ff8c515f8"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/302692bf416babda",
@@ -2216,10 +2399,10 @@
     },
     {
       "id": "progressivequests:default/ftb/3a3378362acaaf82",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/nature_mage",
       "properties": {
-        "x": 700,
-        "y": -14
+        "x": -140,
+        "y": 88
       },
       "source": {
         "column": 0,
@@ -2230,7 +2413,10 @@
       "tasks": [
         "progressivequests:default/ftb/0bb02a8b7441de66"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/59abb3c3f0854abb"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/0bb02a8b7441de66",
@@ -2249,10 +2435,10 @@
     },
     {
       "id": "progressivequests:default/ftb/3cfd63ec53ad3e42",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/nature_mage",
       "properties": {
-        "x": 700,
-        "y": 14
+        "x": -140,
+        "y": 152
       },
       "source": {
         "column": 0,
@@ -2263,7 +2449,10 @@
       "tasks": [
         "progressivequests:default/ftb/19597c77e24417ca"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/3a3378362acaaf82"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/19597c77e24417ca",
@@ -2282,10 +2471,10 @@
     },
     {
       "id": "progressivequests:default/ftb/1f0669fd6e4bfbe3",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/nature_mage",
       "properties": {
-        "x": 728,
-        "y": -70
+        "x": 140,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -2296,7 +2485,10 @@
       "tasks": [
         "progressivequests:default/ftb/62299ae64a12acf5"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/492b1fd07749d050"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/62299ae64a12acf5",
@@ -2315,10 +2507,10 @@
     },
     {
       "id": "progressivequests:default/ftb/520e8a22928594d4",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/nature_mage",
       "properties": {
-        "x": 728,
-        "y": -42
+        "x": 140,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -2329,7 +2521,10 @@
       "tasks": [
         "progressivequests:default/ftb/70c301ed28b98617"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/1f0669fd6e4bfbe3"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/70c301ed28b98617",
@@ -2348,10 +2543,10 @@
     },
     {
       "id": "progressivequests:default/ftb/117153203081d6a6",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/nature_mage",
       "properties": {
-        "x": 728,
-        "y": -14
+        "x": 140,
+        "y": 88
       },
       "source": {
         "column": 0,
@@ -2362,7 +2557,10 @@
       "tasks": [
         "progressivequests:default/ftb/5b24298f78fc0207"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/520e8a22928594d4"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/5b24298f78fc0207",
@@ -2381,10 +2579,10 @@
     },
     {
       "id": "progressivequests:default/ftb/2c5544a6d5c55b1f",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/nature_mage",
       "properties": {
-        "x": 728,
-        "y": 14
+        "x": 140,
+        "y": 152
       },
       "source": {
         "column": 0,
@@ -2395,7 +2593,10 @@
       "tasks": [
         "progressivequests:default/ftb/642561a3c925b030"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/117153203081d6a6"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/642561a3c925b030",
@@ -2414,10 +2615,10 @@
     },
     {
       "id": "progressivequests:default/ftb/33238764d33b87bb",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/nature_mage",
       "properties": {
-        "x": 756,
-        "y": -56
+        "x": 38,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -2428,7 +2629,10 @@
       "tasks": [
         "progressivequests:default/ftb/00e570db765d0179"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/492b1fd07749d050"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/00e570db765d0179",
@@ -2447,10 +2651,10 @@
     },
     {
       "id": "progressivequests:default/ftb/485fbeeb12f49561",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/nature_mage",
       "properties": {
-        "x": 770,
-        "y": -28
+        "x": -38,
+        "y": 88
       },
       "source": {
         "column": 0,
@@ -2461,7 +2665,10 @@
       "tasks": [
         "progressivequests:default/ftb/367cf9a63fa252b8"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/4b0123e344c9bc50"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/367cf9a63fa252b8",
@@ -2480,10 +2687,10 @@
     },
     {
       "id": "progressivequests:default/ftb/492b1fd07749d050",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/nature_mage",
       "properties": {
-        "x": 756,
-        "y": 0
+        "x": 0,
+        "y": -140
       },
       "source": {
         "column": 0,
@@ -2513,10 +2720,10 @@
     },
     {
       "id": "progressivequests:default/ftb/1f771f97e68996e4",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/evocation_mage",
       "properties": {
-        "x": 546,
-        "y": -140
+        "x": 0,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -2527,7 +2734,10 @@
       "tasks": [
         "progressivequests:default/ftb/7514cbff33751ffb"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/42a112d0319594a2"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/7514cbff33751ffb",
@@ -2546,10 +2756,10 @@
     },
     {
       "id": "progressivequests:default/ftb/7cc6718e6388bbbd",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/abyssal_mage",
       "properties": {
-        "x": 574,
-        "y": 98
+        "x": -140,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -2561,7 +2771,10 @@
         "progressivequests:default/ftb/30259544907ad544",
         "progressivequests:default/ftb/07336612227f440c"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/7c1a7958b2252ce1"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/30259544907ad544",
@@ -2595,10 +2808,10 @@
     },
     {
       "id": "progressivequests:default/ftb/16602854f8c44e9a",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/abyssal_mage",
       "properties": {
-        "x": 574,
-        "y": 126
+        "x": -140,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -2609,7 +2822,10 @@
       "tasks": [
         "progressivequests:default/ftb/473cab2b7984b846"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/7cc6718e6388bbbd"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/473cab2b7984b846",
@@ -2628,10 +2844,10 @@
     },
     {
       "id": "progressivequests:default/ftb/0db3e29c9985d4f0",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/abyssal_mage",
       "properties": {
-        "x": 574,
-        "y": 154
+        "x": -140,
+        "y": 88
       },
       "source": {
         "column": 0,
@@ -2642,7 +2858,10 @@
       "tasks": [
         "progressivequests:default/ftb/639d2e5c4bddb06c"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/16602854f8c44e9a"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/639d2e5c4bddb06c",
@@ -2661,10 +2880,10 @@
     },
     {
       "id": "progressivequests:default/ftb/4a51bad2d3ed19e3",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/abyssal_mage",
       "properties": {
-        "x": 574,
-        "y": 182
+        "x": -140,
+        "y": 152
       },
       "source": {
         "column": 0,
@@ -2675,7 +2894,10 @@
       "tasks": [
         "progressivequests:default/ftb/39a8c68e6d227453"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/0db3e29c9985d4f0"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/39a8c68e6d227453",
@@ -2694,10 +2916,10 @@
     },
     {
       "id": "progressivequests:default/ftb/7c1a7958b2252ce1",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/abyssal_mage",
       "properties": {
-        "x": 602,
-        "y": 98
+        "x": 0,
+        "y": -140
       },
       "source": {
         "column": 0,
@@ -2727,10 +2949,10 @@
     },
     {
       "id": "progressivequests:default/ftb/0efccd28a56efbda",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/abyssal_mage",
       "properties": {
-        "x": 602,
-        "y": 140
+        "x": 38,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -2741,7 +2963,10 @@
       "tasks": [
         "progressivequests:default/ftb/3302702574b84cbc"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/7567bfe79b3bbd5d"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/3302702574b84cbc",
@@ -2760,10 +2985,10 @@
     },
     {
       "id": "progressivequests:default/ftb/77fc418a98f03bf5",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/abyssal_mage",
       "properties": {
-        "x": 616,
-        "y": 168
+        "x": -38,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -2774,7 +2999,10 @@
       "tasks": [
         "progressivequests:default/ftb/14b97fe3b2afc8f9"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/7c1a7958b2252ce1"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/14b97fe3b2afc8f9",
@@ -2793,10 +3021,10 @@
     },
     {
       "id": "progressivequests:default/ftb/02adfaee261186e0",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/abyssal_mage",
       "properties": {
-        "x": 630,
-        "y": 126
+        "x": -38,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -2807,7 +3035,10 @@
       "tasks": [
         "progressivequests:default/ftb/371f6be43d2ec812"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/77fc418a98f03bf5"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/371f6be43d2ec812",
@@ -2826,10 +3057,10 @@
     },
     {
       "id": "progressivequests:default/ftb/65319fa078cefc33",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/nature_mage",
       "properties": {
-        "x": 784,
-        "y": -70
+        "x": -38,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -2840,7 +3071,10 @@
       "tasks": [
         "progressivequests:default/ftb/03029887ef1f496c"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/492b1fd07749d050"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/03029887ef1f496c",
@@ -2859,10 +3093,10 @@
     },
     {
       "id": "progressivequests:default/ftb/7567bfe79b3bbd5d",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/abyssal_mage",
       "properties": {
-        "x": 644,
-        "y": 154
+        "x": 38,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -2873,7 +3107,10 @@
       "tasks": [
         "progressivequests:default/ftb/5f4a918cdfd1c151"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/7c1a7958b2252ce1"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/5f4a918cdfd1c151",
@@ -2892,10 +3129,10 @@
     },
     {
       "id": "progressivequests:default/ftb/4b0123e344c9bc50",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/nature_mage",
       "properties": {
-        "x": 798,
-        "y": -28
+        "x": -38,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -2906,7 +3143,10 @@
       "tasks": [
         "progressivequests:default/ftb/28de5d79c979fd17"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/65319fa078cefc33"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/28de5d79c979fd17",
@@ -2925,10 +3165,10 @@
     },
     {
       "id": "progressivequests:default/ftb/29c864e142afb714",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ice_mage",
       "properties": {
-        "x": 574,
-        "y": -84
+        "x": -38,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -2939,7 +3179,10 @@
       "tasks": [
         "progressivequests:default/ftb/058b97dcd2b506f0"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/5855feafff333345"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/058b97dcd2b506f0",
@@ -2958,10 +3201,10 @@
     },
     {
       "id": "progressivequests:default/ftb/561156071e7976d4",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ender_mage",
       "properties": {
-        "x": 742,
-        "y": -182
+        "x": -38,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -2972,7 +3215,10 @@
       "tasks": [
         "progressivequests:default/ftb/4b46f3e9535c1657"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/6597b2c3782e771c"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/4b46f3e9535c1657",
@@ -2991,10 +3237,10 @@
     },
     {
       "id": "progressivequests:default/ftb/180430b5fd4dc813",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/ender_mage",
       "properties": {
-        "x": 756,
-        "y": -224
+        "x": 38,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -3005,7 +3251,10 @@
       "tasks": [
         "progressivequests:default/ftb/40143aa522ababef"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/2630a9f6dd8f202b"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/40143aa522ababef",
@@ -3024,10 +3273,10 @@
     },
     {
       "id": "progressivequests:default/ftb/4281179bdd85b8ac",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/fire_mage",
       "properties": {
-        "x": 364,
-        "y": -154
+        "x": -38,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -3038,7 +3287,10 @@
       "tasks": [
         "progressivequests:default/ftb/4104e7339d75c458"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/24c8c2f67ad17c8d"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/4104e7339d75c458",
@@ -3057,10 +3309,10 @@
     },
     {
       "id": "progressivequests:default/ftb/3435ae919078003c",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/nature_mage",
       "properties": {
-        "x": 770,
-        "y": 28
+        "x": 38,
+        "y": 24
       },
       "source": {
         "column": 0,
@@ -3071,7 +3323,10 @@
       "tasks": [
         "progressivequests:default/ftb/051dfc951d3e698c"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/33238764d33b87bb"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/051dfc951d3e698c",
@@ -3090,10 +3345,10 @@
     },
     {
       "id": "progressivequests:default/ftb/55f28ffde46c8380",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/lightning_mage",
       "properties": {
-        "x": 420,
-        "y": -98
+        "x": -38,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -3104,7 +3359,10 @@
       "tasks": [
         "progressivequests:default/ftb/55e5e1e33db67969"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/61c676fb937c967a"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/55e5e1e33db67969",
@@ -3123,10 +3381,10 @@
     },
     {
       "id": "progressivequests:default/ftb/005c8ddd453a4323",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/lightning_mage",
       "properties": {
-        "x": 406,
-        "y": 0
+        "x": 38,
+        "y": -40
       },
       "source": {
         "column": 0,
@@ -3137,7 +3395,10 @@
       "tasks": [
         "progressivequests:default/ftb/5dd34763c7fb6f95"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/61c676fb937c967a"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/5dd34763c7fb6f95",
@@ -3156,10 +3417,10 @@
     },
     {
       "id": "progressivequests:default/ftb/436ce472a51b36ec",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/mage_foundations",
       "properties": {
-        "x": 154,
-        "y": -154
+        "x": -122,
+        "y": 95
       },
       "source": {
         "column": 0,
@@ -3170,7 +3431,10 @@
       "tasks": [
         "progressivequests:default/ftb/11d848299dec8485"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/7e0a20757b9f98c3"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/11d848299dec8485",
@@ -3189,10 +3453,10 @@
     },
     {
       "id": "progressivequests:default/ftb/37ac6cb46e569a56",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/mage_foundations",
       "properties": {
-        "x": 154,
-        "y": -126
+        "x": -122,
+        "y": 159
       },
       "source": {
         "column": 0,
@@ -3203,7 +3467,10 @@
       "tasks": [
         "progressivequests:default/ftb/0bc4e67a16581394"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/436ce472a51b36ec"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/0bc4e67a16581394",
@@ -3222,10 +3489,10 @@
     },
     {
       "id": "progressivequests:default/ftb/7ffaef1a489511a1",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/mage_foundations",
       "properties": {
-        "x": 154,
-        "y": -98
+        "x": -122,
+        "y": 223
       },
       "source": {
         "column": 0,
@@ -3236,7 +3503,10 @@
       "tasks": [
         "progressivequests:default/ftb/0513d35af9b1bff4"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/37ac6cb46e569a56"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/0513d35af9b1bff4",
@@ -3255,10 +3525,10 @@
     },
     {
       "id": "progressivequests:default/ftb/14dc987cd30a3b60",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/mage_foundations",
       "properties": {
-        "x": 154,
-        "y": -70
+        "x": -122,
+        "y": 287
       },
       "source": {
         "column": 0,
@@ -3269,7 +3539,10 @@
       "tasks": [
         "progressivequests:default/ftb/7054ff154c91617e"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/7ffaef1a489511a1"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/7054ff154c91617e",
@@ -3288,10 +3561,10 @@
     },
     {
       "id": "progressivequests:default/ftb/0163679d2e1b5863",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/mage_foundations",
       "properties": {
-        "x": 182,
-        "y": -154
+        "x": -44,
+        "y": 95
       },
       "source": {
         "column": 0,
@@ -3302,7 +3575,10 @@
       "tasks": [
         "progressivequests:default/ftb/51d0ca959cef8dc7"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/7e0a20757b9f98c3"
+      ]
     }
   ],
   "packId": "progressivequests:default",

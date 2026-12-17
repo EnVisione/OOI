@@ -2371,7 +2371,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/773dcd62e086064e/title"
-        }
+        },
+        "icon": "minecraft:golden_apple"
       },
       "source": {
         "column": 0,
@@ -2442,7 +2443,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/41ac3b17547f0a1e/title"
-        }
+        },
+        "icon": "minecraft:redstone"
       },
       "source": {
         "column": 0,
@@ -2514,7 +2516,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/47b3c976931f86e2/title"
-        }
+        },
+        "icon": "minecraft:diamond_pickaxe"
       },
       "settings": {
         "consume_items": {
@@ -2751,7 +2754,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/7a8b49d1e1ded076/title"
-        }
+        },
+        "icon": "minecraft:fishing_rod"
       },
       "settings": {
         "consume_items": {
@@ -2987,7 +2991,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/46c3a6316324e726/title"
-        }
+        },
+        "icon": "minecraft:bow"
       },
       "settings": {
         "consume_items": {
@@ -3208,7 +3213,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/55a0a37214a7673b/title"
-        }
+        },
+        "icon": "minecraft:poppy"
       },
       "settings": {
         "consume_items": {
@@ -3429,7 +3435,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/73938c0063ad661a/title"
-        }
+        },
+        "icon": "minecraft:oak_log"
       },
       "settings": {
         "consume_items": {
@@ -3682,7 +3689,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/0259b5f85c167569/title"
-        }
+        },
+        "icon": "minecraft:shield"
       },
       "settings": {
         "consume_items": {

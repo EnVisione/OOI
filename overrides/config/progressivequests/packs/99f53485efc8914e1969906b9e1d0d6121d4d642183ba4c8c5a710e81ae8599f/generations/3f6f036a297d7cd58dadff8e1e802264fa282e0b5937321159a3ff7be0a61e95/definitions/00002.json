@@ -846,7 +846,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/393e2f371deb97a7/title"
-        }
+        },
+        "icon": "minecraft:blaze_powder"
       },
       "source": {
         "column": 0,
@@ -1461,7 +1462,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/0b8198d85df50ecd/title"
-        }
+        },
+        "icon": "minecraft:amethyst_shard"
       },
       "source": {
         "column": 0,
@@ -2419,7 +2421,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/73e5b4f7c7475fd0/title"
-        }
+        },
+        "icon": "minecraft:ender_pearl"
       },
       "source": {
         "column": 0,

@@ -13,7 +13,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/166d1c02b12131af/title"
-        }
+        },
+        "icon": "minecraft:diamond_sword"
       },
       "settings": {
         "consume_items": {
@@ -234,7 +235,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/5cf54aa655d60ffc/title"
-        }
+        },
+        "icon": "minecraft:spyglass"
       },
       "source": {
         "column": 0,
@@ -457,7 +459,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/496ca8d8f735677f/title"
-        }
+        },
+        "icon": "immersiveengineering:hammer"
       },
       "settings": {
         "hide_details_until_startable": {

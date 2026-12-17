@@ -17,10 +17,10 @@
     },
     {
       "id": "progressivequests:default/ftb/62aaf019e35bb45e",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/mage_foundations",
       "properties": {
-        "x": 182,
-        "y": -126
+        "x": -44,
+        "y": 159
       },
       "source": {
         "column": 0,
@@ -31,7 +31,10 @@
       "tasks": [
         "progressivequests:default/ftb/163a3e69424ab754"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/0163679d2e1b5863"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/163a3e69424ab754",
@@ -50,10 +53,10 @@
     },
     {
       "id": "progressivequests:default/ftb/2a6a3a61408c46c2",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/mage_foundations",
       "properties": {
-        "x": 182,
-        "y": -98
+        "x": -44,
+        "y": 223
       },
       "source": {
         "column": 0,
@@ -64,7 +67,10 @@
       "tasks": [
         "progressivequests:default/ftb/395d29f6a73bd51d"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/62aaf019e35bb45e"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/395d29f6a73bd51d",
@@ -83,10 +89,10 @@
     },
     {
       "id": "progressivequests:default/ftb/680069d3624511fe",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/mage_foundations",
       "properties": {
-        "x": 182,
-        "y": -70
+        "x": -44,
+        "y": 287
       },
       "source": {
         "column": 0,
@@ -97,7 +103,10 @@
       "tasks": [
         "progressivequests:default/ftb/221733dee0c30643"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/2a6a3a61408c46c2"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/221733dee0c30643",
@@ -116,10 +125,10 @@
     },
     {
       "id": "progressivequests:default/ftb/619f7b6c8380992c",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/mage_foundations",
       "properties": {
-        "x": -56,
-        "y": 140
+        "x": -128,
+        "y": -70
       },
       "source": {
         "column": 0,
@@ -130,7 +139,10 @@
       "tasks": [
         "progressivequests:default/ftb/28f4b1db8482a7f2"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/426958b0ec6c505b"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/28f4b1db8482a7f2",
@@ -149,10 +161,10 @@
     },
     {
       "id": "progressivequests:default/ftb/7e995fd405a53691",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/mage_foundations",
       "properties": {
-        "x": -28,
-        "y": 140
+        "x": -56,
+        "y": -70
       },
       "source": {
         "column": 0,
@@ -163,7 +175,10 @@
       "tasks": [
         "progressivequests:default/ftb/4d45e4c8a0a292b6"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/619f7b6c8380992c"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/4d45e4c8a0a292b6",
@@ -182,10 +197,10 @@
     },
     {
       "id": "progressivequests:default/ftb/05056ab62cd20cd7",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/mage_foundations",
       "properties": {
-        "x": 0,
-        "y": 140
+        "x": 16,
+        "y": -70
       },
       "source": {
         "column": 0,
@@ -196,7 +211,10 @@
       "tasks": [
         "progressivequests:default/ftb/08102c9bff0df41e"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/7e995fd405a53691"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/08102c9bff0df41e",
@@ -215,10 +233,10 @@
     },
     {
       "id": "progressivequests:default/ftb/1de94df3878c6dda",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/mage_foundations",
       "properties": {
-        "x": 28,
-        "y": 140
+        "x": 88,
+        "y": -70
       },
       "source": {
         "column": 0,
@@ -229,7 +247,10 @@
       "tasks": [
         "progressivequests:default/ftb/6da370555473c0bf"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/05056ab62cd20cd7"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/6da370555473c0bf",
@@ -248,10 +269,10 @@
     },
     {
       "id": "progressivequests:default/ftb/2325282d984df0b9",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/mage_foundations",
       "properties": {
-        "x": 56,
-        "y": 140
+        "x": 160,
+        "y": -70
       },
       "source": {
         "column": 0,
@@ -262,7 +283,10 @@
       "tasks": [
         "progressivequests:default/ftb/0e656c5200ce0def"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/1de94df3878c6dda"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/0e656c5200ce0def",
@@ -281,10 +305,10 @@
     },
     {
       "id": "progressivequests:default/ftb/6d1436cd35c06d93",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/mage_foundations",
       "properties": {
-        "x": 406,
-        "y": 112
+        "x": 192,
+        "y": 95
       },
       "source": {
         "column": 0,
@@ -295,7 +319,10 @@
       "tasks": [
         "progressivequests:default/ftb/53395027b2497c93"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/7549bfef252e81c2"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/53395027b2497c93",
@@ -314,10 +341,10 @@
     },
     {
       "id": "progressivequests:default/ftb/70c571487306886e",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/mage_foundations",
       "properties": {
-        "x": 392,
-        "y": 140
+        "x": 264,
+        "y": 95
       },
       "source": {
         "column": 0,
@@ -328,7 +355,10 @@
       "tasks": [
         "progressivequests:default/ftb/715100a34373755b"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/7549bfef252e81c2"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/715100a34373755b",
@@ -347,10 +377,10 @@
     },
     {
       "id": "progressivequests:default/ftb/0f58c1901847f528",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/mage_foundations",
       "properties": {
-        "x": 420,
-        "y": 140
+        "x": 120,
+        "y": 163
       },
       "source": {
         "column": 0,
@@ -361,7 +391,10 @@
       "tasks": [
         "progressivequests:default/ftb/2cedfbe23820056f"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/7549bfef252e81c2"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/2cedfbe23820056f",
@@ -380,10 +413,10 @@
     },
     {
       "id": "progressivequests:default/ftb/35f0f5ed5297ad27",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/mage_foundations",
       "properties": {
-        "x": 406,
-        "y": 168
+        "x": 192,
+        "y": 163
       },
       "source": {
         "column": 0,
@@ -394,7 +427,10 @@
       "tasks": [
         "progressivequests:default/ftb/45fa0b205850150b"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/7549bfef252e81c2"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/45fa0b205850150b",
@@ -413,10 +449,10 @@
     },
     {
       "id": "progressivequests:default/ftb/3136e119fe21819e",
-      "parent": "progressivequests:default/ftb/01ee4fcaa255cc9c",
+      "parent": "progressivequests:default/ooi/mage_foundations",
       "properties": {
-        "x": 210,
-        "y": 126
+        "x": 264,
+        "y": 230
       },
       "source": {
         "column": 0,
@@ -427,7 +463,10 @@
       "tasks": [
         "progressivequests:default/ftb/5c83ade55c660a2c"
       ],
-      "type": "progressivequests:quest"
+      "type": "progressivequests:quest",
+      "dependencies": [
+        "progressivequests:default/ftb/7e0a20757b9f98c3"
+      ]
     },
     {
       "id": "progressivequests:default/ftb/5c83ade55c660a2c",
@@ -459,7 +498,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/53aa1aecfd465464/title"
-        }
+        },
+        "icon": "minecraft:oak_planks"
       },
       "settings": {
         "consume_items": {

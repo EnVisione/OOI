@@ -536,7 +536,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/651cce2990c46a52/title"
-        }
+        },
+        "icon": "irons_spellbooks:gold_spell_book"
       },
       "source": {
         "column": 0,
@@ -2769,7 +2770,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/281e596057aa0efb/title"
-        }
+        },
+        "icon": "minecraft:bookshelf"
       },
       "settings": {
         "consume_items": {
@@ -3002,7 +3004,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/0b6cd96e09425e8d/title"
-        }
+        },
+        "icon": "minecraft:stone_bricks"
       },
       "settings": {
         "consume_items": {
@@ -3239,7 +3242,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/4f17293073ffb85c/title"
-        }
+        },
+        "icon": "minecraft:stonecutter"
       },
       "settings": {
         "consume_items": {
@@ -3444,7 +3448,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/199a43a3aac25840/title"
-        }
+        },
+        "icon": "minecraft:hay_block"
       },
       "settings": {
         "consume_items": {
@@ -3697,7 +3702,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/68f61a9c89b20670/title"
-        }
+        },
+        "icon": "minecraft:iron_pickaxe"
       },
       "settings": {
         "consume_items": {

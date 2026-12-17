@@ -147,7 +147,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/6a897b2394961c88/title"
-        }
+        },
+        "icon": "minecraft:netherite_ingot"
       },
       "source": {
         "column": 0,
@@ -2429,7 +2430,8 @@
         "title": {
           "fallback": "",
           "key": "progressivequests:legacy/chapter/2f793c074f0f4597/title"
-        }
+        },
+        "icon": "create:brass_casing"
       },
       "settings": {
         "hide_details_until_startable": {
