@@ -189,8 +189,8 @@ Total managed JARs: **237** (`232` indexed mods + `5` custom pack overrides; Min
 | Polytone | `polytone-1.21-5.3.8-neoforge.jar` | `1.21-5.3.8` | CurseForge `958094:9519538` | `e9814fe5f81b` |
 | Presence Footsteps (NeoForge) | `PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar` | `1.21.1-1.12.0-beta.1` | CurseForge `1390302:7252696` | `71bd6de2b014` |
 | Prickle | `prickle-neoforge-1.21.1-21.1.11.jar` | `21.1.11` | CurseForge `1023259:6961457` | `5174059ecf97` |
-| Progressive Quests | `progressivequests-1.0.0.jar` | `1.0.0` | Custom Override | `e6b65cf65281` |
-| ProgressiveSkills | `progressiveskills-1.0.0.jar` | `1.0.0` | Custom Override | `5ec48382fc00` |
+| Progressive Quests | `progressivequests-1.0.0.jar` | `1.0.0` | Custom Override | `4cdc280506fd` |
+| ProgressiveSkills | `progressiveskills-1.0.0.jar` | `1.0.0` | Custom Override | `6cd679e50440` |
 | ProgressiveStages | `progressivestages-3.2.1.jar` | `3.2.1` | Custom Override | `0057d9ebb3f8` |
 | Puzzles Lib | `puzzleslib-v21.1.66-mc1.21.1+neoforge.jar` | `21.1.66` | CurseForge `495476:9331322` | `fd584167f127` |
 | Qliphoth Awakening | `fdbosses-3.2-1.21.1.jar` | `3.2` | CurseForge `1271707:8373639` | `e42079e55eb2` |
