@@ -1,0 +1,41 @@
+schema_version = 2
+
+[class]
+id = "ooi:shadow_ranger"
+display = { key = "class.ooi.shadow_ranger", fallback = "Shadow Ranger" }
+description = { key = "class.ooi.shadow_ranger.desc", fallback = "Fleet-footed scout specializing in sudden wind dashes and lethal ambush precision." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/class_ranger.png", fallback = "minecraft:bow", alt = "Shadow Ranger" }
+enabled = true
+access_required = false
+slot = "ooi:vocation"
+slot_cost = 1
+exclusive_tags = []
+prerequisites = { min_level = {}, nodes = [], classes = [] }
+selection_cost = { currency = "ooi:skill_points", amount = 1 }
+respec_allowed = true
+respec_cost = { currency = "ooi:skill_points", amount = 1 }
+starter_kit = ["minecraft:bow"]
+
+[[grants]]
+id = "ooi:shadow_ranger/speed"
+type = "attribute"
+attribute = "minecraft:generic.movement_speed"
+operation = "add_multiplied_base"
+value = 0.10
+
+[[grants]]
+id = "ooi:shadow_ranger/damage"
+type = "attribute"
+attribute = "minecraft:generic.attack_damage"
+operation = "add_value"
+value = 1.0
+
+[[grants]]
+id = "ooi:shadow_ranger/gale_dash"
+type = "ability"
+ability = "ooi:gale_dash"
+
+[[grants]]
+id = "ooi:shadow_ranger/hunters_focus"
+type = "ability"
+ability = "ooi:hunters_focus"

@@ -1,0 +1,25 @@
+schema_version = 2
+
+[ability]
+id = "ooi:forge_ward"
+display = { key = "ability.ooi.forge_ward", fallback = "Forge Ward" }
+description = { key = "ability.ooi.forge_ward.desc", fallback = "Toggle artificer focus granting +20% Block Break Speed and +2 Armor Toughness." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/ab_forge_ward.png", fallback = "minecraft:blast_furnace", alt = "Forge Ward" }
+enabled = true
+kind = "toggle"
+slot_allowed = true
+default_on = false
+
+[[persistent_effects]]
+id = "ooi:forge_ward/break_speed"
+type = "attribute"
+attribute = "minecraft:player.block_break_speed"
+operation = "add_multiplied_base"
+value = 0.20
+
+[[persistent_effects]]
+id = "ooi:forge_ward/toughness"
+type = "attribute"
+attribute = "minecraft:generic.armor_toughness"
+operation = "add_value"
+value = 2.0

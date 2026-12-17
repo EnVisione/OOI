@@ -1,0 +1,52 @@
+schema_version = 2
+
+[ability]
+id = "ooi:gale_dash"
+display = { key = "ability.ooi.gale_dash", fallback = "Gale Dash" }
+description = { key = "ability.ooi.gale_dash.desc", fallback = "Ride a burst of wind for Speed II (4s), Jump Boost II (4s), and Slow Falling (4s)." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/ab_gale_dash.png", fallback = "minecraft:feather", alt = "Gale Dash" }
+enabled = true
+kind = "active"
+slot_allowed = true
+cooldown_group = "ooi:mobility"
+cooldown_ticks = 160
+max_charges = 3
+recharge_ticks = 120
+
+[targeting]
+mode = "self"
+
+[[actions]]
+id = "ooi:gale_dash/msg"
+type = "message"
+message = { key = "ability.ooi.gale_dash.used", fallback = "You surge forward on a gale of wind!" }
+
+[[actions]]
+id = "ooi:gale_dash/speed"
+type = "vanilla_effect"
+effect = "minecraft:speed"
+amplifier = 1
+duration_ticks = 80
+ambient = false
+show_particles = true
+show_icon = true
+
+[[actions]]
+id = "ooi:gale_dash/jump"
+type = "vanilla_effect"
+effect = "minecraft:jump_boost"
+amplifier = 1
+duration_ticks = 80
+ambient = false
+show_particles = true
+show_icon = true
+
+[[actions]]
+id = "ooi:gale_dash/slow_fall"
+type = "vanilla_effect"
+effect = "minecraft:slow_falling"
+amplifier = 0
+duration_ticks = 80
+ambient = false
+show_particles = false
+show_icon = true

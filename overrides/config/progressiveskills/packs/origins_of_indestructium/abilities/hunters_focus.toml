@@ -1,0 +1,25 @@
+schema_version = 2
+
+[ability]
+id = "ooi:hunters_focus"
+display = { key = "ability.ooi.hunters_focus", fallback = "Hunter's Focus" }
+description = { key = "ability.ooi.hunters_focus.desc", fallback = "Toggle stalker focus granting +1.5 Attack Damage and +5% Movement Speed." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/ab_hunters_focus.png", fallback = "minecraft:spyglass", alt = "Hunter's Focus" }
+enabled = true
+kind = "toggle"
+slot_allowed = true
+default_on = false
+
+[[persistent_effects]]
+id = "ooi:hunters_focus/damage"
+type = "attribute"
+attribute = "minecraft:generic.attack_damage"
+operation = "add_value"
+value = 1.5
+
+[[persistent_effects]]
+id = "ooi:hunters_focus/speed"
+type = "attribute"
+attribute = "minecraft:generic.movement_speed"
+operation = "add_multiplied_base"
+value = 0.05

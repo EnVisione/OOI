@@ -1,0 +1,52 @@
+schema_version = 2
+
+[ability]
+id = "ooi:arcane_surge"
+display = { key = "ability.ooi.arcane_surge", fallback = "Arcane Surge" }
+description = { key = "ability.ooi.arcane_surge.desc", fallback = "Channel raw aether for Haste II (8s), Speed I (6s), and Night Vision (15s)." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/ab_arcane_surge.png", fallback = "minecraft:amethyst_shard", alt = "Arcane Surge" }
+enabled = true
+kind = "active"
+slot_allowed = true
+cooldown_group = "ooi:arcane_burst"
+cooldown_ticks = 240
+max_charges = 2
+recharge_ticks = 180
+
+[targeting]
+mode = "self"
+
+[[actions]]
+id = "ooi:arcane_surge/msg"
+type = "message"
+message = { key = "ability.ooi.arcane_surge.used", fallback = "Arcane energy surges through your veins!" }
+
+[[actions]]
+id = "ooi:arcane_surge/haste"
+type = "vanilla_effect"
+effect = "minecraft:haste"
+amplifier = 1
+duration_ticks = 160
+ambient = false
+show_particles = true
+show_icon = true
+
+[[actions]]
+id = "ooi:arcane_surge/speed"
+type = "vanilla_effect"
+effect = "minecraft:speed"
+amplifier = 0
+duration_ticks = 120
+ambient = false
+show_particles = true
+show_icon = true
+
+[[actions]]
+id = "ooi:arcane_surge/night_vision"
+type = "vanilla_effect"
+effect = "minecraft:night_vision"
+amplifier = 0
+duration_ticks = 300
+ambient = false
+show_particles = false
+show_icon = true

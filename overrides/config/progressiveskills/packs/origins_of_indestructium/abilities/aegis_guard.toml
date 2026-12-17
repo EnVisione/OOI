@@ -1,0 +1,25 @@
+schema_version = 2
+
+[ability]
+id = "ooi:aegis_guard"
+display = { key = "ability.ooi.aegis_guard", fallback = "Aegis Guard" }
+description = { key = "ability.ooi.aegis_guard.desc", fallback = "Toggle defensive stance granting +4 Armor and +15% Knockback Resistance." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/ab_aegis_guard.png", fallback = "minecraft:shield", alt = "Aegis Guard" }
+enabled = true
+kind = "toggle"
+slot_allowed = true
+default_on = false
+
+[[persistent_effects]]
+id = "ooi:aegis_guard/armor"
+type = "attribute"
+attribute = "minecraft:generic.armor"
+operation = "add_value"
+value = 4.0
+
+[[persistent_effects]]
+id = "ooi:aegis_guard/knockback"
+type = "attribute"
+attribute = "minecraft:generic.knockback_resistance"
+operation = "add_value"
+value = 0.15

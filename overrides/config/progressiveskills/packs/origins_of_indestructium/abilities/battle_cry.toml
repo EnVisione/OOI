@@ -1,0 +1,42 @@
+schema_version = 2
+
+[ability]
+id = "ooi:battle_cry"
+display = { key = "ability.ooi.battle_cry", fallback = "Battle Cry" }
+description = { key = "ability.ooi.battle_cry.desc", fallback = "Unleash a rallying roar granting Strength I (8s) and Resistance I (6s)." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/ab_battle_cry.png", fallback = "minecraft:goat_horn", alt = "Battle Cry" }
+enabled = true
+kind = "active"
+slot_allowed = true
+cooldown_group = "ooi:vanguard_shout"
+cooldown_ticks = 300
+max_charges = 2
+recharge_ticks = 200
+
+[targeting]
+mode = "self"
+
+[[actions]]
+id = "ooi:battle_cry/msg"
+type = "message"
+message = { key = "ability.ooi.battle_cry.used", fallback = "Your Battle Cry bolsters your resolve!" }
+
+[[actions]]
+id = "ooi:battle_cry/strength"
+type = "vanilla_effect"
+effect = "minecraft:strength"
+amplifier = 0
+duration_ticks = 160
+ambient = false
+show_particles = true
+show_icon = true
+
+[[actions]]
+id = "ooi:battle_cry/resistance"
+type = "vanilla_effect"
+effect = "minecraft:resistance"
+amplifier = 0
+duration_ticks = 120
+ambient = false
+show_particles = true
+show_icon = true

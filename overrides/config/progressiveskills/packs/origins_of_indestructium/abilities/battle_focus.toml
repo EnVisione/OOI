@@ -1,0 +1,24 @@
+schema_version = 2
+
+[ability]
+id = "ooi:battle_focus"
+display = { key = "ability.ooi.battle_focus", fallback = "Battle Focus" }
+description = { key = "ability.ooi.battle_focus.desc", fallback = "Spellblade synergy passive granting +1.0 Attack Damage and +2 Max Health." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/ab_battle_focus.png", fallback = "minecraft:nether_star", alt = "Battle Focus" }
+enabled = true
+kind = "passive"
+slot_allowed = false
+
+[[persistent_effects]]
+id = "ooi:battle_focus/damage"
+type = "attribute"
+attribute = "minecraft:generic.attack_damage"
+operation = "add_value"
+value = 1.0
+
+[[persistent_effects]]
+id = "ooi:battle_focus/health"
+type = "attribute"
+attribute = "minecraft:generic.max_health"
+operation = "add_value"
+value = 2.0

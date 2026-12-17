@@ -1,0 +1,41 @@
+schema_version = 2
+
+[class]
+id = "ooi:vanguard_knight"
+display = { key = "class.ooi.vanguard_knight", fallback = "Vanguard Knight" }
+description = { key = "class.ooi.vanguard_knight.desc", fallback = "Frontline bastion trained in heavy plate, shield wards, and rallying battle cries." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/class_vanguard.png", fallback = "minecraft:iron_sword", alt = "Vanguard Knight" }
+enabled = true
+access_required = false
+slot = "ooi:vocation"
+slot_cost = 1
+exclusive_tags = []
+prerequisites = { min_level = {}, nodes = [], classes = [] }
+selection_cost = { currency = "ooi:skill_points", amount = 1 }
+respec_allowed = true
+respec_cost = { currency = "ooi:skill_points", amount = 1 }
+starter_kit = ["minecraft:shield"]
+
+[[grants]]
+id = "ooi:vanguard_knight/health"
+type = "attribute"
+attribute = "minecraft:generic.max_health"
+operation = "add_value"
+value = 4.0
+
+[[grants]]
+id = "ooi:vanguard_knight/armor"
+type = "attribute"
+attribute = "minecraft:generic.armor"
+operation = "add_value"
+value = 2.0
+
+[[grants]]
+id = "ooi:vanguard_knight/aegis_guard"
+type = "ability"
+ability = "ooi:aegis_guard"
+
+[[grants]]
+id = "ooi:vanguard_knight/battle_cry"
+type = "ability"
+ability = "ooi:battle_cry"

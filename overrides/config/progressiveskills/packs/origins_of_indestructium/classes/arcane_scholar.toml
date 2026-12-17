@@ -1,0 +1,53 @@
+schema_version = 2
+
+[class]
+id = "ooi:arcane_scholar"
+display = { key = "class.ooi.arcane_scholar", fallback = "Arcane Scholar" }
+description = { key = "class.ooi.arcane_scholar.desc", fallback = "Student of forbidden spellcraft who weaves arcane surges and restorative light." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/class_scholar.png", fallback = "minecraft:enchanted_book", alt = "Arcane Scholar" }
+enabled = true
+access_required = false
+slot = "ooi:vocation"
+slot_cost = 1
+exclusive_tags = []
+prerequisites = { min_level = {}, nodes = [], classes = [] }
+selection_cost = { currency = "ooi:skill_points", amount = 1 }
+respec_allowed = true
+respec_cost = { currency = "ooi:skill_points", amount = 1 }
+starter_kit = ["minecraft:book"]
+
+[[grants]]
+id = "ooi:arcane_scholar/attack_speed"
+type = "attribute"
+attribute = "minecraft:generic.attack_speed"
+operation = "add_multiplied_base"
+value = 0.15
+
+[[grants]]
+id = "ooi:arcane_scholar/luck"
+type = "attribute"
+attribute = "minecraft:generic.luck"
+operation = "add_value"
+value = 1.0
+
+[[grants]]
+id = "ooi:arcane_scholar/arcane_surge"
+type = "ability"
+ability = "ooi:arcane_surge"
+
+[[grants]]
+id = "ooi:arcane_scholar/mending_light"
+type = "ability"
+ability = "ooi:mending_light"
+
+[[synergy]]
+id = "ooi:spellblade_accord"
+display = { key = "class_synergy.ooi.spellblade_accord", fallback = "Spellblade Accord" }
+description = { key = "class_synergy.ooi.spellblade_accord.desc", fallback = "Combining Vanguard Knight and Arcane Scholar awakens Battle Focus." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/ab_battle_focus.png", fallback = "minecraft:nether_star", alt = "Spellblade Accord" }
+requires_classes = ["ooi:vanguard_knight", "ooi:arcane_scholar"]
+
+[[synergy.grants]]
+id = "ooi:spellblade_accord/battle_focus"
+type = "ability"
+ability = "ooi:battle_focus"

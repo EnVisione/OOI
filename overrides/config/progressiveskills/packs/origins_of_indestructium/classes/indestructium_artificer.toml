@@ -1,0 +1,41 @@
+schema_version = 2
+
+[class]
+id = "ooi:indestructium_artificer"
+display = { key = "class.ooi.indestructium_artificer", fallback = "Indestructium Artificer" }
+description = { key = "class.ooi.indestructium_artificer.desc", fallback = "Master engineer who reinforces armor plating, accelerates excavation, and channels forge wards." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/class_artificer.png", fallback = "minecraft:anvil", alt = "Indestructium Artificer" }
+enabled = true
+access_required = false
+slot = "ooi:vocation"
+slot_cost = 1
+exclusive_tags = []
+prerequisites = { min_level = {}, nodes = [], classes = [] }
+selection_cost = { currency = "ooi:skill_points", amount = 1 }
+respec_allowed = true
+respec_cost = { currency = "ooi:skill_points", amount = 1 }
+starter_kit = ["minecraft:iron_pickaxe"]
+
+[[grants]]
+id = "ooi:indestructium_artificer/break_speed"
+type = "attribute"
+attribute = "minecraft:player.block_break_speed"
+operation = "add_multiplied_base"
+value = 0.15
+
+[[grants]]
+id = "ooi:indestructium_artificer/reach"
+type = "attribute"
+attribute = "minecraft:player.block_interaction_range"
+operation = "add_value"
+value = 1.0
+
+[[grants]]
+id = "ooi:indestructium_artificer/forge_ward"
+type = "ability"
+ability = "ooi:forge_ward"
+
+[[grants]]
+id = "ooi:indestructium_artificer/mending_light"
+type = "ability"
+ability = "ooi:mending_light"

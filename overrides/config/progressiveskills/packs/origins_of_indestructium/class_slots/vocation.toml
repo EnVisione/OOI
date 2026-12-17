@@ -1,0 +1,9 @@
+schema_version = 2
+
+[class_slot]
+id = "ooi:vocation"
+display = { key = "class_slot.ooi.vocation", fallback = "Vocations" }
+description = { key = "class_slot.ooi.vocation.desc", fallback = "Equip up to two complementary combat or craft vocations." }
+icon = { type = "item", value = "minecraft:armor_stand", fallback = "minecraft:barrier", alt = "Vocations" }
+capacity = 2
+swap_policy = "allowed"

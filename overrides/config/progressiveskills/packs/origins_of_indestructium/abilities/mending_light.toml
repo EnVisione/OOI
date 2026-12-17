@@ -1,0 +1,42 @@
+schema_version = 2
+
+[ability]
+id = "ooi:mending_light"
+display = { key = "ability.ooi.mending_light", fallback = "Mending Light" }
+description = { key = "ability.ooi.mending_light.desc", fallback = "Spend 2 Hunger to immediately restore 6 Health and gain Regeneration I (5s)." }
+icon = { type = "texture", value = "ooi:textures/gui/psk_icons/ab_mending_light.png", fallback = "minecraft:glistering_melon_slice", alt = "Mending Light" }
+enabled = true
+kind = "active"
+slot_allowed = true
+cooldown_group = "ooi:restoration"
+cooldown_ticks = 400
+max_charges = 2
+recharge_ticks = 220
+
+[targeting]
+mode = "self"
+
+[[costs]]
+id = "ooi:mending_light/hunger"
+type = "hunger"
+amount = 2
+
+[[actions]]
+id = "ooi:mending_light/msg"
+type = "message"
+message = { key = "ability.ooi.mending_light.used", fallback = "Warm restorative light mends your wounds." }
+
+[[actions]]
+id = "ooi:mending_light/heal"
+type = "heal"
+amount = 6.0
+
+[[actions]]
+id = "ooi:mending_light/regen"
+type = "vanilla_effect"
+effect = "minecraft:regeneration"
+amplifier = 0
+duration_ticks = 100
+ambient = false
+show_particles = true
+show_icon = true
